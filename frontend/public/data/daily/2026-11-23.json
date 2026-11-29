@@ -1,7 +1,153 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-29T09:21:47.264914183Z",
+  "generatedAt": "2026-11-29T10:18:31.646884048Z",
   "articles": [
+    {
+      "id": "2090d044-f520-3b4b-9720-9810def94445",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07953244",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07953244",
+      "titleOriginal": "Efficacy and Safety of Remote Ischemic Conditioning in Hypertension",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "quality_safety",
+      "eventTypes": [
+        "safety_alert",
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Hypertension"
+      ],
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "collectedAt": "2026-11-29T10:18:21.564754584Z",
+      "contentHash": "9a81cdd57bca9e969b99905e8a51e29fc7d7955ed4b0eda8980004e009f1de7c",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07953244"
+        }
+      ],
+      "importanceScore": 65,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "d524fe63-e874-3339-8e4b-31cf5984d9c0",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105803/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105803",
+      "titleOriginal": "Effect of Remimazolam Besylate on Time to Extubation After Oral and Maxillofacial Surgery: A Randomized Non-Inferiority Trial.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "collectedAt": "2026-11-29T10:18:21.980300214Z",
+      "contentHash": "214efdc9e8bf0b10986ad6822461913c7bf2fbd79e7341963f275aeee5e0b36f",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105803/"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "a6b2fe1d-00f3-310a-beac-c3cbcd45d9c3",
+      "sourceId": "nature-biotechnology",
+      "sourceName": "Nature Biotechnology",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://www.nature.com/articles/s41587-026-03284-0",
+      "canonicalUrl": "https://www.nature.com/articles/s41587-026-03284-0",
+      "titleOriginal": "A unified framework for scalable differential testing for spatial omics",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Nature Biotechnology"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "collectedAt": "2026-11-29T10:18:22.033112957Z",
+      "contentHash": "c350015e66ef9bef40949a90e9515e9c7aecdb89b1e6ec6d85954f824031d0d9",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "nature-biotechnology",
+          "sourceName": "Nature Biotechnology",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nature.com/articles/s41587-026-03284-0"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "a20286f7-3c11-3d9d-aa49-53b14951a686",
       "sourceId": "abbvie-news",
@@ -562,152 +708,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "2090d044-f520-3b4b-9720-9810def94445",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT07953244",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07953244",
-      "titleOriginal": "Efficacy and Safety of Remote Ischemic Conditioning in Hypertension",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert",
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Hypertension"
-      ],
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "collectedAt": "2026-11-28T21:43:43.168009926Z",
-      "contentHash": "9a81cdd57bca9e969b99905e8a51e29fc7d7955ed4b0eda8980004e009f1de7c",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT07953244"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "d524fe63-e874-3339-8e4b-31cf5984d9c0",
-      "sourceId": "pubmed-recent",
-      "sourceName": "PubMed",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105803/",
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105803",
-      "titleOriginal": "Effect of Remimazolam Besylate on Time to Extubation After Oral and Maxillofacial Surgery: A Randomized Non-Inferiority Trial.",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. National Library of Medicine"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "collectedAt": "2026-11-28T21:43:43.456418819Z",
-      "contentHash": "214efdc9e8bf0b10986ad6822461913c7bf2fbd79e7341963f275aeee5e0b36f",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "pubmed-recent",
-          "sourceName": "PubMed",
-          "sourceTier": "A",
-          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43105803/"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "a6b2fe1d-00f3-310a-beac-c3cbcd45d9c3",
-      "sourceId": "nature-biotechnology",
-      "sourceName": "Nature Biotechnology",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://www.nature.com/articles/s41587-026-03284-0",
-      "canonicalUrl": "https://www.nature.com/articles/s41587-026-03284-0",
-      "titleOriginal": "A unified framework for scalable differential testing for spatial omics",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Nature Biotechnology"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "collectedAt": "2026-11-28T21:43:43.496343027Z",
-      "contentHash": "c350015e66ef9bef40949a90e9515e9c7aecdb89b1e6ec6d85954f824031d0d9",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "nature-biotechnology",
-          "sourceName": "Nature Biotechnology",
-          "sourceTier": "A",
-          "originalUrl": "https://www.nature.com/articles/s41587-026-03284-0"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
     },
     {
       "id": "797468da-56ef-3a40-a6a2-0ad3d116668c",
