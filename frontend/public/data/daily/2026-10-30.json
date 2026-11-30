@@ -1,56 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-29T22:40:24.816259305Z",
+  "generatedAt": "2026-11-30T08:15:05.639924994Z",
   "articles": [
-    {
-      "id": "408576e9-93e1-37d0-be57-6cb5db064260",
-      "sourceId": "ema-news",
-      "sourceName": "European Medicines Agency",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-26-29-october-2026",
-      "canonicalUrl": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-26-29-october-2026",
-      "titleOriginal": "Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 26 - 29 October 2026",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "EU",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "European Medicines Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-10-30T11:11:00Z",
-      "collectedAt": "2026-11-29T22:40:22.294787717Z",
-      "contentHash": "94e61c44e2c1f046397720fd7b53c94ca9d2982fa07967cef137d2413b4dfdcd",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "ema-news",
-          "sourceName": "European Medicines Agency",
-          "sourceTier": "A",
-          "originalUrl": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-26-29-october-2026"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关"
-      ]
-    },
     {
       "id": "4e2ef65d-4e8f-3a1e-bd55-24cd9bb6d8c7",
       "sourceId": "pmda-safety-updates",
@@ -77,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-10-30T00:00:00Z",
-      "collectedAt": "2026-11-29T22:40:23.639166347Z",
+      "collectedAt": "2026-11-30T08:15:04.623215254Z",
       "contentHash": "6784a9af55a597be62f1cd20db813d9f4dd55667674521054a31e0f9f18ad113",
       "generated": false,
       "generatorVersion": null,
@@ -125,7 +76,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-10-30T00:00:00Z",
-      "collectedAt": "2026-11-29T22:40:23.406739965Z",
+      "collectedAt": "2026-11-30T08:15:04.284561286Z",
       "contentHash": "d4ae0964186f400658bcc7f8d627315a159273a4c3009972452319b5b67dfb4b",
       "generated": false,
       "generatorVersion": null,
@@ -173,7 +124,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-10-30T00:00:00Z",
-      "collectedAt": "2026-11-29T22:40:23.406332640Z",
+      "collectedAt": "2026-11-30T08:15:04.284126792Z",
       "contentHash": "36de697f166cd2f7ae55dadc073995d8dd44943dd54e0a1377937a0dd0913681",
       "generated": false,
       "generatorVersion": null,
@@ -220,7 +171,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-10-30T00:00:00Z",
-      "collectedAt": "2026-11-29T22:40:23.406632906Z",
+      "collectedAt": "2026-11-30T08:15:04.284440531Z",
       "contentHash": "fb3953265ce5a88fcc7d2d8859492e18499734af5acf7275f6409df12eb16234",
       "generated": false,
       "generatorVersion": null,
@@ -239,6 +190,55 @@
       "importanceScore": 35,
       "importanceReasons": [
         "官方一手来源"
+      ]
+    },
+    {
+      "id": "408576e9-93e1-37d0-be57-6cb5db064260",
+      "sourceId": "ema-news",
+      "sourceName": "European Medicines Agency",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-26-29-october-2026",
+      "canonicalUrl": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-26-29-october-2026",
+      "titleOriginal": "Meeting highlights from the Pharmacovigilance Risk Assessment Committee (PRAC) 26 - 29 October 2026",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "EU",
+      "category": "quality_safety",
+      "eventTypes": [
+        "safety_alert"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "European Medicines Agency"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-10-30T11:11:00Z",
+      "collectedAt": "2026-11-29T22:40:22.294787717Z",
+      "contentHash": "94e61c44e2c1f046397720fd7b53c94ca9d2982fa07967cef137d2413b4dfdcd",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "ema-news",
+          "sourceName": "European Medicines Agency",
+          "sourceTier": "A",
+          "originalUrl": "https://www.ema.europa.eu/en/news/meeting-highlights-pharmacovigilance-risk-assessment-committee-prac-26-29-october-2026"
+        }
+      ],
+      "importanceScore": 65,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关"
       ]
     },
     {
