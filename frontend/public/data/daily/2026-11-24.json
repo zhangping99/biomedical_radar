@@ -1,7 +1,104 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-30T10:31:31.805973221Z",
+  "generatedAt": "2026-11-30T11:31:05.538526235Z",
   "articles": [
+    {
+      "id": "65da4c3e-1c63-31b8-a0eb-42b612317c0f",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07956832",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07956832",
+      "titleOriginal": "Feasibility of DUMFET-Based Telerehabilitation for Preterm Infants at Risk of Developmental Delays",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Prematurity",
+        "Developmental Delay (Disorder)"
+      ],
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "collectedAt": "2026-11-30T11:30:36.427383628Z",
+      "contentHash": "b7c7fcce78f061a17ae25f2d07ebd5f6fb1315573609305eb0819f3c6ae78d59",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07956832"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "074530a5-1c42-3699-b6a9-7a2e60285945",
+      "sourceId": "nature-biotechnology",
+      "sourceName": "Nature Biotechnology",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
+      "canonicalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
+      "titleOriginal": "Modular mRNA-encoded helper proteins enhance DNA delivery",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Nature Biotechnology"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "collectedAt": "2026-11-30T11:30:36.832003786Z",
+      "contentHash": "c2ca5f11e1bd424ca0e90c97bbee950fbf301c46e818a6274299ab7ccae0a1bc",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "nature-biotechnology",
+          "sourceName": "Nature Biotechnology",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "e22f2750-a81f-3fac-8217-dfc4d893c4a5",
       "sourceId": "amgen-news-releases",
@@ -997,56 +1094,6 @@
       "importanceReasons": []
     },
     {
-      "id": "65da4c3e-1c63-31b8-a0eb-42b612317c0f",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT07956832",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07956832",
-      "titleOriginal": "Feasibility of DUMFET-Based Telerehabilitation for Preterm Infants at Risk of Developmental Delays",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Prematurity",
-        "Developmental Delay (Disorder)"
-      ],
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "collectedAt": "2026-11-29T21:44:24.649824019Z",
-      "contentHash": "b7c7fcce78f061a17ae25f2d07ebd5f6fb1315573609305eb0819f3c6ae78d59",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT07956832"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
       "id": "19afe878-cd02-32d0-916d-362422d5d157",
       "sourceId": "pubmed-recent",
       "sourceName": "PubMed",
@@ -1133,53 +1180,6 @@
           "sourceName": "Nature Medicine",
           "sourceTier": "A",
           "originalUrl": "https://www.nature.com/articles/s41591-026-04824-6"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "074530a5-1c42-3699-b6a9-7a2e60285945",
-      "sourceId": "nature-biotechnology",
-      "sourceName": "Nature Biotechnology",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
-      "canonicalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
-      "titleOriginal": "Modular mRNA-encoded helper proteins enhance DNA delivery",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Nature Biotechnology"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "collectedAt": "2026-11-29T21:44:25.042911757Z",
-      "contentHash": "c2ca5f11e1bd424ca0e90c97bbee950fbf301c46e818a6274299ab7ccae0a1bc",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "nature-biotechnology",
-          "sourceName": "Nature Biotechnology",
-          "sourceTier": "A",
-          "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6"
         }
       ],
       "importanceScore": 35,
