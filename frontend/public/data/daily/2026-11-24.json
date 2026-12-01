@@ -1,7 +1,152 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-01T04:12:14.643138332Z",
+  "generatedAt": "2026-12-01T04:41:19.461417852Z",
   "articles": [
+    {
+      "id": "6fffc59a-233d-3467-a3f0-f198d79bf972",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07956416",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07956416",
+      "titleOriginal": "Investigate the Efficacy and Tolerability of Retinoid Based Products in Women With Moderate Overall Photodamage",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Photodamage of the Face",
+        "Wrinkles",
+        "Fine Lines and Wrinkles"
+      ],
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "collectedAt": "2026-12-01T04:40:58.942345455Z",
+      "contentHash": "48b018da6502327153e32e6ec26064c48d0f237bf6b20fd13c493b3d78cc8b27",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07956416"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "3432dbd9-9f51-30ce-b356-1a4fee19fc9b",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43113154/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43113154",
+      "titleOriginal": "Hamstring Strength, Circulating Short-Chain Fatty Acids, and Gut Microbial Responses to KM2-HPB01 in Older Adults: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "research_publication"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "collectedAt": "2026-12-01T04:40:59.743529141Z",
+      "contentHash": "523ae2bf1e8f4d00eb551d2545c9ad78770d8a9ffb99b85a7d764c043e5f6577",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43113154/"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "074530a5-1c42-3699-b6a9-7a2e60285945",
+      "sourceId": "nature-biotechnology",
+      "sourceName": "Nature Biotechnology",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
+      "canonicalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
+      "titleOriginal": "Modular mRNA-encoded helper proteins enhance DNA delivery",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Nature Biotechnology"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "collectedAt": "2026-12-01T04:40:59.198650607Z",
+      "contentHash": "c2ca5f11e1bd424ca0e90c97bbee950fbf301c46e818a6274299ab7ccae0a1bc",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "nature-biotechnology",
+          "sourceName": "Nature Biotechnology",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "e22f2750-a81f-3fac-8217-dfc4d893c4a5",
       "sourceId": "amgen-news-releases",
@@ -847,53 +992,6 @@
           "sourceName": "ClinicalTrials.gov",
           "sourceTier": "A",
           "originalUrl": "https://clinicaltrials.gov/study/NCT07956832"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "074530a5-1c42-3699-b6a9-7a2e60285945",
-      "sourceId": "nature-biotechnology",
-      "sourceName": "Nature Biotechnology",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
-      "canonicalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
-      "titleOriginal": "Modular mRNA-encoded helper proteins enhance DNA delivery",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Nature Biotechnology"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "collectedAt": "2026-11-30T11:30:36.832003786Z",
-      "contentHash": "c2ca5f11e1bd424ca0e90c97bbee950fbf301c46e818a6274299ab7ccae0a1bc",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "nature-biotechnology",
-          "sourceName": "Nature Biotechnology",
-          "sourceTier": "A",
-          "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6"
         }
       ],
       "importanceScore": 35,
