@@ -1,7 +1,55 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-02T13:14:33.381230024Z",
+  "generatedAt": "2026-12-02T13:51:45.363764026Z",
   "articles": [
+    {
+      "id": "fb6c8d40-1e90-328a-90aa-f173feca9b97",
+      "sourceId": "fda-biologics-news",
+      "sourceName": "FDA Vaccines, Blood and Biologics",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/vaccines-blood-biologics/cber-rare-disease-program",
+      "canonicalUrl": "https://www.fda.gov/vaccines-blood-biologics/cber-rare-disease-program",
+      "titleOriginal": "CBER Rare Disease Program",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-23T19:44:36Z",
+      "collectedAt": "2026-12-02T13:51:43.553333085Z",
+      "contentHash": "a9f00f2965bbc59b24ea6f0c68a22cb0bb0fb8a2075b9bbb8b3d1798bf044ea0",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-biologics-news",
+          "sourceName": "FDA Vaccines, Blood and Biologics",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/vaccines-blood-biologics/cber-rare-disease-program"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
     {
       "id": "58f5566d-d29b-34ec-8dea-2c37f27a0236",
       "sourceId": "cleveland-clinic-news",
@@ -413,54 +461,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "fb6c8d40-1e90-328a-90aa-f173feca9b97",
-      "sourceId": "fda-biologics-news",
-      "sourceName": "FDA Vaccines, Blood and Biologics",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/vaccines-blood-biologics/cber-rare-disease-program",
-      "canonicalUrl": "https://www.fda.gov/vaccines-blood-biologics/cber-rare-disease-program",
-      "titleOriginal": "CBER Rare Disease Program",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-23T19:44:36Z",
-      "collectedAt": "2026-11-30T21:26:55.777282806Z",
-      "contentHash": "a9f00f2965bbc59b24ea6f0c68a22cb0bb0fb8a2075b9bbb8b3d1798bf044ea0",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-biologics-news",
-          "sourceName": "FDA Vaccines, Blood and Biologics",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/vaccines-blood-biologics/cber-rare-disease-program"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关"
-      ]
     },
     {
       "id": "dbabea5b-a9c3-315c-b739-dec11fef213f",
