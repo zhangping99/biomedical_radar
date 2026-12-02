@@ -1,7 +1,57 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-02T04:56:30.805161784Z",
+  "generatedAt": "2026-12-02T12:27:35.633471858Z",
   "articles": [
+    {
+      "id": "7b6ac0dc-87fb-3e75-b465-ce8f4d05fb52",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07897617",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07897617",
+      "titleOriginal": "Diaphragm Ultrasound and Rapid Shallow Breathing Index for Predicting Extubation Success",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Ventilator Weaning",
+        "Respiratory Insufficiency"
+      ],
+      "publishedAt": "2026-10-27T00:00:00Z",
+      "collectedAt": "2026-12-02T12:26:20.190943782Z",
+      "contentHash": "46dfc93c02522bb75cb74eb713b0286bb4af4024b7b5084a813e583efb9f7499",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07897617"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "d35e5a30-475a-3580-9c50-3040c098ff0e",
       "sourceId": "pfizer-press-releases",
