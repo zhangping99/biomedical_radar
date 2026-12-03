@@ -1,7 +1,54 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-03T17:27:43.819092829Z",
+  "generatedAt": "2026-12-03T18:08:34.126558773Z",
   "articles": [
+    {
+      "id": "894f1077-5f59-3e23-bdb2-41d8439289f0",
+      "sourceId": "nmpa-public-notices",
+      "sourceName": "National Medical Products Administration",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://english.nmpa.gov.cn/2026-10/29/c_1227090.htm",
+      "canonicalUrl": "https://english.nmpa.gov.cn/2026-10/29/c_1227090.htm",
+      "titleOriginal": "Special Provision on Supervision and Administration of Manufacturing of Traditional Chinese Medicines",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "CN",
+      "category": "manufacturing_supply",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "National Medical Products Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-10-29T00:00:00Z",
+      "collectedAt": "2026-12-03T18:08:32.701247248Z",
+      "contentHash": "7d8b6f38700c3cabf562552a006c402b2a7d28cc76fb9a07085741979201a51a",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "nmpa-public-notices",
+          "sourceName": "National Medical Products Administration",
+          "sourceTier": "A",
+          "originalUrl": "https://english.nmpa.gov.cn/2026-10/29/c_1227090.htm"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "c4eb9832-25b7-3986-b54a-103cbd41a98c",
       "sourceId": "junshi-news",
@@ -93,53 +140,6 @@
       "importanceReasons": [
         "官方一手来源",
         "政策或安全相关"
-      ]
-    },
-    {
-      "id": "894f1077-5f59-3e23-bdb2-41d8439289f0",
-      "sourceId": "nmpa-public-notices",
-      "sourceName": "National Medical Products Administration",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://english.nmpa.gov.cn/2026-10/29/c_1227090.htm",
-      "canonicalUrl": "https://english.nmpa.gov.cn/2026-10/29/c_1227090.htm",
-      "titleOriginal": "Special Provision on Supervision and Administration of Manufacturing of Traditional Chinese Medicines",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "CN",
-      "category": "manufacturing_supply",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "National Medical Products Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-10-29T00:00:00Z",
-      "collectedAt": "2026-12-02T13:51:44.722814762Z",
-      "contentHash": "7d8b6f38700c3cabf562552a006c402b2a7d28cc76fb9a07085741979201a51a",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "nmpa-public-notices",
-          "sourceName": "National Medical Products Administration",
-          "sourceTier": "A",
-          "originalUrl": "https://english.nmpa.gov.cn/2026-10/29/c_1227090.htm"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
       ]
     },
     {
@@ -469,55 +469,6 @@
           "sourceName": "Health Canada Health Product Recalls",
           "sourceTier": "A",
           "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/philips-azurion-system-0"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "7168da9e-cd5b-30eb-b78d-afae7637286e",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/rotaflow-console",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/rotaflow-console",
-      "titleOriginal": "RotaFlow Console",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-10-29T00:00:00Z",
-      "collectedAt": "2026-11-05T12:17:53.562372586Z",
-      "contentHash": "21f031d8a1829a49e29b7d856a3decda29eabaa65024ee32a3534bc4177dfe04",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/rotaflow-console"
         }
       ],
       "importanceScore": 65,

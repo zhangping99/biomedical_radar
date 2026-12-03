@@ -1,7 +1,57 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-03T17:27:43.819092829Z",
+  "generatedAt": "2026-12-03T18:08:34.126558773Z",
   "articles": [
+    {
+      "id": "65ce0664-9665-3ea3-b64f-c9916658b56b",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/jamp-senna-affected-lot-may-contain-foreign-matter-silica-based",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/jamp-senna-affected-lot-may-contain-foreign-matter-silica-based",
+      "titleOriginal": "JAMP Senna: Affected lot may contain foreign matter (silica-based)",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "collectedAt": "2026-12-03T18:08:31.833128840Z",
+      "contentHash": "68cc1a4e97a07ee274bec54ddada261c7bd0c78b168e1bdb606be5cf0aa6bce4",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/jamp-senna-affected-lot-may-contain-foreign-matter-silica-based"
+        }
+      ],
+      "importanceScore": 73,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
     {
       "id": "daf7a5a0-c008-398e-bd04-418ec03dc170",
       "sourceId": "cleveland-clinic-news",
@@ -1058,56 +1108,6 @@
           "sourceName": "FDA MedWatch Safety Alerts",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/electric-bed-recall-medline-removes-or-corrects-all-medline-brand-beds-and-accessories"
-        }
-      ],
-      "importanceScore": 73,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "近期更新"
-      ]
-    },
-    {
-      "id": "65ce0664-9665-3ea3-b64f-c9916658b56b",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/jamp-senna-affected-lot-may-contain-foreign-matter-silica-based",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/jamp-senna-affected-lot-may-contain-foreign-matter-silica-based",
-      "titleOriginal": "JAMP Senna: Affected lot may contain foreign matter (silica-based)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "collectedAt": "2026-12-02T13:51:44.127143249Z",
-      "contentHash": "68cc1a4e97a07ee274bec54ddada261c7bd0c78b168e1bdb606be5cf0aa6bce4",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/jamp-senna-affected-lot-may-contain-foreign-matter-silica-based"
         }
       ],
       "importanceScore": 73,
