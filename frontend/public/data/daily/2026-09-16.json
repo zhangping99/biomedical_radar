@@ -1,7 +1,103 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-03T09:23:21.733513759Z",
+  "generatedAt": "2026-12-03T16:33:28.934157933Z",
   "articles": [
+    {
+      "id": "74eb4d89-b6ff-3ed4-9b76-4fe337c85bf5",
+      "sourceId": "nejm-current-issue",
+      "sourceName": "New England Journal of Medicine",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa2506756?af\u003dR\u0026rss\u003dcurrentIssue",
+      "canonicalUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa2506756?af\u003dR\u0026rss\u003dcurrentIssue",
+      "titleOriginal": "Short or Long Antibiotic Regimens in Orthopedics",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "research_publication"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "New England Journal of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-09-16T09:00:00Z",
+      "collectedAt": "2026-12-03T16:32:45.934948926Z",
+      "contentHash": "61e797d90822f884ae5fbc255a213bd05a47390b13b22e29d04115ebf6dc6405",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "nejm-current-issue",
+          "sourceName": "New England Journal of Medicine",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa2506756?af\u003dR\u0026rss\u003dcurrentIssue"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "8c4f3e70-69bb-3670-a544-27cfff9518d8",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07823790",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07823790",
+      "titleOriginal": "ONO-4915 in Patients With Primary Sjogren\u0027s Disease",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Sjogren\u0027s Disease"
+      ],
+      "publishedAt": "2026-09-16T00:00:00Z",
+      "collectedAt": "2026-12-03T16:32:45.533335803Z",
+      "contentHash": "32219507fb751f7aed194094673c87e8c0983d12773ebdbb0eaf75699cd26d82",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07823790"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "dbae90e9-92b0-3619-a10e-73881c421d59",
       "sourceId": "hengrui-focus-news",
