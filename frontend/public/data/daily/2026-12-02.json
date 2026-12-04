@@ -1,7 +1,55 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-04T21:59:27.109651883Z",
+  "generatedAt": "2026-12-04T22:42:09.770365102Z",
   "articles": [
+    {
+      "id": "3d7ab48d-31e6-313e-8e03-30495c7e3243",
+      "sourceId": "cleveland-clinic-news",
+      "sourceName": "Cleveland Clinic Newsroom",
+      "sourceTier": "B",
+      "sourceType": "media",
+      "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/02/toy-safety-101-dos-and-donts-for-choosing-kids-gifts",
+      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/12/02/toy-safety-101-dos-and-donts-for-choosing-kids-gifts",
+      "titleOriginal": "Toy Safety 101: Dos and Don\u0027ts for Choosing Kids\u0027 Gifts",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "hospital_service",
+      "eventTypes": [
+        "safety_alert"
+      ],
+      "entities": [
+        {
+          "type": "hospital",
+          "name": "Cleveland Clinic"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "collectedAt": "2026-12-04T22:42:06.309944533Z",
+      "contentHash": "2fbe7f71c9a28917cee96a86a7f7e80a49da9b86b5d215b5f11630d180766ca9",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "cleveland-clinic-news",
+          "sourceName": "Cleveland Clinic Newsroom",
+          "sourceTier": "B",
+          "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/02/toy-safety-101-dos-and-donts-for-choosing-kids-gifts"
+        }
+      ],
+      "importanceScore": 43,
+      "importanceReasons": [
+        "高影响事件",
+        "近期更新"
+      ]
+    },
     {
       "id": "34d4c52b-96a8-3413-9e41-3b245c6d86a5",
       "sourceId": "nejm-current-issue",
@@ -1595,54 +1643,6 @@
       "importanceScore": 43,
       "importanceReasons": [
         "官方一手来源",
-        "近期更新"
-      ]
-    },
-    {
-      "id": "3d7ab48d-31e6-313e-8e03-30495c7e3243",
-      "sourceId": "cleveland-clinic-news",
-      "sourceName": "Cleveland Clinic Newsroom",
-      "sourceTier": "B",
-      "sourceType": "media",
-      "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/02/toy-safety-101-dos-and-donts-for-choosing-kids-gifts",
-      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/12/02/toy-safety-101-dos-and-donts-for-choosing-kids-gifts",
-      "titleOriginal": "Toy Safety 101: Dos and Don\u0027ts for Choosing Kids\u0027 Gifts",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "hospital_service",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "hospital",
-          "name": "Cleveland Clinic"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "collectedAt": "2026-12-04T13:49:11.598135913Z",
-      "contentHash": "2fbe7f71c9a28917cee96a86a7f7e80a49da9b86b5d215b5f11630d180766ca9",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "cleveland-clinic-news",
-          "sourceName": "Cleveland Clinic Newsroom",
-          "sourceTier": "B",
-          "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/02/toy-safety-101-dos-and-donts-for-choosing-kids-gifts"
-        }
-      ],
-      "importanceScore": 43,
-      "importanceReasons": [
-        "高影响事件",
         "近期更新"
       ]
     },
