@@ -1,7 +1,150 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-04T10:15:24.083602942Z",
+  "generatedAt": "2026-12-04T13:41:51.268987299Z",
   "articles": [
+    {
+      "id": "f58c48e9-a73f-3e84-9584-e56bbffd18e1",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07963813",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07963813",
+      "titleOriginal": "Non-invasive Estimation of Central Venous Pressure Using Transthoracic Echocardiography in Mechanically Ventilated Patients",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Mechanically Ventilated Patients"
+      ],
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "collectedAt": "2026-12-04T13:41:43.930541416Z",
+      "contentHash": "e87a2966d7e8c1fe0046b47becc759b1278a0dc8df180a45a5aa65758d6bd190",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07963813"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "70931b83-ef87-3dba-acae-d5ff6a995a94",
+      "sourceId": "nature-reviews-cancer",
+      "sourceName": "Nature Reviews Cancer",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://www.nature.com/articles/s41568-026-01010-1",
+      "canonicalUrl": "https://www.nature.com/articles/s41568-026-01010-1",
+      "titleOriginal": "How to choose the wrong mentor",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Nature Reviews Cancer"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "collectedAt": "2026-12-04T13:41:44.427701261Z",
+      "contentHash": "81ab667c6db93a75144a5fe93eaf27274100f68b9078296646908920fc2cc235",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "nature-reviews-cancer",
+          "sourceName": "Nature Reviews Cancer",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nature.com/articles/s41568-026-01010-1"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "810187f0-df0c-3c9a-bc3b-94fe8a5304c4",
+      "sourceId": "nature-reviews-cancer",
+      "sourceName": "Nature Reviews Cancer",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://www.nature.com/articles/s41568-026-00999-9",
+      "canonicalUrl": "https://www.nature.com/articles/s41568-026-00999-9",
+      "titleOriginal": "Determinants and strategies for enhancing CAR T cell persistence in cancer",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Nature Reviews Cancer"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "collectedAt": "2026-12-04T13:41:44.427828100Z",
+      "contentHash": "7c226b0e761cd2dae4ce85fc2b74db4fd99e6a47144af7f0a301c0797af51a78",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "nature-reviews-cancer",
+          "sourceName": "Nature Reviews Cancer",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nature.com/articles/s41568-026-00999-9"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "8e455580-bf21-3904-ae11-5adafd5e241e",
       "sourceId": "fda-medwatch-alerts",
@@ -524,100 +667,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "70931b83-ef87-3dba-acae-d5ff6a995a94",
-      "sourceId": "nature-reviews-cancer",
-      "sourceName": "Nature Reviews Cancer",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://www.nature.com/articles/s41568-026-01010-1",
-      "canonicalUrl": "https://www.nature.com/articles/s41568-026-01010-1",
-      "titleOriginal": "How to choose the wrong mentor",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Nature Reviews Cancer"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "collectedAt": "2026-12-03T16:32:46.005578322Z",
-      "contentHash": "81ab667c6db93a75144a5fe93eaf27274100f68b9078296646908920fc2cc235",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "nature-reviews-cancer",
-          "sourceName": "Nature Reviews Cancer",
-          "sourceTier": "A",
-          "originalUrl": "https://www.nature.com/articles/s41568-026-01010-1"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "810187f0-df0c-3c9a-bc3b-94fe8a5304c4",
-      "sourceId": "nature-reviews-cancer",
-      "sourceName": "Nature Reviews Cancer",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://www.nature.com/articles/s41568-026-00999-9",
-      "canonicalUrl": "https://www.nature.com/articles/s41568-026-00999-9",
-      "titleOriginal": "Determinants and strategies for enhancing CAR T cell persistence in cancer",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Nature Reviews Cancer"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "collectedAt": "2026-12-03T16:32:46.005716911Z",
-      "contentHash": "7c226b0e761cd2dae4ce85fc2b74db4fd99e6a47144af7f0a301c0797af51a78",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "nature-reviews-cancer",
-          "sourceName": "Nature Reviews Cancer",
-          "sourceTier": "A",
-          "originalUrl": "https://www.nature.com/articles/s41568-026-00999-9"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
     },
     {
       "id": "a47d2b97-eec7-3244-89da-ce89f5acbc01",
