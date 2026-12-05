@@ -1,7 +1,56 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-05T07:42:08.997445076Z",
+  "generatedAt": "2026-12-05T08:26:31.924538622Z",
   "articles": [
+    {
+      "id": "9be9d174-68ad-3575-bae5-b01514129ce1",
+      "sourceId": "beijing-health-policy",
+      "sourceName": "Beijing Municipal Health Commission",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/ylws/202612/t20261203_4965108.html",
+      "canonicalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/ylws/202612/t20261203_4965108.html",
+      "titleOriginal": "北京市卫生健康委员会关于印发《一般治疗等17类医疗服务价格项目病案首页分类》的通知",
+      "titleZh": "北京市卫生健康委员会关于印发《一般治疗等17类医疗服务价格项目病案首页分类》的通知",
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "zh-CN",
+      "region": "CN",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "北京市卫生健康委员会"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "collectedAt": "2026-12-05T08:26:30.041275559Z",
+      "contentHash": "cd91ba01d26abf5d3b981d05dbcb106ad20d5c623f12120e8968818d42025c4a",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "beijing-health-policy",
+          "sourceName": "Beijing Municipal Health Commission",
+          "sourceTier": "A",
+          "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/ylws/202612/t20261203_4965108.html"
+        }
+      ],
+      "importanceScore": 58,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
     {
       "id": "f8cb6873-4068-3b12-b8c8-aef5641211e3",
       "sourceId": "fda-drug-news",
@@ -2358,55 +2407,6 @@
       ],
       "importanceScore": 28,
       "importanceReasons": [
-        "近期更新"
-      ]
-    },
-    {
-      "id": "9be9d174-68ad-3575-bae5-b01514129ce1",
-      "sourceId": "beijing-health-policy",
-      "sourceName": "Beijing Municipal Health Commission",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/ylws/202612/t20261203_4965108.html",
-      "canonicalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/ylws/202612/t20261203_4965108.html",
-      "titleOriginal": "北京市卫生健康委员会关于印发《一般治疗等17类医疗服务价格项目病案首页分类》的通知",
-      "titleZh": "北京市卫生健康委员会关于印发《一般治疗等17类医疗服务价格项目病案首页分类》的通知",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "北京市卫生健康委员会"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "collectedAt": "2026-12-04T21:11:49.380682551Z",
-      "contentHash": "cd91ba01d26abf5d3b981d05dbcb106ad20d5c623f12120e8968818d42025c4a",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "beijing-health-policy",
-          "sourceName": "Beijing Municipal Health Commission",
-          "sourceTier": "A",
-          "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/ylws/202612/t20261203_4965108.html"
-        }
-      ],
-      "importanceScore": 58,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
         "近期更新"
       ]
     },
