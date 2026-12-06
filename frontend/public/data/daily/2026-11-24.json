@@ -1,7 +1,106 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-06T09:26:20.237731246Z",
+  "generatedAt": "2026-12-06T10:18:52.120156462Z",
   "articles": [
+    {
+      "id": "ec4dc13b-ffa6-3f4f-9815-3386619e73a1",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07956988",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07956988",
+      "titleOriginal": "Palm Stimulator and Video Interventions for Pain, Fear, and Stress During Dressing Changes in Pediatric Liver Transplant Recipients",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Liver Transplantation (LT)",
+        "Pain",
+        "Anxiety",
+        "Fear"
+      ],
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "collectedAt": "2026-12-06T10:18:50.338619024Z",
+      "contentHash": "5dcce15deb63ce98b8bd28ea54e2cbaff01d13fcde6233e574d3286bbbe440fd",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07956988"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "074530a5-1c42-3699-b6a9-7a2e60285945",
+      "sourceId": "nature-biotechnology",
+      "sourceName": "Nature Biotechnology",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
+      "canonicalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
+      "titleOriginal": "Modular mRNA-encoded helper proteins enhance DNA delivery",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Nature Biotechnology"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "collectedAt": "2026-12-06T10:18:50.880167772Z",
+      "contentHash": "c2ca5f11e1bd424ca0e90c97bbee950fbf301c46e818a6274299ab7ccae0a1bc",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "nature-biotechnology",
+          "sourceName": "Nature Biotechnology",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "e22f2750-a81f-3fac-8217-dfc4d893c4a5",
       "sourceId": "amgen-news-releases",
@@ -419,105 +518,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "ec4dc13b-ffa6-3f4f-9815-3386619e73a1",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT07956988",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07956988",
-      "titleOriginal": "Palm Stimulator and Video Interventions for Pain, Fear, and Stress During Dressing Changes in Pediatric Liver Transplant Recipients",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Liver Transplantation (LT)",
-        "Pain",
-        "Anxiety",
-        "Fear"
-      ],
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "collectedAt": "2026-12-05T21:52:51.640353178Z",
-      "contentHash": "5dcce15deb63ce98b8bd28ea54e2cbaff01d13fcde6233e574d3286bbbe440fd",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT07956988"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "074530a5-1c42-3699-b6a9-7a2e60285945",
-      "sourceId": "nature-biotechnology",
-      "sourceName": "Nature Biotechnology",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
-      "canonicalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
-      "titleOriginal": "Modular mRNA-encoded helper proteins enhance DNA delivery",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Nature Biotechnology"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "collectedAt": "2026-12-05T21:52:53.011957306Z",
-      "contentHash": "c2ca5f11e1bd424ca0e90c97bbee950fbf301c46e818a6274299ab7ccae0a1bc",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "nature-biotechnology",
-          "sourceName": "Nature Biotechnology",
-          "sourceTier": "A",
-          "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
     },
     {
       "id": "0cf580d8-c5f8-3d71-9fd3-f3dceaef8e4c",
