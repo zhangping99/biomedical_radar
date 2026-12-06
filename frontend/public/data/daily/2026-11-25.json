@@ -1,7 +1,55 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-06T13:27:02.587292210Z",
+  "generatedAt": "2026-12-06T20:55:50.233072435Z",
   "articles": [
+    {
+      "id": "ccb02dd0-08b1-352d-bbf7-2c1287e4650e",
+      "sourceId": "beijing-health-policy",
+      "sourceName": "Beijing Municipal Health Commission",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261126_4958429.html",
+      "canonicalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261126_4958429.html",
+      "titleOriginal": "北京市卫生健康委员会关于同意北京大学人民医院为11项北京市重点医疗技术培训基地的批复",
+      "titleZh": "北京市卫生健康委员会关于同意北京大学人民医院为11项北京市重点医疗技术培训基地的批复",
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "zh-CN",
+      "region": "CN",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "北京市卫生健康委员会"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-25T00:00:00Z",
+      "collectedAt": "2026-12-06T20:55:48.526309418Z",
+      "contentHash": "42307a0e3877e68e3a619660db93e737cd7d751e5ca8ca97a11fb3c8fe20b6a6",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "beijing-health-policy",
+          "sourceName": "Beijing Municipal Health Commission",
+          "sourceTier": "A",
+          "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261126_4958429.html"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
     {
       "id": "d063f6ab-4211-31f6-a267-22149c1b0056",
       "sourceId": "fda-medwatch-alerts",
@@ -576,54 +624,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "ccb02dd0-08b1-352d-bbf7-2c1287e4650e",
-      "sourceId": "beijing-health-policy",
-      "sourceName": "Beijing Municipal Health Commission",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261126_4958429.html",
-      "canonicalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261126_4958429.html",
-      "titleOriginal": "北京市卫生健康委员会关于同意北京大学人民医院为11项北京市重点医疗技术培训基地的批复",
-      "titleZh": "北京市卫生健康委员会关于同意北京大学人民医院为11项北京市重点医疗技术培训基地的批复",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "北京市卫生健康委员会"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-25T00:00:00Z",
-      "collectedAt": "2026-12-06T08:11:18.792623248Z",
-      "contentHash": "42307a0e3877e68e3a619660db93e737cd7d751e5ca8ca97a11fb3c8fe20b6a6",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "beijing-health-policy",
-          "sourceName": "Beijing Municipal Health Commission",
-          "sourceTier": "A",
-          "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261126_4958429.html"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关"
-      ]
     },
     {
       "id": "6ee224b6-beea-39b1-90a8-cf51aa257452",
