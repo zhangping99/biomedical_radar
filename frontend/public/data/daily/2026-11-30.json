@@ -1,7 +1,197 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-06T21:28:20.552137173Z",
+  "generatedAt": "2026-12-06T21:50:01.026241314Z",
   "articles": [
+    {
+      "id": "f58c48e9-a73f-3e84-9584-e56bbffd18e1",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07963813",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07963813",
+      "titleOriginal": "Non-invasive Estimation of Central Venous Pressure Using Transthoracic Echocardiography in Mechanically Ventilated Patients",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Mechanically Ventilated Patients"
+      ],
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "collectedAt": "2026-12-06T21:49:54.110252792Z",
+      "contentHash": "e87a2966d7e8c1fe0046b47becc759b1278a0dc8df180a45a5aa65758d6bd190",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07963813"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "86c46662-62f0-330e-a395-64d127ffaa93",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43141914/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43141914",
+      "titleOriginal": "Early Analgesia and Enhanced Recovery After Craniotomy Using Ultrasound-Guided Liposomal Bupivacaine Scalp Nerve Block: A Randomized, Double-Blind, Controlled Trial.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "collectedAt": "2026-12-06T21:49:54.527643409Z",
+      "contentHash": "6b587c54623220956d831bb78ee07ffee690f7f93cd260285e1caa4967ccc7f1",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43141914/"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "70931b83-ef87-3dba-acae-d5ff6a995a94",
+      "sourceId": "nature-reviews-cancer",
+      "sourceName": "Nature Reviews Cancer",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://www.nature.com/articles/s41568-026-01010-1",
+      "canonicalUrl": "https://www.nature.com/articles/s41568-026-01010-1",
+      "titleOriginal": "How to choose the wrong mentor",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Nature Reviews Cancer"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "collectedAt": "2026-12-06T21:49:55.630610792Z",
+      "contentHash": "81ab667c6db93a75144a5fe93eaf27274100f68b9078296646908920fc2cc235",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "nature-reviews-cancer",
+          "sourceName": "Nature Reviews Cancer",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nature.com/articles/s41568-026-01010-1"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "810187f0-df0c-3c9a-bc3b-94fe8a5304c4",
+      "sourceId": "nature-reviews-cancer",
+      "sourceName": "Nature Reviews Cancer",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://www.nature.com/articles/s41568-026-00999-9",
+      "canonicalUrl": "https://www.nature.com/articles/s41568-026-00999-9",
+      "titleOriginal": "Determinants and strategies for enhancing CAR T cell persistence in cancer",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Nature Reviews Cancer"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "collectedAt": "2026-12-06T21:49:55.630681855Z",
+      "contentHash": "7c226b0e761cd2dae4ce85fc2b74db4fd99e6a47144af7f0a301c0797af51a78",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "nature-reviews-cancer",
+          "sourceName": "Nature Reviews Cancer",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nature.com/articles/s41568-026-00999-9"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "5e2102e8-b732-362c-8390-e9e055f50d72",
       "sourceId": "gsk-press-releases",
@@ -479,196 +669,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "f58c48e9-a73f-3e84-9584-e56bbffd18e1",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT07963813",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07963813",
-      "titleOriginal": "Non-invasive Estimation of Central Venous Pressure Using Transthoracic Echocardiography in Mechanically Ventilated Patients",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Mechanically Ventilated Patients"
-      ],
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "collectedAt": "2026-12-06T10:18:50.343935713Z",
-      "contentHash": "e87a2966d7e8c1fe0046b47becc759b1278a0dc8df180a45a5aa65758d6bd190",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT07963813"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "86c46662-62f0-330e-a395-64d127ffaa93",
-      "sourceId": "pubmed-recent",
-      "sourceName": "PubMed",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43141914/",
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43141914",
-      "titleOriginal": "Early Analgesia and Enhanced Recovery After Craniotomy Using Ultrasound-Guided Liposomal Bupivacaine Scalp Nerve Block: A Randomized, Double-Blind, Controlled Trial.",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. National Library of Medicine"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "collectedAt": "2026-12-06T10:18:50.832828037Z",
-      "contentHash": "6b587c54623220956d831bb78ee07ffee690f7f93cd260285e1caa4967ccc7f1",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "pubmed-recent",
-          "sourceName": "PubMed",
-          "sourceTier": "A",
-          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43141914/"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "70931b83-ef87-3dba-acae-d5ff6a995a94",
-      "sourceId": "nature-reviews-cancer",
-      "sourceName": "Nature Reviews Cancer",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://www.nature.com/articles/s41568-026-01010-1",
-      "canonicalUrl": "https://www.nature.com/articles/s41568-026-01010-1",
-      "titleOriginal": "How to choose the wrong mentor",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Nature Reviews Cancer"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "collectedAt": "2026-12-06T10:18:51.911697018Z",
-      "contentHash": "81ab667c6db93a75144a5fe93eaf27274100f68b9078296646908920fc2cc235",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "nature-reviews-cancer",
-          "sourceName": "Nature Reviews Cancer",
-          "sourceTier": "A",
-          "originalUrl": "https://www.nature.com/articles/s41568-026-01010-1"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "810187f0-df0c-3c9a-bc3b-94fe8a5304c4",
-      "sourceId": "nature-reviews-cancer",
-      "sourceName": "Nature Reviews Cancer",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://www.nature.com/articles/s41568-026-00999-9",
-      "canonicalUrl": "https://www.nature.com/articles/s41568-026-00999-9",
-      "titleOriginal": "Determinants and strategies for enhancing CAR T cell persistence in cancer",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Nature Reviews Cancer"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "collectedAt": "2026-12-06T10:18:51.911841778Z",
-      "contentHash": "7c226b0e761cd2dae4ce85fc2b74db4fd99e6a47144af7f0a301c0797af51a78",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "nature-reviews-cancer",
-          "sourceName": "Nature Reviews Cancer",
-          "sourceTier": "A",
-          "originalUrl": "https://www.nature.com/articles/s41568-026-00999-9"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
     },
     {
       "id": "7b74d586-c21e-3708-a1bf-c3db532701a6",
