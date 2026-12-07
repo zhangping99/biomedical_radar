@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-06T22:46:41.468353714Z",
+  "generatedAt": "2026-12-07T08:03:25.303950678Z",
   "articles": [
     {
       "id": "d063f6ab-4211-31f6-a267-22149c1b0056",
@@ -28,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-25T05:00:00Z",
-      "collectedAt": "2026-12-06T22:46:39.489405883Z",
+      "collectedAt": "2026-12-07T08:03:22.881428952Z",
       "contentHash": "63a156effe438a9388286f5d317ff1ce57c47d614ff7a5c6950a15495f5c6e46",
       "generated": false,
       "generatorVersion": null,
@@ -77,7 +77,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-25T05:00:00Z",
-      "collectedAt": "2026-12-06T22:46:39.495080214Z",
+      "collectedAt": "2026-12-07T08:03:22.881621462Z",
       "contentHash": "f322d617664927b7feafed78b9fc929f9530c34490671ca016ae8a415c764d89",
       "generated": false,
       "generatorVersion": null,
@@ -126,7 +126,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-25T00:00:00Z",
-      "collectedAt": "2026-12-06T22:46:40.094227221Z",
+      "collectedAt": "2026-12-07T08:03:23.226343161Z",
       "contentHash": "7623611b876ce5e3df89012f85563667389807781640c6f412947f628417742f",
       "generated": false,
       "generatorVersion": null,
@@ -175,7 +175,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-25T00:00:00Z",
-      "collectedAt": "2026-12-06T22:46:40.094312180Z",
+      "collectedAt": "2026-12-07T08:03:23.226420097Z",
       "contentHash": "68a684e6b335fe287695085269f0b1ff016550a78e91a11abda2ccb309650e1e",
       "generated": false,
       "generatorVersion": null,
@@ -195,54 +195,6 @@
       "importanceReasons": [
         "官方一手来源",
         "高影响事件",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "b5f14f91-7542-3df5-a6a0-fcd9420134c2",
-      "sourceId": "fda-medwatch-alerts",
-      "sourceName": "FDA MedWatch Safety Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes",
-      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes",
-      "titleOriginal": "Early Alert: ICU Medical Removes Portex Endotracheal Tubes",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-25T05:00:00Z",
-      "collectedAt": "2026-12-06T22:46:39.494681901Z",
-      "contentHash": "ba49a4adf046df0b0a68b7fba8ea294f1684d1f0dc6b79bf5e07018b090bf3ce",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-medwatch-alerts",
-          "sourceName": "FDA MedWatch Safety Alerts",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
         "政策或安全相关"
       ]
     },
@@ -272,7 +224,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-25T05:00:00Z",
-      "collectedAt": "2026-12-06T22:46:39.494880969Z",
+      "collectedAt": "2026-12-07T08:03:22.881030621Z",
       "contentHash": "976d0fcc14fb49e731682783e14654deb684f1ee1f6896e02a67312539f742c8",
       "generated": false,
       "generatorVersion": null,
@@ -286,6 +238,54 @@
           "sourceName": "FDA MedWatch Safety Alerts",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-heraeus-medical-components-removes-vascular-guidewires"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "b5f14f91-7542-3df5-a6a0-fcd9420134c2",
+      "sourceId": "fda-medwatch-alerts",
+      "sourceName": "FDA MedWatch Safety Alerts",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes",
+      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes",
+      "titleOriginal": "Early Alert: ICU Medical Removes Portex Endotracheal Tubes",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "quality_safety",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-25T05:00:00Z",
+      "collectedAt": "2026-12-07T08:03:22.881852962Z",
+      "contentHash": "ba49a4adf046df0b0a68b7fba8ea294f1684d1f0dc6b79bf5e07018b090bf3ce",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-medwatch-alerts",
+          "sourceName": "FDA MedWatch Safety Alerts",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-icu-medical-removes-portex-endotracheal-tubes"
         }
       ],
       "importanceScore": 50,
@@ -320,7 +320,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-25T00:00:00Z",
-      "collectedAt": "2026-12-06T22:46:40.094404448Z",
+      "collectedAt": "2026-12-07T08:03:23.226505816Z",
       "contentHash": "bae39d28bf4f1ed4c290cda76101d651ba914ed7ffca88e0d07450e6f539b41c",
       "generated": false,
       "generatorVersion": null,
