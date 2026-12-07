@@ -1,7 +1,56 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-07T14:07:49.583610565Z",
+  "generatedAt": "2026-12-07T21:51:03.643765746Z",
   "articles": [
+    {
+      "id": "6e5420d4-9aa3-34cd-8ac0-2fee823aa791",
+      "sourceId": "fda-drug-news",
+      "sourceName": "U.S. Food and Drug Administration - Drugs",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
+      "canonicalUrl": "https://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
+      "titleOriginal": "CDER SBIA Chronicles (Podcast)",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-06T14:36:40Z",
+      "collectedAt": "2026-12-07T21:50:58.655160813Z",
+      "contentHash": "6bcce81b1964d32b6ede81742c0fe6e8bace23ead25f2506864e260ca3f64156",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-drug-news",
+          "sourceName": "U.S. Food and Drug Administration - Drugs",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast"
+        }
+      ],
+      "importanceScore": 58,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
     {
       "id": "a37ffbc6-2783-34e3-a4da-085d5e2a448a",
       "sourceId": "pubmed-recent",
@@ -992,55 +1041,6 @@
       "importanceScore": 28,
       "importanceReasons": [
         "近期更新"
-      ]
-    },
-    {
-      "id": "6e5420d4-9aa3-34cd-8ac0-2fee823aa791",
-      "sourceId": "fda-drug-news",
-      "sourceName": "U.S. Food and Drug Administration - Drugs",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
-      "canonicalUrl": "https://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast",
-      "titleOriginal": "CDER SBIA Chronicles (Podcast)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-06T14:36:40Z",
-      "collectedAt": "2026-12-07T08:03:22.876492898Z",
-      "contentHash": "6bcce81b1964d32b6ede81742c0fe6e8bace23ead25f2506864e260ca3f64156",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-drug-news",
-          "sourceName": "U.S. Food and Drug Administration - Drugs",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/drugs/cder-small-business-industry-assistance-sbia/cder-sbia-chronicles-podcast"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
-        "24小时内更新"
       ]
     },
     {
