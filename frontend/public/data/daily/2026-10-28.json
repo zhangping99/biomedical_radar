@@ -1,54 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T02:36:05.465036521Z",
+  "generatedAt": "2026-12-08T03:09:41.159513621Z",
   "articles": [
-    {
-      "id": "05a7d2e6-7324-3d04-be4d-c82f708737c9",
-      "sourceId": "abbvie-news",
-      "sourceName": "AbbVie News",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://news.abbvie.com/2026-10-28-The-Countdown-Is-On-BOTOX-R-Cosmetic-onabotulinumtoxinA-Day-is-Back-Nov-18",
-      "canonicalUrl": "https://news.abbvie.com/2026-10-28-The-Countdown-Is-On-BOTOX-R-Cosmetic-onabotulinumtoxinA-Day-is-Back-Nov-18",
-      "titleOriginal": "The Countdown Is On: BOTOX® Cosmetic (onabotulinumtoxinA) Day is Back Nov. 18",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "pharma_biotech",
-      "eventTypes": [
-        "approval"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "AbbVie"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-10-28T12:00:00Z",
-      "collectedAt": "2026-12-07T10:29:24.444471493Z",
-      "contentHash": "328adb8463682315be1626a5d31f151850cc36c68e5aaf600ff9249d0c1fb902",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "abbvie-news",
-          "sourceName": "AbbVie News",
-          "sourceTier": "B",
-          "originalUrl": "https://news.abbvie.com/2026-10-28-The-Countdown-Is-On-BOTOX-R-Cosmetic-onabotulinumtoxinA-Day-is-Back-Nov-18"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "高影响事件"
-      ]
-    },
     {
       "id": "d3fd5408-8eb3-3073-8522-83941de224fd",
       "sourceId": "hengrui-focus-news",
@@ -75,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-10-28T00:00:00Z",
-      "collectedAt": "2026-12-07T10:29:25.553903212Z",
+      "collectedAt": "2026-12-08T03:09:40.192979958Z",
       "contentHash": "12c71ed108aa9f061e8daa2887fea22c4e79a50020e9057d47df3a151aad9441",
       "generated": false,
       "generatorVersion": null,
@@ -122,7 +75,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-10-28T00:00:00Z",
-      "collectedAt": "2026-12-07T10:29:24.385626981Z",
+      "collectedAt": "2026-12-08T03:09:41.078990227Z",
       "contentHash": "16f32705040c580b2014a497f5a4565dbb9a91467dee4086ed3b07953472bc48",
       "generated": false,
       "generatorVersion": null,
@@ -169,7 +122,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-10-28T07:00:00Z",
-      "collectedAt": "2026-12-07T10:29:22.395395787Z",
+      "collectedAt": "2026-12-08T03:09:38.105247154Z",
       "contentHash": "177a732d291d88867274f87920ee98e924568c238e9c2e62521e1bd5a9e05b41",
       "generated": false,
       "generatorVersion": null,
@@ -183,6 +136,51 @@
           "sourceName": "GSK Press Releases",
           "sourceTier": "B",
           "originalUrl": "https://www.gsk.com/en-gb/media/press-releases/gsk-delivers-strong-q3-performance-and-continued-momentum/"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
+    },
+    {
+      "id": "ceae5b7c-0860-3b51-b7a6-362e92b4c136",
+      "sourceId": "amgen-news-releases",
+      "sourceName": "Amgen News Releases",
+      "sourceTier": "B",
+      "sourceType": "company",
+      "originalUrl": "https://www.amgen.com/newsroom/press-releases/2026/10/amgen-announces-webcast-of-2026-third-quarter-financial-results",
+      "canonicalUrl": "https://www.amgen.com/newsroom/press-releases/2026/10/amgen-announces-webcast-of-2026-third-quarter-financial-results",
+      "titleOriginal": "AMGEN ANNOUNCES WEBCAST OF 2026 THIRD QUARTER FINANCIAL RESULTS",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "pharma_biotech",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "company",
+          "name": "Amgen"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-10-28T00:00:00Z",
+      "collectedAt": "2026-12-08T03:09:37.118358565Z",
+      "contentHash": "d4da9ed02d2972b4430ca54701cdfcaef6b8a23ec23f8f840a62a39a6127f1ee",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "amgen-news-releases",
+          "sourceName": "Amgen News Releases",
+          "sourceTier": "B",
+          "originalUrl": "https://www.amgen.com/newsroom/press-releases/2026/10/amgen-announces-webcast-of-2026-third-quarter-financial-results"
         }
       ],
       "importanceScore": 20,
@@ -214,7 +212,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-10-28T00:00:00Z",
-      "collectedAt": "2026-12-07T10:29:25.553791133Z",
+      "collectedAt": "2026-12-08T03:09:40.192891372Z",
       "contentHash": "65673e201a895aac547b3efb830c9644acba406ebcdf6ef69e9f963beea16cb8",
       "generated": false,
       "generatorVersion": null,
@@ -259,7 +257,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-10-28T00:00:00Z",
-      "collectedAt": "2026-12-07T10:29:24.385946013Z",
+      "collectedAt": "2026-12-08T03:09:41.079297984Z",
       "contentHash": "aa3c6bbbfda3f8eba29e6092e68ae7c094946b21604dd3a8ca62dc639df8c4d8",
       "generated": false,
       "generatorVersion": null,
@@ -279,14 +277,14 @@
       "importanceReasons": []
     },
     {
-      "id": "ceae5b7c-0860-3b51-b7a6-362e92b4c136",
-      "sourceId": "amgen-news-releases",
-      "sourceName": "Amgen News Releases",
+      "id": "05a7d2e6-7324-3d04-be4d-c82f708737c9",
+      "sourceId": "abbvie-news",
+      "sourceName": "AbbVie News",
       "sourceTier": "B",
       "sourceType": "company",
-      "originalUrl": "https://www.amgen.com/newsroom/press-releases/2026/10/amgen-announces-webcast-of-2026-third-quarter-financial-results",
-      "canonicalUrl": "https://www.amgen.com/newsroom/press-releases/2026/10/amgen-announces-webcast-of-2026-third-quarter-financial-results",
-      "titleOriginal": "AMGEN ANNOUNCES WEBCAST OF 2026 THIRD QUARTER FINANCIAL RESULTS",
+      "originalUrl": "https://news.abbvie.com/2026-10-28-The-Countdown-Is-On-BOTOX-R-Cosmetic-onabotulinumtoxinA-Day-is-Back-Nov-18",
+      "canonicalUrl": "https://news.abbvie.com/2026-10-28-The-Countdown-Is-On-BOTOX-R-Cosmetic-onabotulinumtoxinA-Day-is-Back-Nov-18",
+      "titleOriginal": "The Countdown Is On: BOTOX® Cosmetic (onabotulinumtoxinA) Day is Back Nov. 18",
       "titleZh": null,
       "summaryZh": null,
       "whyItMattersZh": null,
@@ -294,34 +292,36 @@
       "region": "US",
       "category": "pharma_biotech",
       "eventTypes": [
-        "update"
+        "approval"
       ],
       "entities": [
         {
           "type": "company",
-          "name": "Amgen"
+          "name": "AbbVie"
         }
       ],
       "diseaseAreas": [],
-      "publishedAt": "2026-10-28T00:00:00Z",
-      "collectedAt": "2026-12-06T21:28:18.084426309Z",
-      "contentHash": "d4da9ed02d2972b4430ca54701cdfcaef6b8a23ec23f8f840a62a39a6127f1ee",
+      "publishedAt": "2026-10-28T12:00:00Z",
+      "collectedAt": "2026-12-07T10:29:24.444471493Z",
+      "contentHash": "328adb8463682315be1626a5d31f151850cc36c68e5aaf600ff9249d0c1fb902",
       "generated": false,
       "generatorVersion": null,
       "generatedAt": null,
       "verificationStatus": "auto_checked",
       "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
+      "legalBasis": "rss_allowed",
       "sourceLinks": [
         {
-          "sourceId": "amgen-news-releases",
-          "sourceName": "Amgen News Releases",
+          "sourceId": "abbvie-news",
+          "sourceName": "AbbVie News",
           "sourceTier": "B",
-          "originalUrl": "https://www.amgen.com/newsroom/press-releases/2026/10/amgen-announces-webcast-of-2026-third-quarter-financial-results"
+          "originalUrl": "https://news.abbvie.com/2026-10-28-The-Countdown-Is-On-BOTOX-R-Cosmetic-onabotulinumtoxinA-Day-is-Back-Nov-18"
         }
       ],
-      "importanceScore": 20,
-      "importanceReasons": []
+      "importanceScore": 35,
+      "importanceReasons": [
+        "高影响事件"
+      ]
     },
     {
       "id": "9b651655-089f-323b-b194-ba6dc4f42fb8",
