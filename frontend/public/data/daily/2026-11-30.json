@@ -1,7 +1,154 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T04:35:14.942084856Z",
+  "generatedAt": "2026-12-08T10:54:14.714268972Z",
   "articles": [
+    {
+      "id": "8e455580-bf21-3904-ae11-5adafd5e241e",
+      "sourceId": "fda-medwatch-alerts",
+      "sourceName": "FDA MedWatch Safety Alerts",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+      "titleOriginal": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-30T05:00:00Z",
+      "collectedAt": "2026-12-08T10:54:12.267058945Z",
+      "contentHash": "437f609087dffe0c52e1d42923be0742316a7ec0b5d914150db2c0018f22844d",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-medwatch-alerts",
+          "sourceName": "FDA MedWatch Safety Alerts",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide"
+        }
+      ],
+      "importanceScore": 65,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "c782a736-fe15-3c58-a796-35d6efc02755",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/various-nicotine-transdermal-patch-and-system-out-specification-assay-and-impurity",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/various-nicotine-transdermal-patch-and-system-out-specification-assay-and-impurity",
+      "titleOriginal": "Various Nicotine Transdermal Patch and System: Out of Specification (Assay and Impurity)",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "collectedAt": "2026-12-08T10:54:12.619863936Z",
+      "contentHash": "018f2b0f45e76e33d8e53fe58970878270cfaf1587ddeac26bbba5d7149c27bd",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/various-nicotine-transdermal-patch-and-system-out-specification-assay-and-impurity"
+        }
+      ],
+      "importanceScore": 65,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "a6afcdad-7b9b-3e87-b270-fd359fda72f9",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/marine-clean-collagen-lemon-lime-affected-lots-may-contain-foreign-matter",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/marine-clean-collagen-lemon-lime-affected-lots-may-contain-foreign-matter",
+      "titleOriginal": "Marine Clean Collagen Lemon Lime: The affected lots may contain foreign matter",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "collectedAt": "2026-12-08T10:54:12.620001399Z",
+      "contentHash": "c7545604df1410bbabe9b3cb1ac956779f31bbb47307bb21d4761f58cdc48388",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/marine-clean-collagen-lemon-lime-affected-lots-may-contain-foreign-matter"
+        }
+      ],
+      "importanceScore": 65,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关"
+      ]
+    },
     {
       "id": "70931b83-ef87-3dba-acae-d5ff6a995a94",
       "sourceId": "nature-reviews-cancer",
@@ -236,153 +383,6 @@
       "importanceScore": 50,
       "importanceReasons": [
         "官方一手来源",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "8e455580-bf21-3904-ae11-5adafd5e241e",
-      "sourceId": "fda-medwatch-alerts",
-      "sourceName": "FDA MedWatch Safety Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
-      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
-      "titleOriginal": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-30T05:00:00Z",
-      "collectedAt": "2026-12-07T21:50:58.651815814Z",
-      "contentHash": "437f609087dffe0c52e1d42923be0742316a7ec0b5d914150db2c0018f22844d",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-medwatch-alerts",
-          "sourceName": "FDA MedWatch Safety Alerts",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "c782a736-fe15-3c58-a796-35d6efc02755",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/various-nicotine-transdermal-patch-and-system-out-specification-assay-and-impurity",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/various-nicotine-transdermal-patch-and-system-out-specification-assay-and-impurity",
-      "titleOriginal": "Various Nicotine Transdermal Patch and System: Out of Specification (Assay and Impurity)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "collectedAt": "2026-12-07T21:51:03.467873320Z",
-      "contentHash": "018f2b0f45e76e33d8e53fe58970878270cfaf1587ddeac26bbba5d7149c27bd",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/various-nicotine-transdermal-patch-and-system-out-specification-assay-and-impurity"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "a6afcdad-7b9b-3e87-b270-fd359fda72f9",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/marine-clean-collagen-lemon-lime-affected-lots-may-contain-foreign-matter",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/marine-clean-collagen-lemon-lime-affected-lots-may-contain-foreign-matter",
-      "titleOriginal": "Marine Clean Collagen Lemon Lime: The affected lots may contain foreign matter",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-30T00:00:00Z",
-      "collectedAt": "2026-12-07T21:51:03.468021428Z",
-      "contentHash": "c7545604df1410bbabe9b3cb1ac956779f31bbb47307bb21d4761f58cdc48388",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/marine-clean-collagen-lemon-lime-affected-lots-may-contain-foreign-matter"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
         "政策或安全相关"
       ]
     },
