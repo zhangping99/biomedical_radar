@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T19:44:14.790714783Z",
+  "generatedAt": "2026-12-08T23:31:23.542763645Z",
   "articles": [
     {
       "id": "8da3004b-6356-3c62-85b8-6cf05b784ae1",
@@ -28,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-27T11:00:00Z",
-      "collectedAt": "2026-12-08T10:54:12.458574034Z",
+      "collectedAt": "2026-12-08T23:31:20.999441283Z",
       "contentHash": "82f26ffb7a27ee73d69afac2c26d9c2b236e29498233cb531921fc50cc2324c2",
       "generated": false,
       "generatorVersion": null,
@@ -48,6 +48,102 @@
       "importanceReasons": [
         "官方一手来源",
         "高影响事件",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "c24f872c-e3d4-36c1-b210-a1df8370549f",
+      "sourceId": "ema-news",
+      "sourceName": "European Medicines Agency",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines",
+      "canonicalUrl": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines",
+      "titleOriginal": "Executive Director speech at European media workshop on vaccines",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "EU",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "European Medicines Agency"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-27T14:00:00Z",
+      "collectedAt": "2026-12-08T23:31:20.995632742Z",
+      "contentHash": "25524acd955d2cf202e3b754842198dbc0d392fda0011e397b7f7aca2c3569af",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "ema-news",
+          "sourceName": "European Medicines Agency",
+          "sourceTier": "A",
+          "originalUrl": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "10f02843-acba-3485-9c03-42e0dfcc3eca",
+      "sourceId": "ema-news",
+      "sourceName": "European Medicines Agency",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows",
+      "canonicalUrl": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows",
+      "titleOriginal": "Use of GLP-1 medicines shifts towards obesity treatment in Europe, new study shows",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "EU",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "European Medicines Agency"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-27T10:33:00Z",
+      "collectedAt": "2026-12-08T23:31:21.000513879Z",
+      "contentHash": "3c0aba5ccc3d815edf3f2b551e9b3348cebdd791533d6e3f0cfc54a7ad1f9383",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "ema-news",
+          "sourceName": "European Medicines Agency",
+          "sourceTier": "A",
+          "originalUrl": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
         "政策或安全相关"
       ]
     },
@@ -97,102 +193,6 @@
       "importanceReasons": [
         "官方一手来源",
         "高影响事件",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "c24f872c-e3d4-36c1-b210-a1df8370549f",
-      "sourceId": "ema-news",
-      "sourceName": "European Medicines Agency",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines",
-      "canonicalUrl": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines",
-      "titleOriginal": "Executive Director speech at European media workshop on vaccines",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "EU",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "European Medicines Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-27T14:00:00Z",
-      "collectedAt": "2026-12-08T10:54:12.457906226Z",
-      "contentHash": "25524acd955d2cf202e3b754842198dbc0d392fda0011e397b7f7aca2c3569af",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "ema-news",
-          "sourceName": "European Medicines Agency",
-          "sourceTier": "A",
-          "originalUrl": "https://www.ema.europa.eu/en/news/executive-director-speech-european-media-workshop-vaccines"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "10f02843-acba-3485-9c03-42e0dfcc3eca",
-      "sourceId": "ema-news",
-      "sourceName": "European Medicines Agency",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows",
-      "canonicalUrl": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows",
-      "titleOriginal": "Use of GLP-1 medicines shifts towards obesity treatment in Europe, new study shows",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "EU",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "European Medicines Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-27T10:33:00Z",
-      "collectedAt": "2026-12-08T10:54:12.459449118Z",
-      "contentHash": "3c0aba5ccc3d815edf3f2b551e9b3348cebdd791533d6e3f0cfc54a7ad1f9383",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "ema-news",
-          "sourceName": "European Medicines Agency",
-          "sourceTier": "A",
-          "originalUrl": "https://www.ema.europa.eu/en/news/use-glp-1-medicines-shifts-towards-obesity-treatment-europe-new-study-shows"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
         "政策或安全相关"
       ]
     },
