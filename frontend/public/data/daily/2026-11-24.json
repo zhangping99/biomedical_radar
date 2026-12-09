@@ -1,7 +1,103 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-09T13:34:33.166467181Z",
+  "generatedAt": "2026-12-09T14:47:17.112398058Z",
   "articles": [
+    {
+      "id": "f6c7a783-5441-3ea5-9441-700dc59718a5",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07954804",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07954804",
+      "titleOriginal": "Platelet Rich Plasma (PRP)and Cesarean Scar Healing",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Cesarean Section Scar Healing"
+      ],
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "collectedAt": "2026-12-09T14:47:05.277507926Z",
+      "contentHash": "2a2852f71f5d56404e5b29236949a2cb5f2a1fefe47b09f9b6c5c886f8de0247",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07954804"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "074530a5-1c42-3699-b6a9-7a2e60285945",
+      "sourceId": "nature-biotechnology",
+      "sourceName": "Nature Biotechnology",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
+      "canonicalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
+      "titleOriginal": "Modular mRNA-encoded helper proteins enhance DNA delivery",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Nature Biotechnology"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-24T00:00:00Z",
+      "collectedAt": "2026-12-09T14:47:05.621747162Z",
+      "contentHash": "c2ca5f11e1bd424ca0e90c97bbee950fbf301c46e818a6274299ab7ccae0a1bc",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "nature-biotechnology",
+          "sourceName": "Nature Biotechnology",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "e22f2750-a81f-3fac-8217-dfc4d893c4a5",
       "sourceId": "amgen-news-releases",
@@ -419,53 +515,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "074530a5-1c42-3699-b6a9-7a2e60285945",
-      "sourceId": "nature-biotechnology",
-      "sourceName": "Nature Biotechnology",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
-      "canonicalUrl": "https://www.nature.com/articles/s41587-026-03351-6",
-      "titleOriginal": "Modular mRNA-encoded helper proteins enhance DNA delivery",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Nature Biotechnology"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-24T00:00:00Z",
-      "collectedAt": "2026-12-09T00:40:40.416702177Z",
-      "contentHash": "c2ca5f11e1bd424ca0e90c97bbee950fbf301c46e818a6274299ab7ccae0a1bc",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "nature-biotechnology",
-          "sourceName": "Nature Biotechnology",
-          "sourceTier": "A",
-          "originalUrl": "https://www.nature.com/articles/s41587-026-03351-6"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
     },
     {
       "id": "ec4dc13b-ffa6-3f4f-9815-3386619e73a1",
