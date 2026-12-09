@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-08T23:31:23.542763645Z",
+  "generatedAt": "2026-12-09T00:40:44.593325483Z",
   "articles": [
     {
       "id": "cd38e54d-8a3b-3cca-814d-1852afca46b4",
@@ -28,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-28T12:32:18Z",
-      "collectedAt": "2026-12-08T03:29:58.054951761Z",
+      "collectedAt": "2026-12-09T00:40:39.447799001Z",
       "contentHash": "dff8a4556ecb7c6c6475afe86539754493770961951c9b25f64357914bfcd667",
       "generated": false,
       "generatorVersion": null,
@@ -75,7 +75,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-28T12:31:02Z",
-      "collectedAt": "2026-12-08T03:29:58.055453002Z",
+      "collectedAt": "2026-12-09T00:40:39.448434508Z",
       "contentHash": "d8aee7327cd23557718f4cb4315d135777b6629a15d0085e167b6e32ee748996",
       "generated": false,
       "generatorVersion": null,
@@ -89,6 +89,53 @@
           "sourceName": "New England Journal of Medicine",
           "sourceTier": "A",
           "originalUrl": "https://www.nejm.org/doi/full/10.1056/NEJMp2612255?af\u003dR\u0026rss\u003dcurrentIssue"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "d8e8f685-be1f-3ea7-922f-543b88b9183a",
+      "sourceId": "nejm-current-issue",
+      "sourceName": "New England Journal of Medicine",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://www.nejm.org/doi/full/10.1056/NEJMp2612982?af\u003dR\u0026rss\u003dcurrentIssue",
+      "canonicalUrl": "https://www.nejm.org/doi/full/10.1056/NEJMp2612982?af\u003dR\u0026rss\u003dcurrentIssue",
+      "titleOriginal": "The “Food Is Medicine” Movement — Historical Roots and Current Approaches",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "research_publication"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "New England Journal of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-28T12:30:06Z",
+      "collectedAt": "2026-12-09T00:40:39.448648451Z",
+      "contentHash": "1d743eb1002bfebf2490768b9fe04dd2f419302c85c7af3a325a3eba6b9b007f",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "nejm-current-issue",
+          "sourceName": "New England Journal of Medicine",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nejm.org/doi/full/10.1056/NEJMp2612982?af\u003dR\u0026rss\u003dcurrentIssue"
         }
       ],
       "importanceScore": 35,
