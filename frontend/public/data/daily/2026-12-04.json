@@ -1,7 +1,201 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-09T01:26:31.802691659Z",
+  "generatedAt": "2026-12-09T11:15:26.373111553Z",
   "articles": [
+    {
+      "id": "10f14dfd-e6b3-3d62-9d95-767d3e4be8e3",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors",
+      "titleOriginal": "ComposiTCP Double Loaded Suture Anchors",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "collectedAt": "2026-12-09T11:15:23.658822110Z",
+      "contentHash": "37da2b7134eda028563b86076a7aa9f5487a52e011b3f74eca342958f451f0c5",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors"
+        }
+      ],
+      "importanceScore": 65,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "d9dcbdff-e149-39cd-be22-dd0f9d8ecc70",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream",
+      "titleOriginal": "Medline SparkleFresh Denture Adhesive Cream",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-04T00:00:00Z",
+      "collectedAt": "2026-12-09T11:15:23.658995243Z",
+      "contentHash": "24da1af36944617f54e8e7ae7c5ba63522586cc03bf4db90486a1e9b06fb2f68",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream"
+        }
+      ],
+      "importanceScore": 65,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "2d38292e-2e01-3058-83ab-7ff88d3d874c",
+      "sourceId": "ema-news",
+      "sourceName": "European Medicines Agency",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
+      "canonicalUrl": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
+      "titleOriginal": "EMA welcomes publication of new EU pharmaceutical legislation",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "EU",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "European Medicines Agency"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-04T15:38:00Z",
+      "collectedAt": "2026-12-09T11:15:23.130116426Z",
+      "contentHash": "582d50e2d72b0f0afdd5f6523fcbaf092e23c5e1aba5e94d8bea3261c887b7ae",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "ema-news",
+          "sourceName": "European Medicines Agency",
+          "sourceTier": "A",
+          "originalUrl": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "c7109642-cf43-3d0a-995f-65ff3b533008",
+      "sourceId": "ema-news",
+      "sourceName": "European Medicines Agency",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://www.ema.europa.eu/en/news/ema-recommends-first-veterinary-therapeutic-vaccine-eu-wide-authorisation",
+      "canonicalUrl": "https://www.ema.europa.eu/en/news/ema-recommends-first-veterinary-therapeutic-vaccine-eu-wide-authorisation",
+      "titleOriginal": "EMA recommends first veterinary therapeutic vaccine for EU-wide authorisation",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "EU",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "European Medicines Agency"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-04T11:30:00Z",
+      "collectedAt": "2026-12-09T11:15:23.134924675Z",
+      "contentHash": "0ebea741fe4f3cea78816b9ab72044e55456c41f4557003e30821e6225aebce0",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "ema-news",
+          "sourceName": "European Medicines Agency",
+          "sourceTier": "A",
+          "originalUrl": "https://www.ema.europa.eu/en/news/ema-recommends-first-veterinary-therapeutic-vaccine-eu-wide-authorisation"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
     {
       "id": "822984ba-3e00-3390-955e-02901021225b",
       "sourceId": "pubmed-recent",
@@ -564,200 +758,6 @@
       "importanceScore": 35,
       "importanceReasons": [
         "官方一手来源"
-      ]
-    },
-    {
-      "id": "10f14dfd-e6b3-3d62-9d95-767d3e4be8e3",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors",
-      "titleOriginal": "ComposiTCP Double Loaded Suture Anchors",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "collectedAt": "2026-12-08T23:31:21.198399116Z",
-      "contentHash": "37da2b7134eda028563b86076a7aa9f5487a52e011b3f74eca342958f451f0c5",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/compositcp-double-loaded-suture-anchors"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "d9dcbdff-e149-39cd-be22-dd0f9d8ecc70",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream",
-      "titleOriginal": "Medline SparkleFresh Denture Adhesive Cream",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-04T00:00:00Z",
-      "collectedAt": "2026-12-08T23:31:21.198549005Z",
-      "contentHash": "24da1af36944617f54e8e7ae7c5ba63522586cc03bf4db90486a1e9b06fb2f68",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/medline-sparklefresh-denture-adhesive-cream"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "2d38292e-2e01-3058-83ab-7ff88d3d874c",
-      "sourceId": "ema-news",
-      "sourceName": "European Medicines Agency",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
-      "canonicalUrl": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation",
-      "titleOriginal": "EMA welcomes publication of new EU pharmaceutical legislation",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "EU",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "European Medicines Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-04T15:38:00Z",
-      "collectedAt": "2026-12-08T23:31:20.993766064Z",
-      "contentHash": "582d50e2d72b0f0afdd5f6523fcbaf092e23c5e1aba5e94d8bea3261c887b7ae",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "ema-news",
-          "sourceName": "European Medicines Agency",
-          "sourceTier": "A",
-          "originalUrl": "https://www.ema.europa.eu/en/news/ema-welcomes-publication-new-eu-pharmaceutical-legislation"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "c7109642-cf43-3d0a-995f-65ff3b533008",
-      "sourceId": "ema-news",
-      "sourceName": "European Medicines Agency",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.ema.europa.eu/en/news/ema-recommends-first-veterinary-therapeutic-vaccine-eu-wide-authorisation",
-      "canonicalUrl": "https://www.ema.europa.eu/en/news/ema-recommends-first-veterinary-therapeutic-vaccine-eu-wide-authorisation",
-      "titleOriginal": "EMA recommends first veterinary therapeutic vaccine for EU-wide authorisation",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "EU",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "European Medicines Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-04T11:30:00Z",
-      "collectedAt": "2026-12-08T23:31:20.994797888Z",
-      "contentHash": "0ebea741fe4f3cea78816b9ab72044e55456c41f4557003e30821e6225aebce0",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "ema-news",
-          "sourceName": "European Medicines Agency",
-          "sourceTier": "A",
-          "originalUrl": "https://www.ema.europa.eu/en/news/ema-recommends-first-veterinary-therapeutic-vaccine-eu-wide-authorisation"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关"
       ]
     },
     {
