@@ -1,7 +1,54 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-10T16:48:38.366040428Z",
+  "generatedAt": "2026-12-10T18:51:13.379643281Z",
   "articles": [
+    {
+      "id": "40b9762a-ded1-3442-905c-daa921fdc2a3",
+      "sourceId": "cleveland-clinic-news",
+      "sourceName": "Cleveland Clinic Newsroom",
+      "sourceTier": "B",
+      "sourceType": "media",
+      "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/09/why-you-still-need-sunscreen-this-winter",
+      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/12/09/why-you-still-need-sunscreen-this-winter",
+      "titleOriginal": "Why You Still Need Sunscreen This Winter",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "hospital_service",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "hospital",
+          "name": "Cleveland Clinic"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "collectedAt": "2026-12-10T18:50:59.950207037Z",
+      "contentHash": "b0d52e866f0fc063b9a4d70efe33e50de2d13f629a0cb03b8e11229438bc1b11",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "cleveland-clinic-news",
+          "sourceName": "Cleveland Clinic Newsroom",
+          "sourceTier": "B",
+          "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/09/why-you-still-need-sunscreen-this-winter"
+        }
+      ],
+      "importanceScore": 28,
+      "importanceReasons": [
+        "近期更新"
+      ]
+    },
     {
       "id": "558015f4-11ab-3100-9321-99ab12856596",
       "sourceId": "pubmed-recent",
