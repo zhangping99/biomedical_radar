@@ -1,52 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-10T03:39:19.162103215Z",
+  "generatedAt": "2026-12-10T04:32:34.289679955Z",
   "articles": [
-    {
-      "id": "9e850c5c-fe6e-39db-aaeb-4941250ac450",
-      "sourceId": "gsk-press-releases",
-      "sourceName": "GSK Press Releases",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://www.gsk.com/en-gb/media/press-releases/gsk-presents-positive-registrational-data-to-potentially-expand-jideytro/",
-      "canonicalUrl": "https://www.gsk.com/en-gb/media/press-releases/gsk-presents-positive-registrational-data-to-potentially-expand-jideytro",
-      "titleOriginal": "GSK presents positive registrational data to potentially expand Jideytro (zidesamtinib) to first-line ROS1-positive non-small cell lung cancer",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "drug_rd",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "GSK"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-09-14T08:00:00Z",
-      "collectedAt": "2026-12-09T13:34:23.986854647Z",
-      "contentHash": "3c1cfbd0de17273fb789d94e44769c827547bec018f6eb9051a8de7cd4f1a8d0",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "gsk-press-releases",
-          "sourceName": "GSK Press Releases",
-          "sourceTier": "B",
-          "originalUrl": "https://www.gsk.com/en-gb/media/press-releases/gsk-presents-positive-registrational-data-to-potentially-expand-jideytro/"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
-    },
     {
       "id": "6fa0e58a-d0d3-3664-8ac6-3ccf490806d2",
       "sourceId": "amgen-news-releases",
@@ -73,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-09-14T00:00:00Z",
-      "collectedAt": "2026-12-09T13:34:23.146703484Z",
+      "collectedAt": "2026-12-10T04:32:34.235808121Z",
       "contentHash": "3b14ed8a0b64a1e317aa453140d23afea64910f39a6f957cfdfc631bd1983617",
       "generated": false,
       "generatorVersion": null,
@@ -118,7 +73,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-09-14T00:00:00Z",
-      "collectedAt": "2026-12-09T13:34:23.748614609Z",
+      "collectedAt": "2026-12-10T04:32:28.181047264Z",
       "contentHash": "c93e650d7c5afd31412a9a1d6a9b363338a960a2a46d74fd9864e54002f2d602",
       "generated": false,
       "generatorVersion": null,
@@ -132,6 +87,51 @@
           "sourceName": "Sanofi Press Releases",
           "sourceTier": "B",
           "originalUrl": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-09-14-13-03-56-3361178"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
+    },
+    {
+      "id": "9e850c5c-fe6e-39db-aaeb-4941250ac450",
+      "sourceId": "gsk-press-releases",
+      "sourceName": "GSK Press Releases",
+      "sourceTier": "B",
+      "sourceType": "company",
+      "originalUrl": "https://www.gsk.com/en-gb/media/press-releases/gsk-presents-positive-registrational-data-to-potentially-expand-jideytro/",
+      "canonicalUrl": "https://www.gsk.com/en-gb/media/press-releases/gsk-presents-positive-registrational-data-to-potentially-expand-jideytro",
+      "titleOriginal": "GSK presents positive registrational data to potentially expand Jideytro (zidesamtinib) to first-line ROS1-positive non-small cell lung cancer",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "drug_rd",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "company",
+          "name": "GSK"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-09-14T08:00:00Z",
+      "collectedAt": "2026-12-09T13:34:23.986854647Z",
+      "contentHash": "3c1cfbd0de17273fb789d94e44769c827547bec018f6eb9051a8de7cd4f1a8d0",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "gsk-press-releases",
+          "sourceName": "GSK Press Releases",
+          "sourceTier": "B",
+          "originalUrl": "https://www.gsk.com/en-gb/media/press-releases/gsk-presents-positive-registrational-data-to-potentially-expand-jideytro/"
         }
       ],
       "importanceScore": 20,
