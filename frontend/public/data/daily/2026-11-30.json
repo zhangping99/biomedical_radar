@@ -1,7 +1,56 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-10T18:51:13.379643281Z",
+  "generatedAt": "2026-12-10T19:38:56.058413873Z",
   "articles": [
+    {
+      "id": "8e455580-bf21-3904-ae11-5adafd5e241e",
+      "sourceId": "fda-medwatch-alerts",
+      "sourceName": "FDA MedWatch Safety Alerts",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+      "titleOriginal": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-30T05:00:00Z",
+      "collectedAt": "2026-12-10T19:38:52.763450420Z",
+      "contentHash": "437f609087dffe0c52e1d42923be0742316a7ec0b5d914150db2c0018f22844d",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-medwatch-alerts",
+          "sourceName": "FDA MedWatch Safety Alerts",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide"
+        }
+      ],
+      "importanceScore": 65,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关"
+      ]
+    },
     {
       "id": "70931b83-ef87-3dba-acae-d5ff6a995a94",
       "sourceId": "nature-reviews-cancer",
@@ -236,55 +285,6 @@
       "importanceScore": 50,
       "importanceReasons": [
         "官方一手来源",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "8e455580-bf21-3904-ae11-5adafd5e241e",
-      "sourceId": "fda-medwatch-alerts",
-      "sourceName": "FDA MedWatch Safety Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
-      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
-      "titleOriginal": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-30T05:00:00Z",
-      "collectedAt": "2026-12-10T02:58:09.310124552Z",
-      "contentHash": "437f609087dffe0c52e1d42923be0742316a7ec0b5d914150db2c0018f22844d",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-medwatch-alerts",
-          "sourceName": "FDA MedWatch Safety Alerts",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
         "政策或安全相关"
       ]
     },
@@ -902,56 +902,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "a47d2b97-eec7-3244-89da-ce89f5acbc01",
-      "sourceId": "fda-drug-news",
-      "sourceName": "U.S. Food and Drug Administration - Drugs",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/science-research/pediatrics/fda-pediatric-safety-communications",
-      "canonicalUrl": "https://www.fda.gov/science-research/pediatrics/fda-pediatric-safety-communications",
-      "titleOriginal": "FDA Pediatric Safety Communications",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-30T18:42:19Z",
-      "collectedAt": "2026-12-02T13:51:43.553423177Z",
-      "contentHash": "6e6e08fde501d50fa4bb8cb5ceb504d158cf93175f20b546f1cb4d91f238867a",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-drug-news",
-          "sourceName": "U.S. Food and Drug Administration - Drugs",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/science-research/pediatrics/fda-pediatric-safety-communications"
-        }
-      ],
-      "importanceScore": 73,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "近期更新"
-      ]
     },
     {
       "id": "094a483f-cef0-3463-998d-32b260583e9e",
