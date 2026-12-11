@@ -1,7 +1,52 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-11T18:06:29.878504782Z",
+  "generatedAt": "2026-12-11T20:02:05.598167932Z",
   "articles": [
+    {
+      "id": "5b325f11-2bb4-3470-a467-82f054cd1577",
+      "sourceId": "cleveland-clinic-news",
+      "sourceName": "Cleveland Clinic Newsroom",
+      "sourceTier": "B",
+      "sourceType": "media",
+      "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/13/cleveland-clinic-opens-teaching-kitchen-and-food-pantry-on-clevelands-east-side",
+      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/11/13/cleveland-clinic-opens-teaching-kitchen-and-food-pantry-on-clevelands-east-side",
+      "titleOriginal": "Cleveland Clinic Opens Teaching Kitchen and Food Pantry on Cleveland\u0027s East Side",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "hospital_service",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "hospital",
+          "name": "Cleveland Clinic"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-13T00:00:00Z",
+      "collectedAt": "2026-12-11T20:02:03.811312491Z",
+      "contentHash": "d03f5c6609098f5bf25f0c0ae7d7a022964f2fb29b5bd82f0cec09a2cd1cc723",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "cleveland-clinic-news",
+          "sourceName": "Cleveland Clinic Newsroom",
+          "sourceTier": "B",
+          "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/13/cleveland-clinic-opens-teaching-kitchen-and-food-pantry-on-clevelands-east-side"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
+    },
     {
       "id": "bba8d4ea-2c4e-3f3d-a3d9-c1a837f96afd",
       "sourceId": "hengrui-focus-news",
@@ -317,51 +362,6 @@
           "sourceName": "Merck News Releases",
           "sourceTier": "B",
           "originalUrl": "https://www.merck.com/news/merck-receives-positive-eu-chmp-opinion-to-expand-marketing-authorization-for-enflonsia-clesrovimab-to-include-children-up-to-24-months-of-age-who-remain-vulnerable-to-severe-rsv-disease-throu/"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
-    },
-    {
-      "id": "5b325f11-2bb4-3470-a467-82f054cd1577",
-      "sourceId": "cleveland-clinic-news",
-      "sourceName": "Cleveland Clinic Newsroom",
-      "sourceTier": "B",
-      "sourceType": "media",
-      "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/13/cleveland-clinic-opens-teaching-kitchen-and-food-pantry-on-clevelands-east-side",
-      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/11/13/cleveland-clinic-opens-teaching-kitchen-and-food-pantry-on-clevelands-east-side",
-      "titleOriginal": "Cleveland Clinic Opens Teaching Kitchen and Food Pantry on Cleveland\u0027s East Side",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "hospital_service",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "hospital",
-          "name": "Cleveland Clinic"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-13T00:00:00Z",
-      "collectedAt": "2026-12-10T18:50:59.949826096Z",
-      "contentHash": "d03f5c6609098f5bf25f0c0ae7d7a022964f2fb29b5bd82f0cec09a2cd1cc723",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "cleveland-clinic-news",
-          "sourceName": "Cleveland Clinic Newsroom",
-          "sourceTier": "B",
-          "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/13/cleveland-clinic-opens-teaching-kitchen-and-food-pantry-on-clevelands-east-side"
         }
       ],
       "importanceScore": 20,
