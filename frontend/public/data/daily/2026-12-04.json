@@ -1,52 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-11T00:36:18.857489911Z",
+  "generatedAt": "2026-12-11T10:13:19.707510698Z",
   "articles": [
-    {
-      "id": "8f4ca5f2-5ca9-323e-9c02-f4d64ddf3ccd",
-      "sourceId": "abbvie-news",
-      "sourceName": "AbbVie News",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline",
-      "canonicalUrl": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline",
-      "titleOriginal": "AbbVie and Genmab Provide Update on Epcoritamab Regulatory Timeline",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "pharma_biotech",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "AbbVie"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-04T18:05:00Z",
-      "collectedAt": "2026-12-11T00:36:17.541228831Z",
-      "contentHash": "bf062250dcca71f5245708ece664ea143e440b39cc0c1516fcead7501d888e93",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "abbvie-news",
-          "sourceName": "AbbVie News",
-          "sourceTier": "B",
-          "originalUrl": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
-    },
     {
       "id": "10f14dfd-e6b3-3d62-9d95-767d3e4be8e3",
       "sourceId": "health-canada-health-products",
@@ -73,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-04T00:00:00Z",
-      "collectedAt": "2026-12-10T19:38:54.984708398Z",
+      "collectedAt": "2026-12-11T10:13:18.290243645Z",
       "contentHash": "37da2b7134eda028563b86076a7aa9f5487a52e011b3f74eca342958f451f0c5",
       "generated": false,
       "generatorVersion": null,
@@ -122,7 +77,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-04T00:00:00Z",
-      "collectedAt": "2026-12-10T19:38:54.984785510Z",
+      "collectedAt": "2026-12-11T10:13:18.290348202Z",
       "contentHash": "24da1af36944617f54e8e7ae7c5ba63522586cc03bf4db90486a1e9b06fb2f68",
       "generated": false,
       "generatorVersion": null,
@@ -171,7 +126,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-04T15:38:00Z",
-      "collectedAt": "2026-12-10T19:38:52.865850322Z",
+      "collectedAt": "2026-12-11T10:13:15.549809483Z",
       "contentHash": "582d50e2d72b0f0afdd5f6523fcbaf092e23c5e1aba5e94d8bea3261c887b7ae",
       "generated": false,
       "generatorVersion": null,
@@ -219,7 +174,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-04T11:30:00Z",
-      "collectedAt": "2026-12-10T19:38:52.866939281Z",
+      "collectedAt": "2026-12-11T10:13:15.550353150Z",
       "contentHash": "0ebea741fe4f3cea78816b9ab72044e55456c41f4557003e30821e6225aebce0",
       "generated": false,
       "generatorVersion": null,
@@ -240,6 +195,51 @@
         "官方一手来源",
         "政策或安全相关"
       ]
+    },
+    {
+      "id": "8f4ca5f2-5ca9-323e-9c02-f4d64ddf3ccd",
+      "sourceId": "abbvie-news",
+      "sourceName": "AbbVie News",
+      "sourceTier": "B",
+      "sourceType": "company",
+      "originalUrl": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline",
+      "canonicalUrl": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline",
+      "titleOriginal": "AbbVie and Genmab Provide Update on Epcoritamab Regulatory Timeline",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "pharma_biotech",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "company",
+          "name": "AbbVie"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-04T18:05:00Z",
+      "collectedAt": "2026-12-11T00:36:17.541228831Z",
+      "contentHash": "bf062250dcca71f5245708ece664ea143e440b39cc0c1516fcead7501d888e93",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "abbvie-news",
+          "sourceName": "AbbVie News",
+          "sourceTier": "B",
+          "originalUrl": "https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
     },
     {
       "id": "86bb41c7-9fc5-384d-89d6-0b4a88139a54",
