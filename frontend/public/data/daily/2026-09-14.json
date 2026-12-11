@@ -1,7 +1,56 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-11T17:05:48.855870986Z",
+  "generatedAt": "2026-12-11T18:06:29.878504782Z",
   "articles": [
+    {
+      "id": "dbb56017-23b8-3c66-adbe-4f41e115f644",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07818668",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07818668",
+      "titleOriginal": "tACS for Self-Other Boundary in Schizophrenia",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Schizophrenia / Schizoaffective Disorder"
+      ],
+      "publishedAt": "2026-09-14T00:00:00Z",
+      "collectedAt": "2026-12-11T18:06:04.018681251Z",
+      "contentHash": "2927cd245788627b623201fbec9639e02209c9396372489dbdcb4a740ad26523",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07818668"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "c09cf896-4082-31b8-ae74-caed0a130788",
       "sourceId": "sanofi-press-releases",

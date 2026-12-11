@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-11T17:05:48.855870986Z",
+  "generatedAt": "2026-12-11T18:06:29.878504782Z",
   "articles": [
     {
       "id": "7dad27ad-286e-3a66-b274-6f5b72909103",
@@ -28,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-05T12:30:02Z",
-      "collectedAt": "2026-12-10T16:48:20.005291295Z",
+      "collectedAt": "2026-12-11T18:06:04.439930276Z",
       "contentHash": "47cc14864dabc26c4157b3639095c8b7f69447bd1235c3ebc47f79b9921c5309",
       "generated": false,
       "generatorVersion": null,
@@ -75,7 +75,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-05T12:30:02Z",
-      "collectedAt": "2026-12-10T16:48:20.005656067Z",
+      "collectedAt": "2026-12-11T18:06:04.440285211Z",
       "contentHash": "0b7bb50bd4914b86821e77566f4b4d5cb3a5c0fdd8a6ee3a36ee770b70e1fc56",
       "generated": false,
       "generatorVersion": null,
@@ -123,7 +123,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-05T12:30:02Z",
-      "collectedAt": "2026-12-10T16:48:20.005760955Z",
+      "collectedAt": "2026-12-11T18:06:04.440400175Z",
       "contentHash": "60c01f0dae9c847b3d3e3892d713ed98a57eafec63573f14017436156b560bb6",
       "generated": false,
       "generatorVersion": null,
@@ -170,7 +170,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-05T12:30:02Z",
-      "collectedAt": "2026-12-10T16:48:20.006063652Z",
+      "collectedAt": "2026-12-11T18:06:04.440646997Z",
       "contentHash": "5dd64a72e9f32887606d992857ebc117c413eca09852f75c61a31e9a537c96b7",
       "generated": false,
       "generatorVersion": null,
@@ -184,6 +184,53 @@
           "sourceName": "New England Journal of Medicine",
           "sourceTier": "A",
           "originalUrl": "https://www.nejm.org/doi/full/10.1056/NEJMp2613252?af\u003dR\u0026rss\u003dcurrentIssue"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "5d73d3fc-1da7-3d24-95e7-cd32684735e1",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43169498/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43169498",
+      "titleOriginal": "Effect of Low-Dose Esketamine on Fospropofol Disodium-Induced Paresthesia and Postoperative Recovery in Women Undergoing Laparoscopic Surgery: A Prospective, Randomized, Double-Blind, Controlled Trial.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "collectedAt": "2026-12-11T18:06:04.411276693Z",
+      "contentHash": "e8306a37863400e579c0c299a82ead0f4240395a9a82cbeb0737b918322f3dcb",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43169498/"
         }
       ],
       "importanceScore": 35,
