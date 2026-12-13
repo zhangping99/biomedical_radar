@@ -1,7 +1,56 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-13T13:24:50.479539429Z",
+  "generatedAt": "2026-12-13T15:56:14.618959144Z",
   "articles": [
+    {
+      "id": "338cac77-f165-3570-9fd1-49f60f171b38",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07940491",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07940491",
+      "titleOriginal": "The Proteome of Chronic Urticaria",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Chronic Urticaria"
+      ],
+      "publishedAt": "2026-11-16T00:00:00Z",
+      "collectedAt": "2026-12-13T15:55:44.133328094Z",
+      "contentHash": "55628878424d3b04f1674e8ac9254c06011ff324b10e21cbadeb633ae99b9b53",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07940491"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "06976f67-665a-31e8-96f1-bcab3fb3b024",
       "sourceId": "hengrui-focus-news",
@@ -181,55 +230,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "338cac77-f165-3570-9fd1-49f60f171b38",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT07940491",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07940491",
-      "titleOriginal": "The Proteome of Chronic Urticaria",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Chronic Urticaria"
-      ],
-      "publishedAt": "2026-11-16T00:00:00Z",
-      "collectedAt": "2026-12-12T16:51:44.035465619Z",
-      "contentHash": "55628878424d3b04f1674e8ac9254c06011ff324b10e21cbadeb633ae99b9b53",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT07940491"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
     },
     {
       "id": "d9220f56-548a-3922-9966-227c25b5473b",
