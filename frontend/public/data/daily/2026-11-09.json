@@ -1,7 +1,58 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T21:54:58.292456450Z",
+  "generatedAt": "2026-12-16T22:11:50.718885256Z",
   "articles": [
+    {
+      "id": "fe17792b-85ff-3c86-ab59-8ccdf5d0b5c2",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07925255",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07925255",
+      "titleOriginal": "Daily, Weekly, or Event-driven Doxycycline for STI Prevention Among Men Who Have Sex With Men (MSM) Engaging in Chemsex: The DOSE Non-inferiority Trial",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Gonorrhea",
+        "Chlamydia",
+        "Syphilis"
+      ],
+      "publishedAt": "2026-11-09T00:00:00Z",
+      "collectedAt": "2026-12-16T22:11:06.848101245Z",
+      "contentHash": "ab07828c405bc44ee27405f50bfb29a14d7904616874b921f536952003e2cba7",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07925255"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "4fb31294-ba92-3581-8f97-3723664f4049",
       "sourceId": "hengrui-focus-news",
@@ -46,57 +97,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "fe17792b-85ff-3c86-ab59-8ccdf5d0b5c2",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT07925255",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07925255",
-      "titleOriginal": "Daily, Weekly, or Event-driven Doxycycline for STI Prevention Among Men Who Have Sex With Men (MSM) Engaging in Chemsex: The DOSE Non-inferiority Trial",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Gonorrhea",
-        "Chlamydia",
-        "Syphilis"
-      ],
-      "publishedAt": "2026-11-09T00:00:00Z",
-      "collectedAt": "2026-12-16T13:26:28.341740405Z",
-      "contentHash": "ab07828c405bc44ee27405f50bfb29a14d7904616874b921f536952003e2cba7",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT07925255"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
     },
     {
       "id": "46ccc797-b377-3c7e-9af7-a07a466f61c0",
