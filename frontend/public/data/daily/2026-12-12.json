@@ -1,7 +1,54 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T15:22:19.807600417Z",
+  "generatedAt": "2026-12-16T21:54:58.292456450Z",
   "articles": [
+    {
+      "id": "5377fe03-31ef-3de7-bf0b-7f9d34366885",
+      "sourceId": "abbvie-news",
+      "sourceName": "AbbVie News",
+      "sourceTier": "B",
+      "sourceType": "company",
+      "originalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+      "canonicalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+      "titleOriginal": "Epcoritamab Plus Lenalidomide Reduced the Risk of Disease Progression or Death Compared to Standard Chemoimmunotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "drug_rd",
+      "eventTypes": [
+        "phase_3_result"
+      ],
+      "entities": [
+        {
+          "type": "company",
+          "name": "AbbVie"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-12T13:00:00Z",
+      "collectedAt": "2026-12-16T21:54:58.094471830Z",
+      "contentHash": "cfbd96f408fc0c5205f97eed364052ab0f33f061b21b51dc8416384a0bfbc1e0",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "abbvie-news",
+          "sourceName": "AbbVie News",
+          "sourceTier": "B",
+          "originalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "高影响事件"
+      ]
+    },
     {
       "id": "495db08f-1939-385f-b2ee-f367143e5fdb",
       "sourceId": "pubmed-recent",
@@ -235,53 +282,6 @@
       "importanceScore": 35,
       "importanceReasons": [
         "官方一手来源"
-      ]
-    },
-    {
-      "id": "5377fe03-31ef-3de7-bf0b-7f9d34366885",
-      "sourceId": "abbvie-news",
-      "sourceName": "AbbVie News",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
-      "canonicalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
-      "titleOriginal": "Epcoritamab Plus Lenalidomide Reduced the Risk of Disease Progression or Death Compared to Standard Chemoimmunotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "drug_rd",
-      "eventTypes": [
-        "phase_3_result"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "AbbVie"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-12T13:00:00Z",
-      "collectedAt": "2026-12-16T08:59:03.374346651Z",
-      "contentHash": "cfbd96f408fc0c5205f97eed364052ab0f33f061b21b51dc8416384a0bfbc1e0",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "abbvie-news",
-          "sourceName": "AbbVie News",
-          "sourceTier": "B",
-          "originalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "高影响事件"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T15:22:19.807600417Z",
+  "generatedAt": "2026-12-16T21:54:58.292456450Z",
   "articles": [
     {
       "id": "2d2f590f-e29b-3286-b949-1ea2b708b367",
@@ -28,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-19T00:00:00Z",
-      "collectedAt": "2026-12-16T08:59:00.658576579Z",
+      "collectedAt": "2026-12-16T21:54:56.101462777Z",
       "contentHash": "a1c505fe778478d1a4e37046e302d8799b2e9a8b185c773ae060e757035af6e9",
       "generated": false,
       "generatorVersion": null,
@@ -75,7 +75,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-19T06:55:04Z",
-      "collectedAt": "2026-12-16T08:59:05.325288835Z",
+      "collectedAt": "2026-12-16T21:54:56.219539537Z",
       "contentHash": "ac1dab220bece48855e93b4fd291e3f7eec028913a2fdad3090f0e01ece38dfa",
       "generated": false,
       "generatorVersion": null,
@@ -89,6 +89,51 @@
           "sourceName": "GSK Press Releases",
           "sourceTier": "B",
           "originalUrl": "https://www.gsk.com/en-gb/media/press-releases/velzatinib-granted-orphan-drug-designation-odd-in-japan-in-gist/"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
+    },
+    {
+      "id": "47feff3e-33d2-3b0a-9c6c-f8186d5db9a6",
+      "sourceId": "hengrui-focus-news",
+      "sourceName": "Jiangsu Hengrui Pharmaceuticals Focus News",
+      "sourceTier": "B",
+      "sourceType": "company",
+      "originalUrl": "https://www.hengrui.com/media/detail-1075.html",
+      "canonicalUrl": "https://www.hengrui.com/media/detail-1075.html",
+      "titleOriginal": "恒瑞医药连续三年蝉联“福布斯中国创新力企业50强”,持续创新驱动高质量发展",
+      "titleZh": "恒瑞医药连续三年蝉联“福布斯中国创新力企业50强”,持续创新驱动高质量发展",
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "zh-CN",
+      "region": "CN",
+      "category": "pharma_biotech",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "company",
+          "name": "恒瑞医药"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-19T00:00:00Z",
+      "collectedAt": "2026-12-16T21:54:57.885954076Z",
+      "contentHash": "2526e6be49f0ce97eb7e53fe5af2ff1c9707cee58ef261f5ecaf1f9f2e8edead",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "hengrui-focus-news",
+          "sourceName": "Jiangsu Hengrui Pharmaceuticals Focus News",
+          "sourceTier": "B",
+          "originalUrl": "https://www.hengrui.com/media/detail-1075.html"
         }
       ],
       "importanceScore": 20,
@@ -134,51 +179,6 @@
           "sourceName": "Merck News Releases",
           "sourceTier": "B",
           "originalUrl": "https://www.merck.com/news/merck-and-isomorphic-labs-enter-strategic-research-collaboration/"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
-    },
-    {
-      "id": "47feff3e-33d2-3b0a-9c6c-f8186d5db9a6",
-      "sourceId": "hengrui-focus-news",
-      "sourceName": "Jiangsu Hengrui Pharmaceuticals Focus News",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://www.hengrui.com/media/detail-1075.html",
-      "canonicalUrl": "https://www.hengrui.com/media/detail-1075.html",
-      "titleOriginal": "恒瑞医药连续三年蝉联“福布斯中国创新力企业50强”,持续创新驱动高质量发展",
-      "titleZh": "恒瑞医药连续三年蝉联“福布斯中国创新力企业50强”,持续创新驱动高质量发展",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "pharma_biotech",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "恒瑞医药"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-19T00:00:00Z",
-      "collectedAt": "2026-12-16T08:59:03.088871556Z",
-      "contentHash": "2526e6be49f0ce97eb7e53fe5af2ff1c9707cee58ef261f5ecaf1f9f2e8edead",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "hengrui-focus-news",
-          "sourceName": "Jiangsu Hengrui Pharmaceuticals Focus News",
-          "sourceTier": "B",
-          "originalUrl": "https://www.hengrui.com/media/detail-1075.html"
         }
       ],
       "importanceScore": 20,

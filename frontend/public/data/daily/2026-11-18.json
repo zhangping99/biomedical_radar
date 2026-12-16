@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T15:22:19.807600417Z",
+  "generatedAt": "2026-12-16T21:54:58.292456450Z",
   "articles": [
     {
       "id": "5e1d3386-18d1-3be4-8c2a-3933bbd46646",
@@ -28,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-18T00:00:00Z",
-      "collectedAt": "2026-12-16T08:59:00.659394249Z",
+      "collectedAt": "2026-12-16T21:54:56.102039368Z",
       "contentHash": "40a68cd207148691f2b8d222cf1c344fc51037f6df3991305182f0c1757c9adb",
       "generated": false,
       "generatorVersion": null,
@@ -48,6 +48,51 @@
       "importanceReasons": [
         "高影响事件"
       ]
+    },
+    {
+      "id": "59b7025d-2b01-3979-ab62-d112734b6607",
+      "sourceId": "3sbio-news",
+      "sourceName": "三生制药新闻",
+      "sourceTier": "B",
+      "sourceType": "company",
+      "originalUrl": "https://www.3sbio.com/news/details.aspx?id\u003d371",
+      "canonicalUrl": "https://www.3sbio.com/news/details.aspx?id\u003d371",
+      "titleOriginal": "2026 ESMO口头报告 | CCORG-001研究:rhTPO预防肿瘤治疗相关性血小板减少及心脏损伤的多中心随机对照试验(摘要号:3894O)",
+      "titleZh": "2026 ESMO口头报告 | CCORG-001研究:rhTPO预防肿瘤治疗相关性血小板减少及心脏损伤的多中心随机对照试验(摘要号:3894O)",
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "zh-CN",
+      "region": "CN",
+      "category": "drug_rd",
+      "eventTypes": [
+        "research_publication"
+      ],
+      "entities": [
+        {
+          "type": "company",
+          "name": "三生制药"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-18T00:00:00Z",
+      "collectedAt": "2026-12-16T21:54:58.236421134Z",
+      "contentHash": "2f912d88a222117bfe5c9b39f1d91b9c745ace90cb6a8d0a285455002f69a3f4",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "3sbio-news",
+          "sourceName": "三生制药新闻",
+          "sourceTier": "B",
+          "originalUrl": "https://www.3sbio.com/news/details.aspx?id\u003d371"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
     },
     {
       "id": "5bcbaea8-95ad-3e92-8317-13395333a24e",
@@ -89,51 +134,6 @@
           "sourceName": "Merck News Releases",
           "sourceTier": "B",
           "originalUrl": "https://www.merck.com/news/thomas-h-glocer-to-retire-from-merck-board-of-directors-in-may-2027-douglas-m-baker-jr-appointed-independent-lead-director/"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
-    },
-    {
-      "id": "59b7025d-2b01-3979-ab62-d112734b6607",
-      "sourceId": "3sbio-news",
-      "sourceName": "三生制药新闻",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://www.3sbio.com/news/details.aspx?id\u003d371",
-      "canonicalUrl": "https://www.3sbio.com/news/details.aspx?id\u003d371",
-      "titleOriginal": "2026 ESMO口头报告 | CCORG-001研究:rhTPO预防肿瘤治疗相关性血小板减少及心脏损伤的多中心随机对照试验(摘要号:3894O)",
-      "titleZh": "2026 ESMO口头报告 | CCORG-001研究:rhTPO预防肿瘤治疗相关性血小板减少及心脏损伤的多中心随机对照试验(摘要号:3894O)",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "drug_rd",
-      "eventTypes": [
-        "research_publication"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "三生制药"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-18T00:00:00Z",
-      "collectedAt": "2026-12-16T08:59:06.252523752Z",
-      "contentHash": "2f912d88a222117bfe5c9b39f1d91b9c745ace90cb6a8d0a285455002f69a3f4",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "3sbio-news",
-          "sourceName": "三生制药新闻",
-          "sourceTier": "B",
-          "originalUrl": "https://www.3sbio.com/news/details.aspx?id\u003d371"
         }
       ],
       "importanceScore": 20,
