@@ -1,7 +1,57 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T08:59:06.320344087Z",
+  "generatedAt": "2026-12-16T13:26:30.467427Z",
   "articles": [
+    {
+      "id": "24c5e584-e60b-3564-a5a5-714fd90c7740",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07876024",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07876024",
+      "titleOriginal": "Comparative Evaluation of Intranasal Atomized Midazalom Combined With Nitrous Oxide Versus Nitrous Oxide Monotherapy",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Dental Anxiety in Children",
+        "Child Behaviour"
+      ],
+      "publishedAt": "2026-10-15T00:00:00Z",
+      "collectedAt": "2026-12-16T13:26:28.335492218Z",
+      "contentHash": "31211caec9a92f3b11324f2e2fe1afdba581e02d86250492c00701dd8296ba93",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07876024"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "94dd0924-23a4-3802-ae56-aa5fd026181d",
       "sourceId": "fda-medwatch-alerts",

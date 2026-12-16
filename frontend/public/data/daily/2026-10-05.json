@@ -1,7 +1,57 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-16T08:59:06.320344087Z",
+  "generatedAt": "2026-12-16T13:26:30.467427Z",
   "articles": [
+    {
+      "id": "00cffd64-ad1e-33ad-8552-7107239511a7",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07857590",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07857590",
+      "titleOriginal": "APPETE INTAKE: A Study on the Effects of Adding an Appetite Engine to a Nutritional Drink",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Appetite Regulation"
+      ],
+      "publishedAt": "2026-10-05T00:00:00Z",
+      "collectedAt": "2026-12-16T13:26:28.334750631Z",
+      "contentHash": "c60f155d093b1b89b18916efbf65e07608f709d951d99873d3f1d29d00ecb6fe",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07857590"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
     {
       "id": "97a91cb6-9a6e-3cb6-a05d-a800352be720",
       "sourceId": "fda-medwatch-alerts",
