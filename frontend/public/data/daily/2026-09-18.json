@@ -1,52 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-17T10:28:03.825952568Z",
+  "generatedAt": "2026-12-17T13:46:42.068500755Z",
   "articles": [
-    {
-      "id": "93ef6ac3-6fdf-3570-ab21-3b3f722ad46c",
-      "sourceId": "abbvie-news",
-      "sourceName": "AbbVie News",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://news.abbvie.com/2026-09-18-AbbVie-Highlights-New-Real-World-Data-Supporting-the-Effectiveness-of-VRAYLAR-R-cariprazine-at-Psych-Congress-2026",
-      "canonicalUrl": "https://news.abbvie.com/2026-09-18-AbbVie-Highlights-New-Real-World-Data-Supporting-the-Effectiveness-of-VRAYLAR-R-cariprazine-at-Psych-Congress-2026",
-      "titleOriginal": "AbbVie Highlights New Real-World Data Supporting the Effectiveness of VRAYLAR® (cariprazine) at Psych Congress 2026",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "pharma_biotech",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "AbbVie"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-09-18T12:30:00Z",
-      "collectedAt": "2026-10-01T07:44:43.909435034Z",
-      "contentHash": "b9671acb4ce0f2177bb5bdb46e310b4b8350a3ba325f1d9a85a966d47d5f59d2",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "abbvie-news",
-          "sourceName": "AbbVie News",
-          "sourceTier": "B",
-          "originalUrl": "https://news.abbvie.com/2026-09-18-AbbVie-Highlights-New-Real-World-Data-Supporting-the-Effectiveness-of-VRAYLAR-R-cariprazine-at-Psych-Congress-2026"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
-    },
     {
       "id": "91d7bbf3-67a8-3af9-955f-e930ae235c47",
       "sourceId": "lilly-news-releases",
@@ -382,55 +337,6 @@
         "高影响事件",
         "政策或安全相关",
         "近期更新"
-      ]
-    },
-    {
-      "id": "aee32a64-5fd5-36c4-bd29-ab92182d3632",
-      "sourceId": "fda-drug-news",
-      "sourceName": "U.S. Food and Drug Administration - Drugs",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/drugs/science-and-research-drugs/cder-streamlined-nonclinical-studies-and-acceptable-new-approach-methodologies-nams",
-      "canonicalUrl": "https://www.fda.gov/drugs/science-and-research-drugs/cder-streamlined-nonclinical-studies-and-acceptable-new-approach-methodologies-nams",
-      "titleOriginal": "CDER Streamlined Nonclinical Studies and Acceptable New Approach Methodologies (NAMs)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-09-18T13:31:56Z",
-      "collectedAt": "2026-09-21T15:05:52.285590678Z",
-      "contentHash": "bb67a2e3f15c46783a18b91aed5ad2768b57333d45c913cd538f8ee9ba1e01b8",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-drug-news",
-          "sourceName": "U.S. Food and Drug Administration - Drugs",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/drugs/science-and-research-drugs/cder-streamlined-nonclinical-studies-and-acceptable-new-approach-methodologies-nams"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关"
       ]
     },
     {
