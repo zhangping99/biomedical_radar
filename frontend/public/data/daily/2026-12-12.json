@@ -1,54 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-17T18:37:00.944648561Z",
+  "generatedAt": "2026-12-17T18:59:45.997886886Z",
   "articles": [
-    {
-      "id": "5377fe03-31ef-3de7-bf0b-7f9d34366885",
-      "sourceId": "abbvie-news",
-      "sourceName": "AbbVie News",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
-      "canonicalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
-      "titleOriginal": "Epcoritamab Plus Lenalidomide Reduced the Risk of Disease Progression or Death Compared to Standard Chemoimmunotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "drug_rd",
-      "eventTypes": [
-        "phase_3_result"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "AbbVie"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-12T13:00:00Z",
-      "collectedAt": "2026-12-17T18:36:59.303822983Z",
-      "contentHash": "cfbd96f408fc0c5205f97eed364052ab0f33f061b21b51dc8416384a0bfbc1e0",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "abbvie-news",
-          "sourceName": "AbbVie News",
-          "sourceTier": "B",
-          "originalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "高影响事件"
-      ]
-    },
     {
       "id": "495db08f-1939-385f-b2ee-f367143e5fdb",
       "sourceId": "pubmed-recent",
@@ -75,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-12T00:00:00Z",
-      "collectedAt": "2026-12-17T08:23:25.012279733Z",
+      "collectedAt": "2026-12-17T18:59:44.051223490Z",
       "contentHash": "06b7d881eaadb732cf842a9a406997785a4f14f362cc4ebe6111a6e51a333728",
       "generated": false,
       "generatorVersion": null,
@@ -89,6 +42,147 @@
           "sourceName": "PubMed",
           "sourceTier": "A",
           "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43180444/"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "d09efeb8-0510-31a4-95b2-b7e293a2f2e6",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179470/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179470",
+      "titleOriginal": "Liposomal bupivacaine versus conventional bupivacaine for postoperative analgesia after posterior cervical unilateral open-door laminoplasty: a randomized controlled trial.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "research_publication"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "collectedAt": "2026-12-17T18:59:44.051395081Z",
+      "contentHash": "2f3625a872ce1d44fa58c745ca9ff0fb368006f9b3e2c7889fd7aef0b75a8d1e",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179470/"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "f0bc8f02-759c-305a-99ba-a3271a324eff",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179457/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179457",
+      "titleOriginal": "Effectiveness of executive function training on mathematical performance in children with dyscalculia: a randomized controlled trial.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "collectedAt": "2026-12-17T18:59:44.051487785Z",
+      "contentHash": "536ae5c0698cad77a1879d5f484681bcc6091a0350f70b6d7a9a1e8d9482ae0f",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179457/"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "35bccd2e-97cf-38e6-82b2-060272885c04",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179397/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179397",
+      "titleOriginal": "Pharmacist-prescribed HIV pre-exposure and post-exposure prophylaxis: a systematic review with quality assessment of clinical guidelines and protocols.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "research_publication"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "collectedAt": "2026-12-17T18:59:44.051572019Z",
+      "contentHash": "8b6b9cb149b8e6e495f7dce1fae27bc2d22ab4d233125a07be4116753e7adc3e",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179397/"
         }
       ],
       "importanceScore": 35,
@@ -122,7 +216,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-12T00:00:00Z",
-      "collectedAt": "2026-12-17T08:23:25.012660543Z",
+      "collectedAt": "2026-12-17T18:59:44.051657725Z",
       "contentHash": "545645d1095a4b3f8588f6023fff4a6f9c7f32bb7e95d07054dce09931a11e9d",
       "generated": false,
       "generatorVersion": null,
@@ -136,6 +230,100 @@
           "sourceName": "PubMed",
           "sourceTier": "A",
           "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179389/"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "9702b5f3-8a35-3c28-b666-2acc2e558717",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179334/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179334",
+      "titleOriginal": "Endoscopic assessment of stone size during ureteroscopy: a systematic review of methods and accuracy.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "collectedAt": "2026-12-17T18:59:44.051747920Z",
+      "contentHash": "ac05bbcd9e09f4a8fc61e8aa450979e90fd0ec5b24786a3b575f611e6548ca7e",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179334/"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "9287d8a0-4d03-3045-846a-965433ecde18",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179304/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179304",
+      "titleOriginal": "Genome-wide meta-analysis identifies four previously unreported associations and three potentially distinct signals within already associated regions for duodenal ulcer.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-12T00:00:00Z",
+      "collectedAt": "2026-12-17T18:59:44.051858693Z",
+      "contentHash": "b524f7218b8a05acaeb51e8fd72ec046685343c4933a97759b2c092a397b0c17",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43179304/"
         }
       ],
       "importanceScore": 35,
@@ -169,7 +357,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-12T00:00:00Z",
-      "collectedAt": "2026-12-17T08:23:25.012870926Z",
+      "collectedAt": "2026-12-17T18:59:44.052085646Z",
       "contentHash": "49d03714a5453d8b646235aaf749b40bf846e4653a7c04f48536cf356e6fafd1",
       "generated": false,
       "generatorVersion": null,
@@ -216,7 +404,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-12T00:00:00Z",
-      "collectedAt": "2026-12-17T08:23:24.879343483Z",
+      "collectedAt": "2026-12-17T18:59:43.355305339Z",
       "contentHash": "c33c2b1bc5f063474e19a43327ea9b9cca50e73c95a429faea0939d7db501120",
       "generated": false,
       "generatorVersion": null,
@@ -263,7 +451,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-12T00:00:00Z",
-      "collectedAt": "2026-12-17T08:23:24.879603979Z",
+      "collectedAt": "2026-12-17T18:59:43.355592003Z",
       "contentHash": "ef2d63d471fa9b45087853ca34ed5688ecb8911c8608c1a8addfe5a604b94f22",
       "generated": false,
       "generatorVersion": null,
@@ -282,6 +470,53 @@
       "importanceScore": 35,
       "importanceReasons": [
         "官方一手来源"
+      ]
+    },
+    {
+      "id": "5377fe03-31ef-3de7-bf0b-7f9d34366885",
+      "sourceId": "abbvie-news",
+      "sourceName": "AbbVie News",
+      "sourceTier": "B",
+      "sourceType": "company",
+      "originalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+      "canonicalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial",
+      "titleOriginal": "Epcoritamab Plus Lenalidomide Reduced the Risk of Disease Progression or Death Compared to Standard Chemoimmunotherapy for Relapsed/Refractory Diffuse Large B-Cell Lymphoma in Phase 3 Trial",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "drug_rd",
+      "eventTypes": [
+        "phase_3_result"
+      ],
+      "entities": [
+        {
+          "type": "company",
+          "name": "AbbVie"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-12T13:00:00Z",
+      "collectedAt": "2026-12-17T18:36:59.303822983Z",
+      "contentHash": "cfbd96f408fc0c5205f97eed364052ab0f33f061b21b51dc8416384a0bfbc1e0",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "abbvie-news",
+          "sourceName": "AbbVie News",
+          "sourceTier": "B",
+          "originalUrl": "https://news.abbvie.com/2026-12-12-Epcoritamab-Plus-Lenalidomide-Reduced-the-Risk-of-Disease-Progression-or-Death-Compared-to-Standard-Chemoimmunotherapy-for-Relapsed-Refractory-Diffuse-Large-B-Cell-Lymphoma-in-Phase-3-Trial"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "高影响事件"
       ]
     },
     {
