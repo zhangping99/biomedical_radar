@@ -1,7 +1,106 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-18T20:00:48.886174664Z",
+  "generatedAt": "2026-12-18T20:30:53.450634647Z",
   "articles": [
+    {
+      "id": "f34a9622-c2df-36e2-807e-3f56213b1c78",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/farawavetm-pulsed-field-ablation-catheters",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/farawavetm-pulsed-field-ablation-catheters",
+      "titleOriginal": "FARAWAVETM Pulsed Field Ablation Catheters",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "collectedAt": "2026-12-18T20:30:51.025915707Z",
+      "contentHash": "2e86c593be6329065818765689b1a68c0472737e9c57c19df3b1cd837184150f",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/farawavetm-pulsed-field-ablation-catheters"
+        }
+      ],
+      "importanceScore": 73,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
+    {
+      "id": "e40e17b2-1dd1-306b-92b3-34f0c63b6315",
+      "sourceId": "pmda-safety-updates",
+      "sourceName": "Japan PMDA Safety Updates",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html",
+      "canonicalUrl": "https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html",
+      "titleOriginal": "Notifications on Self-Inspection(In Vitro Diagnostics): Self-inspection etc. of Package Inserts of Digoxin Test Kits, etc.posted",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "JP",
+      "category": "quality_safety",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Pharmaceuticals and Medical Devices Agency"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "collectedAt": "2026-12-18T20:30:52.025122504Z",
+      "contentHash": "748132d718f31e0d844dd276ca813972c8143b403d0f7cc9ca3d16d0a97a1336",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "pmda-safety-updates",
+          "sourceName": "Japan PMDA Safety Updates",
+          "sourceTier": "A",
+          "originalUrl": "https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html"
+        }
+      ],
+      "importanceScore": 58,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
     {
       "id": "8380e725-6794-3ef3-8724-8749d3778eed",
       "sourceId": "pumch-research",
@@ -1309,56 +1408,6 @@
       ]
     },
     {
-      "id": "f34a9622-c2df-36e2-807e-3f56213b1c78",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/farawavetm-pulsed-field-ablation-catheters",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/farawavetm-pulsed-field-ablation-catheters",
-      "titleOriginal": "FARAWAVETM Pulsed Field Ablation Catheters",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "collectedAt": "2026-12-18T14:59:41.252690708Z",
-      "contentHash": "2e86c593be6329065818765689b1a68c0472737e9c57c19df3b1cd837184150f",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/farawavetm-pulsed-field-ablation-catheters"
-        }
-      ],
-      "importanceScore": 73,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "近期更新"
-      ]
-    },
-    {
       "id": "1d6acb18-aee2-39a3-baad-48a84138ef3b",
       "sourceId": "fda-drug-news",
       "sourceName": "U.S. Food and Drug Administration - Drugs",
@@ -1986,55 +2035,6 @@
           "sourceName": "FDA MedWatch Safety Alerts",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-nxstage-medical-updates-use-instructions-nxstage-versihd"
-        }
-      ],
-      "importanceScore": 58,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
-        "近期更新"
-      ]
-    },
-    {
-      "id": "e40e17b2-1dd1-306b-92b3-34f0c63b6315",
-      "sourceId": "pmda-safety-updates",
-      "sourceName": "Japan PMDA Safety Updates",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html",
-      "canonicalUrl": "https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html",
-      "titleOriginal": "Notifications on Self-Inspection(In Vitro Diagnostics): Self-inspection etc. of Package Inserts of Digoxin Test Kits, etc.posted",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "JP",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Pharmaceuticals and Medical Devices Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "collectedAt": "2026-12-18T14:59:39.770052942Z",
-      "contentHash": "748132d718f31e0d844dd276ca813972c8143b403d0f7cc9ca3d16d0a97a1336",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "pmda-safety-updates",
-          "sourceName": "Japan PMDA Safety Updates",
-          "sourceTier": "A",
-          "originalUrl": "https://www.pmda.go.jp/english/safety/info-services/in-vitro/0006_00001.html"
         }
       ],
       "importanceScore": 58,
