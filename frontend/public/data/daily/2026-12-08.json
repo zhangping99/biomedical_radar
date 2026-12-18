@@ -1,7 +1,59 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-18T07:09:05.193758835Z",
+  "generatedAt": "2026-12-18T08:10:05.262813164Z",
   "articles": [
+    {
+      "id": "6b1d07de-c662-3557-be24-80d0c873862a",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07980921",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07980921",
+      "titleOriginal": "Mode of Delivery and Early Mother-Infant Bonding",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Mother-Infant Bonding",
+        "Postpartum Depression",
+        "Cesarean Section",
+        "Vaginal Delivery"
+      ],
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "collectedAt": "2026-12-18T08:09:40.674622749Z",
+      "contentHash": "c949a18a8573f93eef4dcd6a9ce5932f6ac53cdf7e778a5b922e872a46bab822",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07980921"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "07b87bed-c800-3e08-92ee-9e7f4075702c",
       "sourceId": "abbvie-news",
@@ -369,58 +421,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "6b1d07de-c662-3557-be24-80d0c873862a",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT07980921",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07980921",
-      "titleOriginal": "Mode of Delivery and Early Mother-Infant Bonding",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Mother-Infant Bonding",
-        "Postpartum Depression",
-        "Cesarean Section",
-        "Vaginal Delivery"
-      ],
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "collectedAt": "2026-12-17T18:59:43.358780296Z",
-      "contentHash": "c949a18a8573f93eef4dcd6a9ce5932f6ac53cdf7e778a5b922e872a46bab822",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT07980921"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
     },
     {
       "id": "6a863909-8290-3ae8-bf12-3d2ecf948022",
