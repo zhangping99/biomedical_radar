@@ -1,7 +1,106 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T22:30:32.321529822Z",
+  "generatedAt": "2026-12-19T23:00:14.445292211Z",
   "articles": [
+    {
+      "id": "0303f50b-ecbf-3d4f-97f4-4d3409ec8d81",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/theratears-lubricant-eye-drops-recalled-due-risk-infection",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/theratears-lubricant-eye-drops-recalled-due-risk-infection",
+      "titleOriginal": "TheraTears Lubricant Eye Drops recalled due to risk of infection",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "collectedAt": "2026-12-19T23:00:10.721726667Z",
+      "contentHash": "8e1ae3a3eacf5a189e600ad40c28cb4d0cebd47607098c7368962d421ecb77f9",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/theratears-lubricant-eye-drops-recalled-due-risk-infection"
+        }
+      ],
+      "importanceScore": 73,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
+    {
+      "id": "7cfb6f43-088c-3ec3-b246-99dbfda11653",
+      "sourceId": "ema-news",
+      "sourceName": "European Medicines Agency",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
+      "canonicalUrl": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
+      "titleOriginal": "EMA business hours over holiday period",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "EU",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "European Medicines Agency"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-18T11:00:00Z",
+      "collectedAt": "2026-12-19T23:00:10.550793399Z",
+      "contentHash": "5a7ca3eea72d6053301c2d55319ecf0aee09904241c95ba1b443aec4f841eb4d",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "ema-news",
+          "sourceName": "European Medicines Agency",
+          "sourceTier": "A",
+          "originalUrl": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3"
+        }
+      ],
+      "importanceScore": 58,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
     {
       "id": "2fbd2c01-ede4-303b-93f9-96c1ca1f1b61",
       "sourceId": "sanofi-press-releases",
@@ -489,56 +588,6 @@
           "sourceName": "U.S. Food and Drug Administration - Drugs",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs"
-        }
-      ],
-      "importanceScore": 73,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "近期更新"
-      ]
-    },
-    {
-      "id": "0303f50b-ecbf-3d4f-97f4-4d3409ec8d81",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/theratears-lubricant-eye-drops-recalled-due-risk-infection",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/theratears-lubricant-eye-drops-recalled-due-risk-infection",
-      "titleOriginal": "TheraTears Lubricant Eye Drops recalled due to risk of infection",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "collectedAt": "2026-12-19T19:49:41.962053541Z",
-      "contentHash": "8e1ae3a3eacf5a189e600ad40c28cb4d0cebd47607098c7368962d421ecb77f9",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/theratears-lubricant-eye-drops-recalled-due-risk-infection"
         }
       ],
       "importanceScore": 73,
@@ -1471,55 +1520,6 @@
           "sourceName": "FDA Vaccines, Blood and Biologics",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/vaccines-blood-biologics/workshops-meetings-conferences-biologics/office-therapeutic-products-otp-events-meetings-and-workshops"
-        }
-      ],
-      "importanceScore": 58,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
-        "近期更新"
-      ]
-    },
-    {
-      "id": "7cfb6f43-088c-3ec3-b246-99dbfda11653",
-      "sourceId": "ema-news",
-      "sourceName": "European Medicines Agency",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
-      "canonicalUrl": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3",
-      "titleOriginal": "EMA business hours over holiday period",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "EU",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "European Medicines Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-18T11:00:00Z",
-      "collectedAt": "2026-12-19T19:49:41.608592134Z",
-      "contentHash": "5a7ca3eea72d6053301c2d55319ecf0aee09904241c95ba1b443aec4f841eb4d",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "ema-news",
-          "sourceName": "European Medicines Agency",
-          "sourceTier": "A",
-          "originalUrl": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3"
         }
       ],
       "importanceScore": 58,
