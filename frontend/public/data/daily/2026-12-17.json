@@ -1,7 +1,56 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T05:07:07.061139891Z",
+  "generatedAt": "2026-12-19T05:44:09.516920437Z",
   "articles": [
+    {
+      "id": "74c7b020-d78f-34ed-b824-2c6671c61826",
+      "sourceId": "beijing-health-policy",
+      "sourceName": "Beijing Municipal Health Commission",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202612/t20261218_5000293.html",
+      "canonicalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202612/t20261218_5000293.html",
+      "titleOriginal": "北京市卫生健康委员会关于同意北京小汤山医院医疗机构类别变更为康复医院的批复",
+      "titleZh": "北京市卫生健康委员会关于同意北京小汤山医院医疗机构类别变更为康复医院的批复",
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "zh-CN",
+      "region": "CN",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "北京市卫生健康委员会"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "collectedAt": "2026-12-19T05:44:06.001203250Z",
+      "contentHash": "ab02293558dc39dd5c3dd2edc86f8fabc09f3902926458f2ae6d5fd3e09ea63e",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "beijing-health-policy",
+          "sourceName": "Beijing Municipal Health Commission",
+          "sourceTier": "A",
+          "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202612/t20261218_5000293.html"
+        }
+      ],
+      "importanceScore": 58,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
     {
       "id": "ae85f348-73c1-3fa3-89ed-d5ab20b8a1ce",
       "sourceId": "fda-drug-news",
@@ -639,55 +688,6 @@
       ],
       "importanceScore": 28,
       "importanceReasons": [
-        "近期更新"
-      ]
-    },
-    {
-      "id": "74c7b020-d78f-34ed-b824-2c6671c61826",
-      "sourceId": "beijing-health-policy",
-      "sourceName": "Beijing Municipal Health Commission",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202612/t20261218_5000293.html",
-      "canonicalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202612/t20261218_5000293.html",
-      "titleOriginal": "北京市卫生健康委员会关于同意北京小汤山医院医疗机构类别变更为康复医院的批复",
-      "titleZh": "北京市卫生健康委员会关于同意北京小汤山医院医疗机构类别变更为康复医院的批复",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "北京市卫生健康委员会"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "collectedAt": "2026-12-18T22:27:05.299225844Z",
-      "contentHash": "ab02293558dc39dd5c3dd2edc86f8fabc09f3902926458f2ae6d5fd3e09ea63e",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "beijing-health-policy",
-          "sourceName": "Beijing Municipal Health Commission",
-          "sourceTier": "A",
-          "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202612/t20261218_5000293.html"
-        }
-      ],
-      "importanceScore": 58,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
         "近期更新"
       ]
     },
