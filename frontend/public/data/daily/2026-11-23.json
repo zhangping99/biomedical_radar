@@ -1,7 +1,52 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-20T07:02:48.696349650Z",
+  "generatedAt": "2026-12-20T09:42:52.548847079Z",
   "articles": [
+    {
+      "id": "0bb59630-b2ce-39ac-bafa-2633932e99f3",
+      "sourceId": "cleveland-clinic-news",
+      "sourceName": "Cleveland Clinic Newsroom",
+      "sourceTier": "B",
+      "sourceType": "media",
+      "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/23/cleveland-clinic-and-utec-continue-10-year-academic-partnership",
+      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/11/23/cleveland-clinic-and-utec-continue-10-year-academic-partnership",
+      "titleOriginal": "Cleveland Clinic and UTEC Continue 10-Year Academic Partnership",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "hospital_service",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "hospital",
+          "name": "Cleveland Clinic"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-23T00:00:00Z",
+      "collectedAt": "2026-12-20T09:42:49.203790182Z",
+      "contentHash": "ac312cc51acf22bde650d41affd6a157010dcfa1d1134a0f5c3af76ad3590d07",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "cleveland-clinic-news",
+          "sourceName": "Cleveland Clinic Newsroom",
+          "sourceTier": "B",
+          "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/23/cleveland-clinic-and-utec-continue-10-year-academic-partnership"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
+    },
     {
       "id": "65620944-9e8b-3606-85bb-6fa237cefe40",
       "sourceId": "amgen-news-releases",
@@ -179,51 +224,6 @@
           "sourceName": "Eli Lilly News Releases",
           "sourceTier": "B",
           "originalUrl": "https://investor.lilly.com/news-releases/news-release-details/lilly-host-innovation-day-2026"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
-    },
-    {
-      "id": "0bb59630-b2ce-39ac-bafa-2633932e99f3",
-      "sourceId": "cleveland-clinic-news",
-      "sourceName": "Cleveland Clinic Newsroom",
-      "sourceTier": "B",
-      "sourceType": "media",
-      "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/23/cleveland-clinic-and-utec-continue-10-year-academic-partnership",
-      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/11/23/cleveland-clinic-and-utec-continue-10-year-academic-partnership",
-      "titleOriginal": "Cleveland Clinic and UTEC Continue 10-Year Academic Partnership",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "hospital_service",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "hospital",
-          "name": "Cleveland Clinic"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-23T00:00:00Z",
-      "collectedAt": "2026-12-19T19:15:35.408459824Z",
-      "contentHash": "ac312cc51acf22bde650d41affd6a157010dcfa1d1134a0f5c3af76ad3590d07",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "cleveland-clinic-news",
-          "sourceName": "Cleveland Clinic Newsroom",
-          "sourceTier": "B",
-          "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/23/cleveland-clinic-and-utec-continue-10-year-academic-partnership"
         }
       ],
       "importanceScore": 20,
