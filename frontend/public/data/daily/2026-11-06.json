@@ -1,7 +1,56 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T21:49:49.002066741Z",
+  "generatedAt": "2026-12-21T22:03:07.524152140Z",
   "articles": [
+    {
+      "id": "dff35428-38bd-3ff5-a620-a26c8e42fc09",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07920718",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07920718",
+      "titleOriginal": "Development and Multicenter Validation of an Explainable System for Neonatal ARDS-Compatible Phenotyping",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Acute Respiratory Distress Syndrome"
+      ],
+      "publishedAt": "2026-11-06T00:00:00Z",
+      "collectedAt": "2026-12-21T22:03:03.501789707Z",
+      "contentHash": "5b8210b73b820fa52d39662efdd12e921fdfd83c5e9fa6cf242840b71ee26a17",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07920718"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "19996c49-49a4-3db1-9357-c92a6259a685",
       "sourceId": "ema-news",
