@@ -1,7 +1,99 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T17:53:39.701158086Z",
+  "generatedAt": "2026-12-21T21:49:49.002066741Z",
   "articles": [
+    {
+      "id": "f1c0cc16-ebb3-3b12-8f23-180d521eb7d5",
+      "sourceId": "abbvie-news",
+      "sourceName": "AbbVie News",
+      "sourceTier": "B",
+      "sourceType": "company",
+      "originalUrl": "https://news.abbvie.com/2026-12-01-AbbVie-Announces-Positive-Phase-3-UBRELVY-R-ubrogepant-Results-Addressing-an-Important-Unmet-Need-in-Menstrual-Migraine",
+      "canonicalUrl": "https://news.abbvie.com/2026-12-01-AbbVie-Announces-Positive-Phase-3-UBRELVY-R-ubrogepant-Results-Addressing-an-Important-Unmet-Need-in-Menstrual-Migraine",
+      "titleOriginal": "AbbVie Announces Positive Phase 3 UBRELVY® (ubrogepant) Results Addressing an Important Unmet Need in Menstrual Migraine",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "pharma_biotech",
+      "eventTypes": [
+        "phase_3_result"
+      ],
+      "entities": [
+        {
+          "type": "company",
+          "name": "AbbVie"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-01T14:15:00Z",
+      "collectedAt": "2026-12-21T21:49:47.707250676Z",
+      "contentHash": "48c826d860bcc733763f073aa5163a41a8c4f56f011b9aff2f00a55bfef4277b",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "abbvie-news",
+          "sourceName": "AbbVie News",
+          "sourceTier": "B",
+          "originalUrl": "https://news.abbvie.com/2026-12-01-AbbVie-Announces-Positive-Phase-3-UBRELVY-R-ubrogepant-Results-Addressing-an-Important-Unmet-Need-in-Menstrual-Migraine"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "高影响事件"
+      ]
+    },
+    {
+      "id": "2e06a967-5f35-3c1f-9e1d-ab67451af816",
+      "sourceId": "hansoh-news",
+      "sourceName": "翰森制药新闻发布",
+      "sourceTier": "B",
+      "sourceType": "company",
+      "originalUrl": "https://www.hansoh.cn/news/news-detail-514122.htm",
+      "canonicalUrl": "https://www.hansoh.cn/news/news-detail-514122.htm",
+      "titleOriginal": "翰森制药丨《柳叶刀》The Lancet发表瑞康立伏妥塔单抗(HS-20093)治疗复发性小细胞肺癌III期ARTEMIS-008研究主要结果",
+      "titleZh": "翰森制药丨《柳叶刀》The Lancet发表瑞康立伏妥塔单抗(HS-20093)治疗复发性小细胞肺癌III期ARTEMIS-008研究主要结果",
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "zh-CN",
+      "region": "CN",
+      "category": "pharma_biotech",
+      "eventTypes": [
+        "research_publication"
+      ],
+      "entities": [
+        {
+          "type": "company",
+          "name": "翰森制药"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-01T00:00:00Z",
+      "collectedAt": "2026-12-21T21:49:47.638831721Z",
+      "contentHash": "53c3b645ac8a91377c0780fe1df995b342bf82ceb9b9ddd645967a838d8c25bb",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "hansoh-news",
+          "sourceName": "翰森制药新闻发布",
+          "sourceTier": "B",
+          "originalUrl": "https://www.hansoh.cn/news/news-detail-514122.htm"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
+    },
     {
       "id": "97686fe0-e68b-37f8-a52f-a25c375d824f",
       "sourceId": "fda-medwatch-alerts",
@@ -148,53 +240,6 @@
       ]
     },
     {
-      "id": "f1c0cc16-ebb3-3b12-8f23-180d521eb7d5",
-      "sourceId": "abbvie-news",
-      "sourceName": "AbbVie News",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://news.abbvie.com/2026-12-01-AbbVie-Announces-Positive-Phase-3-UBRELVY-R-ubrogepant-Results-Addressing-an-Important-Unmet-Need-in-Menstrual-Migraine",
-      "canonicalUrl": "https://news.abbvie.com/2026-12-01-AbbVie-Announces-Positive-Phase-3-UBRELVY-R-ubrogepant-Results-Addressing-an-Important-Unmet-Need-in-Menstrual-Migraine",
-      "titleOriginal": "AbbVie Announces Positive Phase 3 UBRELVY® (ubrogepant) Results Addressing an Important Unmet Need in Menstrual Migraine",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "pharma_biotech",
-      "eventTypes": [
-        "phase_3_result"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "AbbVie"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-01T14:15:00Z",
-      "collectedAt": "2026-12-21T07:49:48.699049779Z",
-      "contentHash": "48c826d860bcc733763f073aa5163a41a8c4f56f011b9aff2f00a55bfef4277b",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "abbvie-news",
-          "sourceName": "AbbVie News",
-          "sourceTier": "B",
-          "originalUrl": "https://news.abbvie.com/2026-12-01-AbbVie-Announces-Positive-Phase-3-UBRELVY-R-ubrogepant-Results-Addressing-an-Important-Unmet-Need-in-Menstrual-Migraine"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "高影响事件"
-      ]
-    },
-    {
       "id": "b47c9cbd-a184-37f5-b275-4258a223a116",
       "sourceId": "abbvie-news",
       "sourceName": "AbbVie News",
@@ -240,51 +285,6 @@
       "importanceReasons": [
         "高影响事件"
       ]
-    },
-    {
-      "id": "2e06a967-5f35-3c1f-9e1d-ab67451af816",
-      "sourceId": "hansoh-news",
-      "sourceName": "翰森制药新闻发布",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://www.hansoh.cn/news/news-detail-514122.htm",
-      "canonicalUrl": "https://www.hansoh.cn/news/news-detail-514122.htm",
-      "titleOriginal": "翰森制药丨《柳叶刀》The Lancet发表瑞康立伏妥塔单抗(HS-20093)治疗复发性小细胞肺癌III期ARTEMIS-008研究主要结果",
-      "titleZh": "翰森制药丨《柳叶刀》The Lancet发表瑞康立伏妥塔单抗(HS-20093)治疗复发性小细胞肺癌III期ARTEMIS-008研究主要结果",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "pharma_biotech",
-      "eventTypes": [
-        "research_publication"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "翰森制药"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-01T00:00:00Z",
-      "collectedAt": "2026-12-21T07:49:48.128808841Z",
-      "contentHash": "53c3b645ac8a91377c0780fe1df995b342bf82ceb9b9ddd645967a838d8c25bb",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "hansoh-news",
-          "sourceName": "翰森制药新闻发布",
-          "sourceTier": "B",
-          "originalUrl": "https://www.hansoh.cn/news/news-detail-514122.htm"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
     },
     {
       "id": "5537c8d6-225b-35d1-ad0d-795b2043b0c8",
