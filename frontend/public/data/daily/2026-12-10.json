@@ -1,52 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T16:15:14.746330901Z",
+  "generatedAt": "2026-12-21T17:53:39.701158086Z",
   "articles": [
-    {
-      "id": "6ee0f9a0-b229-395f-88a5-a830da31e13b",
-      "sourceId": "abbvie-news",
-      "sourceName": "AbbVie News",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
-      "canonicalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
-      "titleOriginal": "AbbVie and Latent Labs Announce AI Partnership to Advance Design of Novel Therapeutics",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "pharma_biotech",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "AbbVie"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-10T13:00:00Z",
-      "collectedAt": "2026-12-21T07:49:48.697942713Z",
-      "contentHash": "c8cffaf6d138945a494439e224f74f19c048a1758bde6fa99912599c548d389a",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "abbvie-news",
-          "sourceName": "AbbVie News",
-          "sourceTier": "B",
-          "originalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
-    },
     {
       "id": "9d5ec8c4-283b-33ab-b563-95f0487f91a6",
       "sourceId": "health-canada-health-products",
@@ -73,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-10T00:00:00Z",
-      "collectedAt": "2026-12-21T05:34:51.660184971Z",
+      "collectedAt": "2026-12-21T17:53:38.213068010Z",
       "contentHash": "347f1545da8d336efa89b6ca1827540e94e916c60836a453f42193eecbdc6752",
       "generated": false,
       "generatorVersion": null,
@@ -122,7 +77,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-10T00:00:00Z",
-      "collectedAt": "2026-12-21T05:34:51.660317296Z",
+      "collectedAt": "2026-12-21T17:53:38.213148521Z",
       "contentHash": "8cb07058c5fc4dc2b51b30ea599c87cf74e52ca546ffebb46c740519a3f6df84",
       "generated": false,
       "generatorVersion": null,
@@ -171,7 +126,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-10T00:00:00Z",
-      "collectedAt": "2026-12-21T05:34:51.660421189Z",
+      "collectedAt": "2026-12-21T17:53:38.213191606Z",
       "contentHash": "786819c4dc81d2dc2e37e5f582257061a1559c4120a2f807626584947fc0ee9e",
       "generated": false,
       "generatorVersion": null,
@@ -220,7 +175,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-10T00:00:00Z",
-      "collectedAt": "2026-12-21T05:34:51.660521286Z",
+      "collectedAt": "2026-12-21T17:53:38.213230905Z",
       "contentHash": "cc38cb485a50c0dfd9d45f73de806b2461e6d29d9ea6c10fd5212de42d048b68",
       "generated": false,
       "generatorVersion": null,
@@ -242,6 +197,51 @@
         "高影响事件",
         "政策或安全相关"
       ]
+    },
+    {
+      "id": "6ee0f9a0-b229-395f-88a5-a830da31e13b",
+      "sourceId": "abbvie-news",
+      "sourceName": "AbbVie News",
+      "sourceTier": "B",
+      "sourceType": "company",
+      "originalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+      "canonicalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+      "titleOriginal": "AbbVie and Latent Labs Announce AI Partnership to Advance Design of Novel Therapeutics",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "pharma_biotech",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "company",
+          "name": "AbbVie"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-10T13:00:00Z",
+      "collectedAt": "2026-12-21T07:49:48.697942713Z",
+      "contentHash": "c8cffaf6d138945a494439e224f74f19c048a1758bde6fa99912599c548d389a",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "abbvie-news",
+          "sourceName": "AbbVie News",
+          "sourceTier": "B",
+          "originalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
     },
     {
       "id": "d36892dd-f10b-3ee8-af5b-e6b92c9638f4",
@@ -2021,54 +2021,6 @@
       "importanceReasons": [
         "官方一手来源",
         "政策或安全相关",
-        "近期更新"
-      ]
-    },
-    {
-      "id": "e2a79e64-aa0d-3551-97c6-6bb0c34732a2",
-      "sourceId": "fda-drug-news",
-      "sourceName": "U.S. Food and Drug Administration - Drugs",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/drugs/drug-safety-and-availability/drug-alerts-and-statements",
-      "canonicalUrl": "https://www.fda.gov/drugs/drug-safety-and-availability/drug-alerts-and-statements",
-      "titleOriginal": "Drug Alerts and Statements",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "public_health",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-10T19:37:48Z",
-      "collectedAt": "2026-12-12T05:51:26.193587474Z",
-      "contentHash": "df4b2a5836b3e48e971711b6b2c9e7528ef969ab8e89aa52f5bee089db803b2e",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-drug-news",
-          "sourceName": "U.S. Food and Drug Administration - Drugs",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/drugs/drug-safety-and-availability/drug-alerts-and-statements"
-        }
-      ],
-      "importanceScore": 43,
-      "importanceReasons": [
-        "官方一手来源",
         "近期更新"
       ]
     },
