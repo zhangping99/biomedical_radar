@@ -1,52 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-22T23:34:05.664515741Z",
+  "generatedAt": "2026-12-23T00:27:54.611890865Z",
   "articles": [
-    {
-      "id": "6ee0f9a0-b229-395f-88a5-a830da31e13b",
-      "sourceId": "abbvie-news",
-      "sourceName": "AbbVie News",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
-      "canonicalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
-      "titleOriginal": "AbbVie and Latent Labs Announce AI Partnership to Advance Design of Novel Therapeutics",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "pharma_biotech",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "AbbVie"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-10T13:00:00Z",
-      "collectedAt": "2026-12-22T20:00:21.190293269Z",
-      "contentHash": "c8cffaf6d138945a494439e224f74f19c048a1758bde6fa99912599c548d389a",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "abbvie-news",
-          "sourceName": "AbbVie News",
-          "sourceTier": "B",
-          "originalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
-    },
     {
       "id": "9d5ec8c4-283b-33ab-b563-95f0487f91a6",
       "sourceId": "health-canada-health-products",
@@ -73,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-10T00:00:00Z",
-      "collectedAt": "2026-12-22T19:17:41.395939166Z",
+      "collectedAt": "2026-12-23T00:27:53.249981269Z",
       "contentHash": "347f1545da8d336efa89b6ca1827540e94e916c60836a453f42193eecbdc6752",
       "generated": false,
       "generatorVersion": null,
@@ -122,7 +77,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-10T00:00:00Z",
-      "collectedAt": "2026-12-22T19:17:41.396060947Z",
+      "collectedAt": "2026-12-23T00:27:53.250078474Z",
       "contentHash": "8cb07058c5fc4dc2b51b30ea599c87cf74e52ca546ffebb46c740519a3f6df84",
       "generated": false,
       "generatorVersion": null,
@@ -171,7 +126,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-10T00:00:00Z",
-      "collectedAt": "2026-12-22T19:17:41.396145853Z",
+      "collectedAt": "2026-12-23T00:27:53.250153215Z",
       "contentHash": "786819c4dc81d2dc2e37e5f582257061a1559c4120a2f807626584947fc0ee9e",
       "generated": false,
       "generatorVersion": null,
@@ -193,6 +148,51 @@
         "高影响事件",
         "政策或安全相关"
       ]
+    },
+    {
+      "id": "6ee0f9a0-b229-395f-88a5-a830da31e13b",
+      "sourceId": "abbvie-news",
+      "sourceName": "AbbVie News",
+      "sourceTier": "B",
+      "sourceType": "company",
+      "originalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+      "canonicalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics",
+      "titleOriginal": "AbbVie and Latent Labs Announce AI Partnership to Advance Design of Novel Therapeutics",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "pharma_biotech",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "company",
+          "name": "AbbVie"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-10T13:00:00Z",
+      "collectedAt": "2026-12-22T20:00:21.190293269Z",
+      "contentHash": "c8cffaf6d138945a494439e224f74f19c048a1758bde6fa99912599c548d389a",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "abbvie-news",
+          "sourceName": "AbbVie News",
+          "sourceTier": "B",
+          "originalUrl": "https://news.abbvie.com/2026-12-10-AbbVie-and-Latent-Labs-Announce-AI-Partnership-to-Advance-Design-of-Novel-Therapeutics"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
     },
     {
       "id": "5970fbe7-c7cd-3037-9b9a-bbb5ebb4007e",
@@ -894,55 +894,6 @@
           "sourceName": "U.S. Food and Drug Administration - Drugs",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/drugs/guidance-compliance-regulatory-information/non-compliance-letters-under-505bd1-federal-food-drug-and-cosmetic-act"
-        }
-      ],
-      "importanceScore": 58,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
-        "近期更新"
-      ]
-    },
-    {
-      "id": "616e2ccd-7f5c-3e85-a534-825e968dbffa",
-      "sourceId": "fda-drug-news",
-      "sourceName": "U.S. Food and Drug Administration - Drugs",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications",
-      "canonicalUrl": "https://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications",
-      "titleOriginal": "Oncology (Cancer)/Hematologic Malignancies Approval Notifications",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-10T19:43:07Z",
-      "collectedAt": "2026-12-13T13:24:47.899961243Z",
-      "contentHash": "a2507fbbfb965279633a8b676225e8a0d506c9f84c2982d1698a8fd2aca2d362",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-drug-news",
-          "sourceName": "U.S. Food and Drug Administration - Drugs",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/drugs/cancer-approvals/oncology-cancerhematologic-malignancies-approval-notifications"
         }
       ],
       "importanceScore": 58,
@@ -1817,56 +1768,6 @@
           "sourceName": "U.S. Food and Drug Administration - Drugs",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/drugs/cancer-approvals/fda-approves-teclistamab-relapsed-or-refractory-multiple-myeloma"
-        }
-      ],
-      "importanceScore": 73,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "近期更新"
-      ]
-    },
-    {
-      "id": "a47d2b97-eec7-3244-89da-ce89f5acbc01",
-      "sourceId": "fda-drug-news",
-      "sourceName": "U.S. Food and Drug Administration - Drugs",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/science-research/pediatrics/fda-pediatric-safety-communications",
-      "canonicalUrl": "https://www.fda.gov/science-research/pediatrics/fda-pediatric-safety-communications",
-      "titleOriginal": "FDA Pediatric Safety Communications",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-10T18:17:15Z",
-      "collectedAt": "2026-12-12T05:51:26.197525696Z",
-      "contentHash": "6e6e08fde501d50fa4bb8cb5ceb504d158cf93175f20b546f1cb4d91f238867a",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-drug-news",
-          "sourceName": "U.S. Food and Drug Administration - Drugs",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/science-research/pediatrics/fda-pediatric-safety-communications"
         }
       ],
       "importanceScore": 73,
