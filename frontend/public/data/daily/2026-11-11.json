@@ -1,55 +1,7 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-23T07:47:28.316556912Z",
+  "generatedAt": "2026-12-23T08:44:16.389383181Z",
   "articles": [
-    {
-      "id": "3cb2bf6f-322c-3ed1-b64d-37ece05c3eb4",
-      "sourceId": "beijing-health-policy",
-      "sourceName": "Beijing Municipal Health Commission",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261111_4942074.html",
-      "canonicalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261111_4942074.html",
-      "titleOriginal": "北京市卫生健康委员会关于原则同意首都医科大学附属首都儿童医学中心增设核医学专业和放射治疗专业诊疗科目的批复",
-      "titleZh": "北京市卫生健康委员会关于原则同意首都医科大学附属首都儿童医学中心增设核医学专业和放射治疗专业诊疗科目的批复",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "北京市卫生健康委员会"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-11T00:00:00Z",
-      "collectedAt": "2026-12-22T23:33:04.266121185Z",
-      "contentHash": "7ea186af2cdff8bbbe9d85c14a698bd804aecb81d1992557f0d2b3d90a3b63ea",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "beijing-health-policy",
-          "sourceName": "Beijing Municipal Health Commission",
-          "sourceTier": "A",
-          "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261111_4942074.html"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关"
-      ]
-    },
     {
       "id": "285b59da-0ffe-3082-87c0-bcbde6b5e3e4",
       "sourceId": "nejm-current-issue",
@@ -76,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-11T10:01:25Z",
-      "collectedAt": "2026-12-22T20:24:44.247423838Z",
+      "collectedAt": "2026-12-23T08:44:15.903239589Z",
       "contentHash": "47e0cec76988ea7d94fc391e1533aa1e2b9a2d30ebe6ee0087bb36958d444312",
       "generated": false,
       "generatorVersion": null,
@@ -123,7 +75,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-11-11T10:00:01Z",
-      "collectedAt": "2026-12-22T20:24:44.248833232Z",
+      "collectedAt": "2026-12-23T08:44:15.904584087Z",
       "contentHash": "7cf4744b5877503c3604cd78dc0f22aac811c1201c2ac658d8c671d55d2fb028",
       "generated": false,
       "generatorVersion": null,
@@ -142,6 +94,54 @@
       "importanceScore": 35,
       "importanceReasons": [
         "官方一手来源"
+      ]
+    },
+    {
+      "id": "3cb2bf6f-322c-3ed1-b64d-37ece05c3eb4",
+      "sourceId": "beijing-health-policy",
+      "sourceName": "Beijing Municipal Health Commission",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261111_4942074.html",
+      "canonicalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261111_4942074.html",
+      "titleOriginal": "北京市卫生健康委员会关于原则同意首都医科大学附属首都儿童医学中心增设核医学专业和放射治疗专业诊疗科目的批复",
+      "titleZh": "北京市卫生健康委员会关于原则同意首都医科大学附属首都儿童医学中心增设核医学专业和放射治疗专业诊疗科目的批复",
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "zh-CN",
+      "region": "CN",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "北京市卫生健康委员会"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-11T00:00:00Z",
+      "collectedAt": "2026-12-22T23:33:04.266121185Z",
+      "contentHash": "7ea186af2cdff8bbbe9d85c14a698bd804aecb81d1992557f0d2b3d90a3b63ea",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "beijing-health-policy",
+          "sourceName": "Beijing Municipal Health Commission",
+          "sourceTier": "A",
+          "originalUrl": "https://wjw.beijing.gov.cn/zwgk_20040/qt/202611/t20261111_4942074.html"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
       ]
     },
     {
