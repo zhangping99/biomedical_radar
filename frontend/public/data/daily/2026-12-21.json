@@ -1,7 +1,56 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-23T11:27:24.181359560Z",
+  "generatedAt": "2026-12-23T14:22:06.902703304Z",
   "articles": [
+    {
+      "id": "b1c18d93-f70b-3a67-8443-c418d61fc5dc",
+      "sourceId": "nhsa-policy-explain",
+      "sourceName": "国家医保局政策解读",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://www.nhsa.gov.cn/art/2026/12/21/art_105_23720.html",
+      "canonicalUrl": "https://www.nhsa.gov.cn/art/2026/12/21/art_105_23720.html",
+      "titleOriginal": "《关于建立创新药等新上市药品首发价格形成机制 分类优化平台挂网服务的通知》的政策解读",
+      "titleZh": "《关于建立创新药等新上市药品首发价格形成机制 分类优化平台挂网服务的通知》的政策解读",
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "zh-CN",
+      "region": "CN",
+      "category": "reimbursement_access",
+      "eventTypes": [
+        "policy_release"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "国家医疗保障局"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-21T00:00:00Z",
+      "collectedAt": "2026-12-23T14:21:06.067498524Z",
+      "contentHash": "25919fcba9782479cfbd223dd2fc0f4c056ac9b74643eea537f63574b06868ac",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "nhsa-policy-explain",
+          "sourceName": "国家医保局政策解读",
+          "sourceTier": "A",
+          "originalUrl": "https://www.nhsa.gov.cn/art/2026/12/21/art_105_23720.html"
+        }
+      ],
+      "importanceScore": 58,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "近期更新"
+      ]
+    },
     {
       "id": "889a4e38-c49e-3214-a233-6a59a157bd2a",
       "sourceId": "fda-biologics-news",
@@ -1500,55 +1549,6 @@
       ],
       "importanceScore": 28,
       "importanceReasons": [
-        "近期更新"
-      ]
-    },
-    {
-      "id": "b1c18d93-f70b-3a67-8443-c418d61fc5dc",
-      "sourceId": "nhsa-policy-explain",
-      "sourceName": "国家医保局政策解读",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.nhsa.gov.cn/art/2026/12/21/art_105_23720.html",
-      "canonicalUrl": "https://www.nhsa.gov.cn/art/2026/12/21/art_105_23720.html",
-      "titleOriginal": "《关于建立创新药等新上市药品首发价格形成机制 分类优化平台挂网服务的通知》的政策解读",
-      "titleZh": "《关于建立创新药等新上市药品首发价格形成机制 分类优化平台挂网服务的通知》的政策解读",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "reimbursement_access",
-      "eventTypes": [
-        "policy_release"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "国家医疗保障局"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-21T00:00:00Z",
-      "collectedAt": "2026-12-23T06:32:52.975657480Z",
-      "contentHash": "25919fcba9782479cfbd223dd2fc0f4c056ac9b74643eea537f63574b06868ac",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "nhsa-policy-explain",
-          "sourceName": "国家医保局政策解读",
-          "sourceTier": "A",
-          "originalUrl": "https://www.nhsa.gov.cn/art/2026/12/21/art_105_23720.html"
-        }
-      ],
-      "importanceScore": 58,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
         "近期更新"
       ]
     },
