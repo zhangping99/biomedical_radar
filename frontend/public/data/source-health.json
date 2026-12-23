@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-23T00:27:54.611890865Z",
-  "batchStartedAt": "2026-12-23T00:27:51.724780354Z",
-  "batchCompletedAt": "2026-12-23T00:27:54.611890865Z",
+  "generatedAt": "2026-12-23T06:33:53.986910353Z",
+  "batchStartedAt": "2026-12-23T06:32:50.301448459Z",
+  "batchCompletedAt": "2026-12-23T06:33:53.986910353Z",
   "sources": [
     {
       "sourceId": "3sbio-news",
@@ -55,18 +55,16 @@
     {
       "sourceId": "beijing-health-policy",
       "sourceName": "Beijing Municipal Health Commission",
-      "status": "ok",
-      "startedAt": "2026-12-22T23:33:01.546427015Z",
-      "completedAt": "2026-12-22T23:33:04.272054276Z",
-      "fetchedCount": 20,
-      "newCount": 20,
+      "status": "failed",
+      "startedAt": "2026-12-23T06:32:50.308304567Z",
+      "completedAt": "2026-12-23T06:32:54.096064393Z",
+      "fetchedCount": 0,
+      "newCount": 0,
       "duplicateCount": 0,
-      "failedCount": 0,
-      "httpStatusClasses": {
-        "2xx": 1
-      },
-      "errorCode": null,
-      "nextRetryAt": null
+      "failedCount": 1,
+      "httpStatusClasses": {},
+      "errorCode": "CONNECTEXCEPTION",
+      "nextRetryAt": "2026-12-23T12:32:54.096073600Z"
     },
     {
       "sourceId": "bjcancer-research",
@@ -104,8 +102,8 @@
       "sourceId": "cde-drug-review-updates",
       "sourceName": "NMPA Center for Drug Evaluation",
       "status": "ok",
-      "startedAt": "2026-12-22T23:33:01.542156865Z",
-      "completedAt": "2026-12-22T23:33:06.373400516Z",
+      "startedAt": "2026-12-23T06:32:50.302819683Z",
+      "completedAt": "2026-12-23T06:32:53.545875584Z",
       "fetchedCount": 20,
       "newCount": 13,
       "duplicateCount": 7,
@@ -264,15 +262,15 @@
       "sourceId": "guangdong-health-explain",
       "sourceName": "广东省卫生健康委政策解读",
       "status": "failed",
-      "startedAt": "2026-12-22T23:33:04.272134031Z",
-      "completedAt": "2026-12-22T23:34:05.634208918Z",
+      "startedAt": "2026-12-23T06:32:52.607632697Z",
+      "completedAt": "2026-12-23T06:33:53.951883451Z",
       "fetchedCount": 0,
       "newCount": 0,
       "duplicateCount": 0,
       "failedCount": 1,
       "httpStatusClasses": {},
       "errorCode": "HTTPCONNECTTIMEOUTEXCEPTION",
-      "nextRetryAt": "2026-12-23T05:34:05.634221488Z"
+      "nextRetryAt": "2026-12-23T12:33:53.951885705Z"
     },
     {
       "sourceId": "hansoh-news",
@@ -470,8 +468,8 @@
       "sourceId": "nhsa-healthcare-security-updates",
       "sourceName": "National Healthcare Security Administration Policies",
       "status": "ok",
-      "startedAt": "2026-12-22T23:33:01.544450242Z",
-      "completedAt": "2026-12-22T23:33:04.430847604Z",
+      "startedAt": "2026-12-23T06:32:50.307331258Z",
+      "completedAt": "2026-12-23T06:32:52.607530846Z",
       "fetchedCount": 20,
       "newCount": 20,
       "duplicateCount": 0,
@@ -486,8 +484,8 @@
       "sourceId": "nhsa-policy-explain",
       "sourceName": "国家医保局政策解读",
       "status": "ok",
-      "startedAt": "2026-12-22T23:33:01.547295808Z",
-      "completedAt": "2026-12-22T23:33:05.979921487Z",
+      "startedAt": "2026-12-23T06:32:50.309307916Z",
+      "completedAt": "2026-12-23T06:32:52.981275050Z",
       "fetchedCount": 20,
       "newCount": 20,
       "duplicateCount": 0,
