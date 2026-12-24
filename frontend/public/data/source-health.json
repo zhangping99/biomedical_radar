@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-24T19:39:16.923783829Z",
-  "batchStartedAt": "2026-12-24T19:39:13.035368760Z",
-  "batchCompletedAt": "2026-12-24T19:39:16.923783829Z",
+  "generatedAt": "2026-12-24T19:58:08.169652413Z",
+  "batchStartedAt": "2026-12-24T19:57:58.993006332Z",
+  "batchCompletedAt": "2026-12-24T19:58:08.169652413Z",
   "sources": [
     {
       "sourceId": "3sbio-news",
@@ -152,8 +152,8 @@
       "sourceId": "clinicaltrials-recent",
       "sourceName": "ClinicalTrials.gov",
       "status": "ok",
-      "startedAt": "2026-12-24T08:47:30.678902644Z",
-      "completedAt": "2026-12-24T08:47:31.245916006Z",
+      "startedAt": "2026-12-24T19:57:58.994300820Z",
+      "completedAt": "2026-12-24T19:57:59.453165126Z",
       "fetchedCount": 20,
       "newCount": 20,
       "duplicateCount": 0,
@@ -184,8 +184,8 @@
       "sourceId": "europe-pmc-recent",
       "sourceName": "Europe PMC",
       "status": "ok",
-      "startedAt": "2026-12-24T08:47:30.679497971Z",
-      "completedAt": "2026-12-24T08:47:32.346717236Z",
+      "startedAt": "2026-12-24T19:57:58.994826450Z",
+      "completedAt": "2026-12-24T19:58:08.082441506Z",
       "fetchedCount": 40,
       "newCount": 40,
       "duplicateCount": 0,
@@ -359,18 +359,18 @@
     {
       "sourceId": "medrxiv-recent",
       "sourceName": "medRxiv",
-      "status": "failed",
-      "startedAt": "2026-12-24T08:47:31.340196248Z",
-      "completedAt": "2026-12-24T08:47:32.327169972Z",
-      "fetchedCount": 0,
-      "newCount": 0,
+      "status": "ok",
+      "startedAt": "2026-12-24T19:57:59.505023791Z",
+      "completedAt": "2026-12-24T19:58:00.309108741Z",
+      "fetchedCount": 20,
+      "newCount": 20,
       "duplicateCount": 0,
-      "failedCount": 1,
+      "failedCount": 0,
       "httpStatusClasses": {
-        "5xx": 1
+        "2xx": 1
       },
-      "errorCode": "HTTP_500",
-      "nextRetryAt": "2026-12-24T20:47:32.327340265Z"
+      "errorCode": null,
+      "nextRetryAt": null
     },
     {
       "sourceId": "merck-news-releases",
@@ -407,25 +407,25 @@
     {
       "sourceId": "nature-biotechnology",
       "sourceName": "Nature Biotechnology",
-      "status": "ok",
-      "startedAt": "2026-12-24T08:47:31.574020476Z",
-      "completedAt": "2026-12-24T08:47:31.609546195Z",
-      "fetchedCount": 8,
-      "newCount": 8,
+      "status": "failed",
+      "startedAt": "2026-12-24T19:57:59.846082821Z",
+      "completedAt": "2026-12-24T19:58:00.640430845Z",
+      "fetchedCount": 0,
+      "newCount": 0,
       "duplicateCount": 0,
-      "failedCount": 0,
+      "failedCount": 1,
       "httpStatusClasses": {
-        "2xx": 1
+        "5xx": 1
       },
-      "errorCode": null,
-      "nextRetryAt": null
+      "errorCode": "HTTP_503",
+      "nextRetryAt": "2026-12-25T07:58:00.640580378Z"
     },
     {
       "sourceId": "nature-medicine",
       "sourceName": "Nature Medicine",
       "status": "ok",
-      "startedAt": "2026-12-24T08:47:30.690423823Z",
-      "completedAt": "2026-12-24T08:47:31.340155006Z",
+      "startedAt": "2026-12-24T19:57:58.996034709Z",
+      "completedAt": "2026-12-24T19:57:59.504979906Z",
       "fetchedCount": 8,
       "newCount": 8,
       "duplicateCount": 0,
@@ -439,25 +439,25 @@
     {
       "sourceId": "nature-reviews-cancer",
       "sourceName": "Nature Reviews Cancer",
-      "status": "ok",
-      "startedAt": "2026-12-24T08:47:31.609585784Z",
-      "completedAt": "2026-12-24T08:47:32.350484955Z",
-      "fetchedCount": 8,
-      "newCount": 8,
+      "status": "failed",
+      "startedAt": "2026-12-24T19:57:59.878290848Z",
+      "completedAt": "2026-12-24T19:58:01.430912147Z",
+      "fetchedCount": 0,
+      "newCount": 0,
       "duplicateCount": 0,
-      "failedCount": 0,
+      "failedCount": 1,
       "httpStatusClasses": {
-        "2xx": 1
+        "5xx": 1
       },
-      "errorCode": null,
-      "nextRetryAt": null
+      "errorCode": "HTTP_503",
+      "nextRetryAt": "2026-12-25T07:58:01.430917254Z"
     },
     {
       "sourceId": "nejm-current-issue",
       "sourceName": "New England Journal of Medicine",
       "status": "ok",
-      "startedAt": "2026-12-24T08:47:31.246064267Z",
-      "completedAt": "2026-12-24T08:47:31.683910040Z",
+      "startedAt": "2026-12-24T19:57:59.453333768Z",
+      "completedAt": "2026-12-24T19:57:59.846050973Z",
       "fetchedCount": 20,
       "newCount": 20,
       "duplicateCount": 0,
@@ -568,8 +568,8 @@
       "sourceId": "pubmed-recent",
       "sourceName": "PubMed",
       "status": "ok",
-      "startedAt": "2026-12-24T08:47:30.680431230Z",
-      "completedAt": "2026-12-24T08:47:31.573981388Z",
+      "startedAt": "2026-12-24T19:57:58.995820249Z",
+      "completedAt": "2026-12-24T19:57:59.878248094Z",
       "fetchedCount": 40,
       "newCount": 40,
       "duplicateCount": 0,
