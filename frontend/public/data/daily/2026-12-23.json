@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-24T14:22:30.030632658Z",
+  "generatedAt": "2026-12-24T18:42:56.776121300Z",
   "articles": [
     {
       "id": "0adacdd9-3552-3f00-a693-8ab9e9a3dd47",
@@ -28,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-23T13:46:30Z",
-      "collectedAt": "2026-12-24T11:27:08.784792726Z",
+      "collectedAt": "2026-12-24T18:42:53.668348674Z",
       "contentHash": "66bce9f7b7954ce71d3b8d16a6858e494645c6fb86791682db629e33147d09de",
       "generated": false,
       "generatorVersion": null,
@@ -44,12 +44,12 @@
           "originalUrl": "http://www.fda.gov/regulatory-information/search-fda-guidance-documents/recommendations-reduce-risk-transfusion-transmitted-malaria"
         }
       ],
-      "importanceScore": 80,
+      "importanceScore": 73,
       "importanceReasons": [
         "官方一手来源",
         "高影响事件",
         "政策或安全相关",
-        "24小时内更新"
+        "近期更新"
       ]
     },
     {
@@ -78,7 +78,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-23T13:46:29Z",
-      "collectedAt": "2026-12-24T11:27:08.787990615Z",
+      "collectedAt": "2026-12-24T18:42:53.674494949Z",
       "contentHash": "b3992395955b945af2695511b556c167bedef6015d2e70ace462678864f18ede",
       "generated": false,
       "generatorVersion": null,
@@ -92,56 +92,6 @@
           "sourceName": "FDA Vaccines, Blood and Biologics",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/vaccines-blood-biologics/biologics-guidances/blood-guidances"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "5ca41f24-b346-3992-b02b-375511f2c481",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/instinctr-plus-endoscopic-clipping-device-0",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/instinctr-plus-endoscopic-clipping-device-0",
-      "titleOriginal": "Instinct® Plus Endoscopic Clipping Device",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "collectedAt": "2026-12-24T11:27:09.120261128Z",
-      "contentHash": "f0382c51a8822f46e28f59eeef83932751b901fae2ce0e7bf05edd26323e56a0",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/instinctr-plus-endoscopic-clipping-device-0"
         }
       ],
       "importanceScore": 73,
@@ -178,7 +128,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-23T00:00:00Z",
-      "collectedAt": "2026-12-24T11:27:09.120361442Z",
+      "collectedAt": "2026-12-24T18:42:54.076425199Z",
       "contentHash": "5011f33d4e5cef4c1cbb3e7dc6ee6f1e89529d2a3a9a48718c8d218e6b59024c",
       "generated": false,
       "generatorVersion": null,
@@ -228,7 +178,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-23T00:00:00Z",
-      "collectedAt": "2026-12-24T11:27:09.120514518Z",
+      "collectedAt": "2026-12-24T18:42:54.076800769Z",
       "contentHash": "a8268cc851bce432d9399516899cf87b1e83e728911506787cb35b6b6079263b",
       "generated": false,
       "generatorVersion": null,
@@ -242,6 +192,56 @@
           "sourceName": "Health Canada Health Product Recalls",
           "sourceTier": "A",
           "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/hamilton-c6-ventilator"
+        }
+      ],
+      "importanceScore": 73,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
+    {
+      "id": "5ca41f24-b346-3992-b02b-375511f2c481",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/instinctr-plus-endoscopic-clipping-device-0",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/instinctr-plus-endoscopic-clipping-device-0",
+      "titleOriginal": "Instinct® Plus Endoscopic Clipping Device",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "collectedAt": "2026-12-24T18:42:54.076979393Z",
+      "contentHash": "f0382c51a8822f46e28f59eeef83932751b901fae2ce0e7bf05edd26323e56a0",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/instinctr-plus-endoscopic-clipping-device-0"
         }
       ],
       "importanceScore": 73,
@@ -278,7 +278,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-23T00:00:00Z",
-      "collectedAt": "2026-12-24T11:27:10.042059019Z",
+      "collectedAt": "2026-12-24T18:42:54.967815221Z",
       "contentHash": "af1863676e0fdb6e29038b5ca45cbc27d29237e7c99bf9f20549a3f18d7b20ed",
       "generated": false,
       "generatorVersion": null,
@@ -327,7 +327,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-23T00:00:00Z",
-      "collectedAt": "2026-12-24T11:27:10.042329315Z",
+      "collectedAt": "2026-12-24T18:42:54.968168010Z",
       "contentHash": "19c05712761aa071243a3348b3ce593017c96ccd5fdbaafb543c0a28b2af4cc9",
       "generated": false,
       "generatorVersion": null,
@@ -376,7 +376,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-23T00:00:00Z",
-      "collectedAt": "2026-12-24T11:27:09.120121644Z",
+      "collectedAt": "2026-12-24T18:42:54.076226027Z",
       "contentHash": "8d4148fc1e122dafc245ce84b16f13fda7daf93d20ff4e25d6029dc3e9cebea7",
       "generated": false,
       "generatorVersion": null,
