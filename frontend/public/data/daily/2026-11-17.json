@@ -1,7 +1,52 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-24T08:47:32.514829371Z",
+  "generatedAt": "2026-12-24T10:52:59.979662731Z",
   "articles": [
+    {
+      "id": "f32112d8-8f24-3a9e-825b-853401ee1dc6",
+      "sourceId": "cleveland-clinic-news",
+      "sourceName": "Cleveland Clinic Newsroom",
+      "sourceTier": "B",
+      "sourceType": "media",
+      "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/17/cleveland-clinic-invests-159-billion-in-2025-to-improve-community-health-and-expand-access-to-care",
+      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/11/17/cleveland-clinic-invests-159-billion-in-2025-to-improve-community-health-and-expand-access-to-care",
+      "titleOriginal": "Cleveland Clinic Invests $1.59 Billion in 2025 to Improve Community Health and Expand Access to Care",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "hospital_service",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "hospital",
+          "name": "Cleveland Clinic"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-11-17T00:00:00Z",
+      "collectedAt": "2026-12-24T10:52:57.546589509Z",
+      "contentHash": "023deccbff65d47c901e668be0568068860e50dea6462332367ac368568e6fab",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "cleveland-clinic-news",
+          "sourceName": "Cleveland Clinic Newsroom",
+          "sourceTier": "B",
+          "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/17/cleveland-clinic-invests-159-billion-in-2025-to-improve-community-health-and-expand-access-to-care"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
+    },
     {
       "id": "edbb2299-8d99-394a-bb58-86a0f6343112",
       "sourceId": "gsk-press-releases",
@@ -48,51 +93,6 @@
       "importanceReasons": [
         "高影响事件"
       ]
-    },
-    {
-      "id": "f32112d8-8f24-3a9e-825b-853401ee1dc6",
-      "sourceId": "cleveland-clinic-news",
-      "sourceName": "Cleveland Clinic Newsroom",
-      "sourceTier": "B",
-      "sourceType": "media",
-      "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/17/cleveland-clinic-invests-159-billion-in-2025-to-improve-community-health-and-expand-access-to-care",
-      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/11/17/cleveland-clinic-invests-159-billion-in-2025-to-improve-community-health-and-expand-access-to-care",
-      "titleOriginal": "Cleveland Clinic Invests $1.59 Billion in 2025 to Improve Community Health and Expand Access to Care",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "hospital_service",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "hospital",
-          "name": "Cleveland Clinic"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-11-17T00:00:00Z",
-      "collectedAt": "2026-12-23T20:53:17.211788805Z",
-      "contentHash": "023deccbff65d47c901e668be0568068860e50dea6462332367ac368568e6fab",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "cleveland-clinic-news",
-          "sourceName": "Cleveland Clinic Newsroom",
-          "sourceTier": "B",
-          "originalUrl": "https://newsroom.clevelandclinic.org/2026/11/17/cleveland-clinic-invests-159-billion-in-2025-to-improve-community-health-and-expand-access-to-care"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
     },
     {
       "id": "9aea5e4a-c923-302f-8e54-c0c880e98c0b",

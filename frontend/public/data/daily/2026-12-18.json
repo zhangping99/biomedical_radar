@@ -1,7 +1,52 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-24T08:47:32.514829371Z",
+  "generatedAt": "2026-12-24T10:52:59.979662731Z",
   "articles": [
+    {
+      "id": "bbf46b71-27cb-3002-a4ac-01674290006a",
+      "sourceId": "cleveland-clinic-news",
+      "sourceName": "Cleveland Clinic Newsroom",
+      "sourceTier": "B",
+      "sourceType": "media",
+      "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/18/keeping-kids-entertained-during-winter-break",
+      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/12/18/keeping-kids-entertained-during-winter-break",
+      "titleOriginal": "Keeping Kids Entertained During Winter Break",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "hospital_service",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "hospital",
+          "name": "Cleveland Clinic"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "collectedAt": "2026-12-24T10:52:57.551977442Z",
+      "contentHash": "1834af9baab64e062637030e45adb6e2196f2089bb6c8466aaed90dbf0fdcb08",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "cleveland-clinic-news",
+          "sourceName": "Cleveland Clinic Newsroom",
+          "sourceTier": "B",
+          "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/18/keeping-kids-entertained-during-winter-break"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
+    },
     {
       "id": "bd19e914-32d6-3c18-9968-81d08e1057fa",
       "sourceId": "pubmed-recent",
@@ -760,51 +805,6 @@
           "sourceName": "Peking Union Medical College Hospital Research",
           "sourceTier": "B",
           "originalUrl": "https://www.pumch.cn/detail/47432.html"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
-    },
-    {
-      "id": "bbf46b71-27cb-3002-a4ac-01674290006a",
-      "sourceId": "cleveland-clinic-news",
-      "sourceName": "Cleveland Clinic Newsroom",
-      "sourceTier": "B",
-      "sourceType": "media",
-      "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/18/keeping-kids-entertained-during-winter-break",
-      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/12/18/keeping-kids-entertained-during-winter-break",
-      "titleOriginal": "Keeping Kids Entertained During Winter Break",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "hospital_service",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "hospital",
-          "name": "Cleveland Clinic"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "collectedAt": "2026-12-23T20:53:17.217232145Z",
-      "contentHash": "1834af9baab64e062637030e45adb6e2196f2089bb6c8466aaed90dbf0fdcb08",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "cleveland-clinic-news",
-          "sourceName": "Cleveland Clinic Newsroom",
-          "sourceTier": "B",
-          "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/18/keeping-kids-entertained-during-winter-break"
         }
       ],
       "importanceScore": 20,
