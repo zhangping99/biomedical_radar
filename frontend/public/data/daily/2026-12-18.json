@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-25T00:13:28.612598528Z",
+  "generatedAt": "2026-12-25T05:58:01.637379745Z",
   "articles": [
     {
       "id": "a16349c5-30a2-3bfd-afcb-b38f9d6746a3",
@@ -29,7 +29,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-18T18:22:35Z",
-      "collectedAt": "2026-12-25T00:13:26.559300583Z",
+      "collectedAt": "2026-12-25T05:57:57.132310740Z",
       "contentHash": "2cacceb580f2a5b7e78dfc6bd7f185e46aa67a0f35a76107e95c2aeddb26bf5d",
       "generated": false,
       "generatorVersion": null,
@@ -78,7 +78,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-18T00:00:00Z",
-      "collectedAt": "2026-12-25T00:13:27.209460859Z",
+      "collectedAt": "2026-12-25T05:57:59.036501304Z",
       "contentHash": "8e1ae3a3eacf5a189e600ad40c28cb4d0cebd47607098c7368962d421ecb77f9",
       "generated": false,
       "generatorVersion": null,
@@ -127,7 +127,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-18T18:14:16Z",
-      "collectedAt": "2026-12-25T00:13:26.559499567Z",
+      "collectedAt": "2026-12-25T05:57:57.132457989Z",
       "contentHash": "572ad49b1c16dd0b71760421f84c907ab512127140b3cb82f28f98d0453bf772",
       "generated": false,
       "generatorVersion": null,
@@ -175,7 +175,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-18T17:54:30Z",
-      "collectedAt": "2026-12-25T00:13:26.560329957Z",
+      "collectedAt": "2026-12-25T05:57:57.132746171Z",
       "contentHash": "e05730ff0279199f494c17e13264312ada423e92e0f85656143aa71d5728838c",
       "generated": false,
       "generatorVersion": null,
@@ -223,7 +223,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-18T17:54:20Z",
-      "collectedAt": "2026-12-25T00:13:26.560491771Z",
+      "collectedAt": "2026-12-25T05:57:57.132897819Z",
       "contentHash": "4ac27385225cf56bba080b8a0e71726b158f1d1c68b6274a95519e6e11ff53db",
       "generated": false,
       "generatorVersion": null,
@@ -271,7 +271,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-18T17:54:09Z",
-      "collectedAt": "2026-12-25T00:13:26.560683200Z",
+      "collectedAt": "2026-12-25T05:57:57.133051324Z",
       "contentHash": "d1b0bc0c014c8bb9081f02dbce410982655e37112394451cd1329887a3e4004d",
       "generated": false,
       "generatorVersion": null,
@@ -319,7 +319,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-18T17:53:55Z",
-      "collectedAt": "2026-12-25T00:13:26.560882216Z",
+      "collectedAt": "2026-12-25T05:57:57.133199222Z",
       "contentHash": "cb561f8ce2c5c430fbc97744362664e7689d4df4d11138c12be2fefc3a539f98",
       "generated": false,
       "generatorVersion": null,
@@ -367,7 +367,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-18T17:53:38Z",
-      "collectedAt": "2026-12-25T00:13:26.561087402Z",
+      "collectedAt": "2026-12-25T05:57:57.133342953Z",
       "contentHash": "3be663c055809fa3a3b352603f3c930f7bfc5fe96ab991a22a7e72402583d9fe",
       "generated": false,
       "generatorVersion": null,
@@ -415,7 +415,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-18T11:00:00Z",
-      "collectedAt": "2026-12-25T00:13:26.550408015Z",
+      "collectedAt": "2026-12-25T05:57:57.230178348Z",
       "contentHash": "5a7ca3eea72d6053301c2d55319ecf0aee09904241c95ba1b443aec4f841eb4d",
       "generated": false,
       "generatorVersion": null,
@@ -429,6 +429,54 @@
           "sourceName": "European Medicines Agency",
           "sourceTier": "A",
           "originalUrl": "https://www.ema.europa.eu/en/news/ema-business-hours-over-holiday-period-3"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "4429954f-912b-3c72-9c99-7eb9f27979b7",
+      "sourceId": "fda-medwatch-alerts",
+      "sourceName": "FDA MedWatch Safety Alerts",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines",
+      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines",
+      "titleOriginal": "Early Alert: B. Braun Medical Inc. Removes Low Volume Bloodlines",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "quality_safety",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-18T05:00:00Z",
+      "collectedAt": "2026-12-25T05:57:57.123540678Z",
+      "contentHash": "9eb31f2cb0f0fecce4c9e057cd3cd2e179886e8c116c7f662a32ce71a6dc9a5c",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-medwatch-alerts",
+          "sourceName": "FDA MedWatch Safety Alerts",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines"
         }
       ],
       "importanceScore": 50,
@@ -463,7 +511,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-18T05:00:00Z",
-      "collectedAt": "2026-12-25T00:13:26.557031908Z",
+      "collectedAt": "2026-12-25T05:57:57.123703731Z",
       "contentHash": "8935493cbd75b40fd4e117dfb9711e5f5ca840a340fd549e2115cd53e2935150",
       "generated": false,
       "generatorVersion": null,
@@ -511,7 +559,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-18T05:00:00Z",
-      "collectedAt": "2026-12-25T00:13:26.557252701Z",
+      "collectedAt": "2026-12-25T05:57:57.123949612Z",
       "contentHash": "2a347315679e4548b33caed032096323d7e464dddcbbbe6205ee78a3e2ebf3c6",
       "generated": false,
       "generatorVersion": null,
@@ -525,54 +573,6 @@
           "sourceName": "FDA MedWatch Safety Alerts",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/ventilator-correction-react-health-updates-use-instructions-inspection-procedures-vocsn-ventilators"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "4429954f-912b-3c72-9c99-7eb9f27979b7",
-      "sourceId": "fda-medwatch-alerts",
-      "sourceName": "FDA MedWatch Safety Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines",
-      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines",
-      "titleOriginal": "Early Alert: B. Braun Medical Inc. Removes Low Volume Bloodlines",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-18T05:00:00Z",
-      "collectedAt": "2026-12-25T00:13:26.557457622Z",
-      "contentHash": "9eb31f2cb0f0fecce4c9e057cd3cd2e179886e8c116c7f662a32ce71a6dc9a5c",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-medwatch-alerts",
-          "sourceName": "FDA MedWatch Safety Alerts",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines"
         }
       ],
       "importanceScore": 50,
