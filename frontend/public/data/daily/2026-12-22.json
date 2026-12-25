@@ -1,7 +1,155 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-25T19:26:49.539862659Z",
+  "generatedAt": "2026-12-25T19:48:35.038590450Z",
   "articles": [
+    {
+      "id": "6e876bb8-4873-38f3-9137-82886ea043e3",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT08008000",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08008000",
+      "titleOriginal": "Combined Ablation, Vertebroplasty and Stereotactic Radiotherapy for Prevention of Pathological Fractures and Tumor Epiduritis",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Fracture",
+        "Epiduritis",
+        "Solid Cancer",
+        "Spinal Metastases"
+      ],
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "collectedAt": "2026-12-25T19:48:31.979155063Z",
+      "contentHash": "6625c3a66b6741f72788963b329ec4336344afba51e80051494690867fa3daec",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT08008000"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "0016d1a6-79c0-3d2f-82dd-c244f8d8dcd6",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT08007896",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08007896",
+      "titleOriginal": "Predicting Survival in People Receiving Palliative Radiotherapy for Bone Metastases (SMART-RT)",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Bone Metastases From Solid Tumors"
+      ],
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "collectedAt": "2026-12-25T19:48:31.980551808Z",
+      "contentHash": "fa71d7edaaab4240f73ff04a1d81d901492825aeb9a9de156fadf32b3591170b",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT08007896"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "23cb2aeb-7fd3-3356-a6d7-8be29792a91e",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43236350/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43236350",
+      "titleOriginal": "More Social Inclusion, Less Depressive Symptoms? Integrated Evidence From a Meta-Analysis.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-22T00:00:00Z",
+      "collectedAt": "2026-12-25T19:48:32.529837885Z",
+      "contentHash": "af70baa9ce2e0c38631c805e86a664fe9ad19b5eebc5e8e709b51a1cf0928425",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43236350/"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "60190095-df83-3c6e-9e0b-a75bfac7cfab",
       "sourceId": "abbvie-news",
@@ -1606,154 +1754,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "6e876bb8-4873-38f3-9137-82886ea043e3",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT08008000",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08008000",
-      "titleOriginal": "Combined Ablation, Vertebroplasty and Stereotactic Radiotherapy for Prevention of Pathological Fractures and Tumor Epiduritis",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Fracture",
-        "Epiduritis",
-        "Solid Cancer",
-        "Spinal Metastases"
-      ],
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "collectedAt": "2026-12-25T08:57:40.105855022Z",
-      "contentHash": "6625c3a66b6741f72788963b329ec4336344afba51e80051494690867fa3daec",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT08008000"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "0016d1a6-79c0-3d2f-82dd-c244f8d8dcd6",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT08007896",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08007896",
-      "titleOriginal": "Predicting Survival in People Receiving Palliative Radiotherapy for Bone Metastases (SMART-RT)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Bone Metastases From Solid Tumors"
-      ],
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "collectedAt": "2026-12-25T08:57:40.112303999Z",
-      "contentHash": "fa71d7edaaab4240f73ff04a1d81d901492825aeb9a9de156fadf32b3591170b",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT08007896"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "23cb2aeb-7fd3-3356-a6d7-8be29792a91e",
-      "sourceId": "pubmed-recent",
-      "sourceName": "PubMed",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43236350/",
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43236350",
-      "titleOriginal": "More Social Inclusion, Less Depressive Symptoms? Integrated Evidence From a Meta-Analysis.",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. National Library of Medicine"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-22T00:00:00Z",
-      "collectedAt": "2026-12-25T08:57:40.520267652Z",
-      "contentHash": "af70baa9ce2e0c38631c805e86a664fe9ad19b5eebc5e8e709b51a1cf0928425",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "pubmed-recent",
-          "sourceName": "PubMed",
-          "sourceTier": "A",
-          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43236350/"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
     },
     {
       "id": "c3f6de07-3b5f-3e12-8866-1dec459f4138",
