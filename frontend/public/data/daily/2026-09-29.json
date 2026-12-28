@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-28T09:45:06.483317466Z",
+  "generatedAt": "2026-12-28T12:19:52.140602868Z",
   "articles": [
     {
       "id": "63ece928-3892-3206-8935-42ca991bed92",
@@ -87,51 +87,6 @@
           "sourceName": "Eli Lilly News Releases",
           "sourceTier": "B",
           "originalUrl": "https://investor.lilly.com/news-releases/news-release-details/lillys-triple-agonist-retatrutide-delivered-substantial-weight"
-        }
-      ],
-      "importanceScore": 20,
-      "importanceReasons": []
-    },
-    {
-      "id": "322c1e20-2276-3d96-abd5-83ebd497b9a9",
-      "sourceId": "lilly-news-releases",
-      "sourceName": "Eli Lilly News Releases",
-      "sourceTier": "B",
-      "sourceType": "company",
-      "originalUrl": "https://investor.lilly.com/news-releases/news-release-details/lillys-zepbound-tirzepatide-10-mg-and-15-mg-was-associated-more",
-      "canonicalUrl": "https://investor.lilly.com/news-releases/news-release-details/lillys-zepbound-tirzepatide-10-mg-and-15-mg-was-associated-more",
-      "titleOriginal": "Lilly\u0027s Zepbound (tirzepatide 10 mg and 15 mg) was associated with more weight loss than Wegovy HD (semaglutide injection 7.2 mg) in a new indirect treatment comparison",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "pharma_biotech",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "company",
-          "name": "Eli Lilly and Company"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-09-29T11:00:00Z",
-      "collectedAt": "2026-10-09T07:58:28.522196978Z",
-      "contentHash": "b987a861152b64c7fd7c8b51491b889d8841eaa2e311ff6e487cc04515a0e852",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "lilly-news-releases",
-          "sourceName": "Eli Lilly News Releases",
-          "sourceTier": "B",
-          "originalUrl": "https://investor.lilly.com/news-releases/news-release-details/lillys-zepbound-tirzepatide-10-mg-and-15-mg-was-associated-more"
         }
       ],
       "importanceScore": 20,
@@ -1059,105 +1014,6 @@
           "sourceName": "U.S. Food and Drug Administration - Drugs",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/advisory-committees/advisory-committee-vacancies-qualifications-and-experience/drug-products-committee-vacancies"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "7e675870-3793-398a-b768-1362dadff4ec",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-3-to-7-august-2026",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-3-to-7-august-2026",
-      "titleOriginal": "Field Safety Notices: 3 to 7 August 2026",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-09-29T10:40:15.371531933Z",
-      "contentHash": "782ad8c059e526ba4a8b2d0f4d17a6f7f2e6f4726abf5c075d754765873d9b10",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-3-to-7-august-2026"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "00a764c1-ef18-3dac-9fc0-e860588ca378",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/devices-supplied-without-valid-ukca-slash-ce-conformity-markings-or-certification-remove-from-use-and-place-in-quarantine-dsi-slash-2026-slash-007",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/devices-supplied-without-valid-ukca-slash-ce-conformity-markings-or-certification-remove-from-use-and-place-in-quarantine-dsi-slash-2026-slash-007",
-      "titleOriginal": "Devices supplied without valid UKCA/CE conformity markings or certification: remove from use and place in quarantine (DSI/2026/007)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-09-29T10:40:15.371696361Z",
-      "contentHash": "16d66f0745ed1a7180e8a5a909ade38af0746e86d7f31963fcfb119ce71687c3",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/devices-supplied-without-valid-ukca-slash-ce-conformity-markings-or-certification-remove-from-use-and-place-in-quarantine-dsi-slash-2026-slash-007"
         }
       ],
       "importanceScore": 65,
