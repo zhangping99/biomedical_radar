@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-28T08:48:22.362692767Z",
-  "batchStartedAt": "2026-12-28T08:48:17.562719949Z",
-  "batchCompletedAt": "2026-12-28T08:48:22.362692767Z",
+  "generatedAt": "2026-12-28T09:45:06.483317466Z",
+  "batchStartedAt": "2026-12-28T09:45:03.653218256Z",
+  "batchCompletedAt": "2026-12-28T09:45:06.483317466Z",
   "sources": [
     {
       "sourceId": "3sbio-news",
@@ -152,8 +152,8 @@
       "sourceId": "clinicaltrials-recent",
       "sourceName": "ClinicalTrials.gov",
       "status": "ok",
-      "startedAt": "2026-12-27T18:51:27.030316941Z",
-      "completedAt": "2026-12-27T18:51:27.477438277Z",
+      "startedAt": "2026-12-28T09:45:03.655104975Z",
+      "completedAt": "2026-12-28T09:45:04.128929004Z",
       "fetchedCount": 20,
       "newCount": 20,
       "duplicateCount": 0,
@@ -184,8 +184,8 @@
       "sourceId": "europe-pmc-recent",
       "sourceName": "Europe PMC",
       "status": "ok",
-      "startedAt": "2026-12-27T18:51:27.033342713Z",
-      "completedAt": "2026-12-27T18:51:28.287012089Z",
+      "startedAt": "2026-12-28T09:45:03.655295748Z",
+      "completedAt": "2026-12-28T09:45:05.254042423Z",
       "fetchedCount": 40,
       "newCount": 40,
       "duplicateCount": 0,
@@ -360,8 +360,8 @@
       "sourceId": "medrxiv-recent",
       "sourceName": "medRxiv",
       "status": "ok",
-      "startedAt": "2026-12-27T18:51:27.939303576Z",
-      "completedAt": "2026-12-27T18:51:28.660381745Z",
+      "startedAt": "2026-12-28T09:45:04.501064903Z",
+      "completedAt": "2026-12-28T09:45:05.286819831Z",
       "fetchedCount": 20,
       "newCount": 20,
       "duplicateCount": 0,
@@ -408,8 +408,8 @@
       "sourceId": "nature-biotechnology",
       "sourceName": "Nature Biotechnology",
       "status": "failed",
-      "startedAt": "2026-12-27T18:51:27.940753833Z",
-      "completedAt": "2026-12-27T18:51:28.932413543Z",
+      "startedAt": "2026-12-28T09:45:04.824093872Z",
+      "completedAt": "2026-12-28T09:45:05.591860040Z",
       "fetchedCount": 0,
       "newCount": 0,
       "duplicateCount": 0,
@@ -418,14 +418,14 @@
         "5xx": 1
       },
       "errorCode": "HTTP_503",
-      "nextRetryAt": "2026-12-28T06:51:28.932419342Z"
+      "nextRetryAt": "2026-12-28T21:45:05.591866604Z"
     },
     {
       "sourceId": "nature-medicine",
       "sourceName": "Nature Medicine",
       "status": "failed",
-      "startedAt": "2026-12-27T18:51:27.043591458Z",
-      "completedAt": "2026-12-27T18:51:28.142456666Z",
+      "startedAt": "2026-12-28T09:45:03.656822088Z",
+      "completedAt": "2026-12-28T09:45:04.823926640Z",
       "fetchedCount": 0,
       "newCount": 0,
       "duplicateCount": 0,
@@ -434,14 +434,14 @@
         "5xx": 1
       },
       "errorCode": "HTTP_503",
-      "nextRetryAt": "2026-12-28T06:51:28.142584277Z"
+      "nextRetryAt": "2026-12-28T21:45:04.824046981Z"
     },
     {
       "sourceId": "nature-reviews-cancer",
       "sourceName": "Nature Reviews Cancer",
       "status": "failed",
-      "startedAt": "2026-12-27T18:51:28.142619870Z",
-      "completedAt": "2026-12-27T18:51:29.715203600Z",
+      "startedAt": "2026-12-28T09:45:04.851513234Z",
+      "completedAt": "2026-12-28T09:45:06.357896007Z",
       "fetchedCount": 0,
       "newCount": 0,
       "duplicateCount": 0,
@@ -450,14 +450,14 @@
         "5xx": 1
       },
       "errorCode": "HTTP_503",
-      "nextRetryAt": "2026-12-28T06:51:29.715209839Z"
+      "nextRetryAt": "2026-12-28T21:45:06.357902593Z"
     },
     {
       "sourceId": "nejm-current-issue",
       "sourceName": "New England Journal of Medicine",
       "status": "ok",
-      "startedAt": "2026-12-27T18:51:27.477623794Z",
-      "completedAt": "2026-12-27T18:51:27.939256295Z",
+      "startedAt": "2026-12-28T09:45:04.129116463Z",
+      "completedAt": "2026-12-28T09:45:04.851473319Z",
       "fetchedCount": 20,
       "newCount": 20,
       "duplicateCount": 0,
@@ -568,8 +568,8 @@
       "sourceId": "pubmed-recent",
       "sourceName": "PubMed",
       "status": "ok",
-      "startedAt": "2026-12-27T18:51:27.035289812Z",
-      "completedAt": "2026-12-27T18:51:27.940708665Z",
+      "startedAt": "2026-12-28T09:45:03.655769032Z",
+      "completedAt": "2026-12-28T09:45:04.501031361Z",
       "fetchedCount": 40,
       "newCount": 40,
       "duplicateCount": 0,
