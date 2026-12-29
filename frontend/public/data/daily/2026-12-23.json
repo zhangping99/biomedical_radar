@@ -1,7 +1,54 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-29T08:48:16.565434033Z",
+  "generatedAt": "2026-12-29T09:28:33.981479902Z",
   "articles": [
+    {
+      "id": "ffd1a06e-15fe-35e9-8805-b67656e72365",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43249226/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43249226",
+      "titleOriginal": "Pharmacokinetics of Single and Multiple Oral Doses of Brexpiprazole in Healthy Chinese Volunteers.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-23T00:00:00Z",
+      "collectedAt": "2026-12-29T09:28:32.000822714Z",
+      "contentHash": "b8940a266984365136a22f065dbb901571049fed8a6033d940af63eb6ed8d9f2",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43249226/"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "8dabbaae-4ff3-3d47-b0d8-91b33790d9f0",
       "sourceId": "beijing-health-policy",
@@ -388,53 +435,6 @@
       "importanceReasons": [
         "官方一手来源",
         "政策或安全相关"
-      ]
-    },
-    {
-      "id": "ffd1a06e-15fe-35e9-8805-b67656e72365",
-      "sourceId": "pubmed-recent",
-      "sourceName": "PubMed",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43249226/",
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43249226",
-      "titleOriginal": "Pharmacokinetics of Single and Multiple Oral Doses of Brexpiprazole in Healthy Chinese Volunteers.",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. National Library of Medicine"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-23T00:00:00Z",
-      "collectedAt": "2026-12-28T23:48:21.267246863Z",
-      "contentHash": "b8940a266984365136a22f065dbb901571049fed8a6033d940af63eb6ed8d9f2",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "pubmed-recent",
-          "sourceName": "PubMed",
-          "sourceTier": "A",
-          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43249226/"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
       ]
     },
     {
