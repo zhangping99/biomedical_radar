@@ -1,7 +1,54 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-29T09:28:33.981479902Z",
+  "generatedAt": "2026-12-29T11:33:31.698231314Z",
   "articles": [
+    {
+      "id": "eb6b9584-945e-3c91-b4fd-5ffbc43dbb92",
+      "sourceId": "cleveland-clinic-news",
+      "sourceName": "Cleveland Clinic Newsroom",
+      "sourceTier": "B",
+      "sourceType": "media",
+      "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/28/gifted-new-clothes-expert-says-wash-before-wear",
+      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/12/28/gifted-new-clothes-expert-says-wash-before-wear",
+      "titleOriginal": "Gifted New Clothes? Expert Says Wash Before Wear",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "hospital_service",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "hospital",
+          "name": "Cleveland Clinic"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "collectedAt": "2026-12-29T11:33:28.490582854Z",
+      "contentHash": "da851ef4dff75885339587903dc315480270f28d87c93ec781ac2af03fe654e9",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "cleveland-clinic-news",
+          "sourceName": "Cleveland Clinic Newsroom",
+          "sourceTier": "B",
+          "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/28/gifted-new-clothes-expert-says-wash-before-wear"
+        }
+      ],
+      "importanceScore": 28,
+      "importanceReasons": [
+        "近期更新"
+      ]
+    },
     {
       "id": "292168b5-01a8-3c18-b007-309a2ddae4d1",
       "sourceId": "clinicaltrials-recent",
@@ -2624,53 +2671,6 @@
       "importanceScore": 50,
       "importanceReasons": [
         "官方一手来源",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "eb6b9584-945e-3c91-b4fd-5ffbc43dbb92",
-      "sourceId": "cleveland-clinic-news",
-      "sourceName": "Cleveland Clinic Newsroom",
-      "sourceTier": "B",
-      "sourceType": "media",
-      "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/28/gifted-new-clothes-expert-says-wash-before-wear",
-      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/12/28/gifted-new-clothes-expert-says-wash-before-wear",
-      "titleOriginal": "Gifted New Clothes? Expert Says Wash Before Wear",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "hospital_service",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "hospital",
-          "name": "Cleveland Clinic"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-28T00:00:00Z",
-      "collectedAt": "2026-12-29T00:17:26.831090356Z",
-      "contentHash": "da851ef4dff75885339587903dc315480270f28d87c93ec781ac2af03fe654e9",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "cleveland-clinic-news",
-          "sourceName": "Cleveland Clinic Newsroom",
-          "sourceTier": "B",
-          "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/28/gifted-new-clothes-expert-says-wash-before-wear"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
         "24小时内更新"
       ]
     },
