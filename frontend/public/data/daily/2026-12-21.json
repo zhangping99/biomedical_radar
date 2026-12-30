@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-29T22:12:50.274278751Z",
+  "generatedAt": "2026-12-30T06:18:02.675468179Z",
   "articles": [
     {
       "id": "889a4e38-c49e-3214-a233-6a59a157bd2a",
@@ -28,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-21T17:08:48Z",
-      "collectedAt": "2026-12-29T22:12:47.545636501Z",
+      "collectedAt": "2026-12-30T06:17:59.705228511Z",
       "contentHash": "10040dc9954680da9e35695051abd56654f8fff9a07bcfbfd26ddadbd44d266a",
       "generated": false,
       "generatorVersion": null,
@@ -77,7 +77,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-21T05:00:00Z",
-      "collectedAt": "2026-12-29T22:12:47.530518948Z",
+      "collectedAt": "2026-12-30T06:17:59.696949985Z",
       "contentHash": "e6f266130f5994180876230ce570e8250d45fc47a1c1b272cfb80bf4bccf0213",
       "generated": false,
       "generatorVersion": null,
@@ -126,7 +126,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-21T00:00:00Z",
-      "collectedAt": "2026-12-29T22:12:48.051600910Z",
+      "collectedAt": "2026-12-30T06:17:59.919806835Z",
       "contentHash": "6917779c0d503699b045d26436d0d7a103661c5968b24f400a10d12eba4fd1a3",
       "generated": false,
       "generatorVersion": null,
@@ -175,7 +175,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-21T21:19:29Z",
-      "collectedAt": "2026-12-29T22:12:47.542502135Z",
+      "collectedAt": "2026-12-30T06:17:59.704956544Z",
       "contentHash": "aafd0880d32fd69e83eeb1130122ef47cb71f0fbd8bd2f84c65cfd7d9c20cdb3",
       "generated": false,
       "generatorVersion": null,
@@ -223,7 +223,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-21T16:59:52Z",
-      "collectedAt": "2026-12-29T22:12:47.547635208Z",
+      "collectedAt": "2026-12-30T06:17:59.709899544Z",
       "contentHash": "9840abbd22c60a845db8c2a3157335807c659b19be8115a19929eb07b2a1c952",
       "generated": false,
       "generatorVersion": null,
@@ -237,6 +237,150 @@
           "sourceName": "FDA Vaccines, Blood and Biologics",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/consumers/consumer-updates/what-does-fda-approve-part-2"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "409a2b54-bdcb-3b72-ae5d-7c22a2d204ad",
+      "sourceId": "ema-news",
+      "sourceName": "European Medicines Agency",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
+      "canonicalUrl": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
+      "titleOriginal": "Emer Cooke, EMA’s Executive Director: 2026 end-of-year message",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "EU",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "European Medicines Agency"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-21T13:16:03Z",
+      "collectedAt": "2026-12-30T06:17:59.615175175Z",
+      "contentHash": "75dd858bb23f9958cbc0f9ca6f6d121e62f1914677d9a822e0a62c27c17755da",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "ema-news",
+          "sourceName": "European Medicines Agency",
+          "sourceTier": "A",
+          "originalUrl": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "ed815715-8f4b-3c2a-a4b5-0482f8b5a924",
+      "sourceId": "fda-medwatch-alerts",
+      "sourceName": "FDA MedWatch Safety Alerts",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
+      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
+      "titleOriginal": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "quality_safety",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-21T05:00:00Z",
+      "collectedAt": "2026-12-30T06:17:59.696676696Z",
+      "contentHash": "10153bd55b96aa68ad9e40f7db014eb9e507d3dc6aa1a7ae72fd97b92f4adf2f",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-medwatch-alerts",
+          "sourceName": "FDA MedWatch Safety Alerts",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "4dcaf0af-953c-316e-8e12-a79d5cfdaa1f",
+      "sourceId": "fda-medwatch-alerts",
+      "sourceName": "FDA MedWatch Safety Alerts",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems",
+      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems",
+      "titleOriginal": "Early Alert: Philips Issues Correction for Allura and Azurion Systems",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "quality_safety",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-21T05:00:00Z",
+      "collectedAt": "2026-12-30T06:17:59.700253790Z",
+      "contentHash": "67908c04c5cde5181a0d272b5540ef8e2b72e5ab2133f18ad756d63b123b1ad6",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-medwatch-alerts",
+          "sourceName": "FDA MedWatch Safety Alerts",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems"
         }
       ],
       "importanceScore": 50,
@@ -285,150 +429,6 @@
           "sourceName": "FDA Vaccines, Blood and Biologics",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/accelerating-rare-disease-cures-arc-program"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "409a2b54-bdcb-3b72-ae5d-7c22a2d204ad",
-      "sourceId": "ema-news",
-      "sourceName": "European Medicines Agency",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
-      "canonicalUrl": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message",
-      "titleOriginal": "Emer Cooke, EMA’s Executive Director: 2026 end-of-year message",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "EU",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "European Medicines Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-21T13:16:03Z",
-      "collectedAt": "2026-12-29T22:12:47.456900407Z",
-      "contentHash": "75dd858bb23f9958cbc0f9ca6f6d121e62f1914677d9a822e0a62c27c17755da",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "ema-news",
-          "sourceName": "European Medicines Agency",
-          "sourceTier": "A",
-          "originalUrl": "https://www.ema.europa.eu/en/news/emer-cooke-emas-executive-director-2026-end-year-message"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "ed815715-8f4b-3c2a-a4b5-0482f8b5a924",
-      "sourceId": "fda-medwatch-alerts",
-      "sourceName": "FDA MedWatch Safety Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
-      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems",
-      "titleOriginal": "Early Alert: Intersurgical Removes 22mm Smoothbore Breathing Systems",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-21T05:00:00Z",
-      "collectedAt": "2026-12-29T22:12:47.531700291Z",
-      "contentHash": "10153bd55b96aa68ad9e40f7db014eb9e507d3dc6aa1a7ae72fd97b92f4adf2f",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-medwatch-alerts",
-          "sourceName": "FDA MedWatch Safety Alerts",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-intersurgical-removes-22mm-smoothbore-breathing-systems"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "4dcaf0af-953c-316e-8e12-a79d5cfdaa1f",
-      "sourceId": "fda-medwatch-alerts",
-      "sourceName": "FDA MedWatch Safety Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems",
-      "canonicalUrl": "https://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems",
-      "titleOriginal": "Early Alert: Philips Issues Correction for Allura and Azurion Systems",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-21T05:00:00Z",
-      "collectedAt": "2026-12-29T22:12:47.532085680Z",
-      "contentHash": "67908c04c5cde5181a0d272b5540ef8e2b72e5ab2133f18ad756d63b123b1ad6",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-medwatch-alerts",
-          "sourceName": "FDA MedWatch Safety Alerts",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-philips-issues-correction-allura-and-azurion-systems"
         }
       ],
       "importanceScore": 50,
