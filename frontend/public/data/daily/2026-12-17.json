@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-30T22:04:14.509224558Z",
+  "generatedAt": "2026-12-31T06:15:05.881680747Z",
   "articles": [
     {
       "id": "1000eedb-b53f-33bf-9bfc-5655e0790d7f",
@@ -28,7 +28,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-17T05:00:00Z",
-      "collectedAt": "2026-12-30T22:04:11.744942121Z",
+      "collectedAt": "2026-12-31T06:15:02.575449927Z",
       "contentHash": "df193ef0bd1006450483821d456822eaf25003cd71622631b86a7e8dc6c6ab37",
       "generated": false,
       "generatorVersion": null,
@@ -48,54 +48,6 @@
       "importanceReasons": [
         "官方一手来源",
         "高影响事件",
-        "政策或安全相关"
-      ]
-    },
-    {
-      "id": "702a6b6e-1656-3e71-8526-b6a966a0734b",
-      "sourceId": "fda-medwatch-alerts",
-      "sourceName": "FDA MedWatch Safety Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
-      "canonicalUrl": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
-      "titleOriginal": "Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps - Letter to Health Care Providers",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-17T05:00:00Z",
-      "collectedAt": "2026-12-30T22:04:11.744615938Z",
-      "contentHash": "10f310ca98b463ab01cc6707d1fd0bf6e727f912553e9c7c2771d8fb0e15c8da",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-medwatch-alerts",
-          "sourceName": "FDA MedWatch Safety Alerts",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
         "政策或安全相关"
       ]
     },
@@ -125,7 +77,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-17T05:00:00Z",
-      "collectedAt": "2026-12-30T22:04:11.744790883Z",
+      "collectedAt": "2026-12-31T06:15:02.575244777Z",
       "contentHash": "f353c277b8fb88cfe4a2ae898ec976447de0d87e3ac0e1298c04a35866511352",
       "generated": false,
       "generatorVersion": null,
@@ -139,6 +91,54 @@
           "sourceName": "FDA MedWatch Safety Alerts",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-nxstage-medical-updates-use-instructions-nxstage-versihd"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
+    {
+      "id": "702a6b6e-1656-3e71-8526-b6a966a0734b",
+      "sourceId": "fda-medwatch-alerts",
+      "sourceName": "FDA MedWatch Safety Alerts",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
+      "canonicalUrl": "https://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion",
+      "titleOriginal": "Potential for Over-Infusion, Under-Infusion, and Missed or Delayed Treatment when using Certain Infusion Sets with Large Volume Infusion Pumps - Letter to Health Care Providers",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "quality_safety",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-17T05:00:00Z",
+      "collectedAt": "2026-12-31T06:15:02.575648874Z",
+      "contentHash": "10f310ca98b463ab01cc6707d1fd0bf6e727f912553e9c7c2771d8fb0e15c8da",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-medwatch-alerts",
+          "sourceName": "FDA MedWatch Safety Alerts",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/medical-devices/letters-health-care-providers/potential-over-infusion-under-infusion-and-missed-or-delayed-treatment-when-using-certain-infusion"
         }
       ],
       "importanceScore": 50,
@@ -173,7 +173,7 @@
       ],
       "diseaseAreas": [],
       "publishedAt": "2026-12-17T00:00:00Z",
-      "collectedAt": "2026-12-30T22:04:12.968200260Z",
+      "collectedAt": "2026-12-31T06:15:03.827990382Z",
       "contentHash": "748132d718f31e0d844dd276ca813972c8143b403d0f7cc9ca3d16d0a97a1336",
       "generated": false,
       "generatorVersion": null,
