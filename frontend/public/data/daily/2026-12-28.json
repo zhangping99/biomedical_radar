@@ -1,7 +1,105 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-31T08:33:01.134715803Z",
+  "generatedAt": "2026-12-31T09:21:09.020832101Z",
   "articles": [
+    {
+      "id": "beefa777-fec0-398e-accd-d71b4849412d",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT08015956",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08015956",
+      "titleOriginal": "Dactinomycin Plus Toripalimab as First-Line Treatment for Patients With Gestational Trophoblastic Neoplasia With a FIGO Score of 5-6",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Gestational Trophoblastic Neoplasias (GTN)",
+        "Immunotherapy",
+        "Toripalimab"
+      ],
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "collectedAt": "2026-12-31T09:21:08.028652574Z",
+      "contentHash": "f932ab5573247d8d17c9f0e24ab81c360df392c6d3b8c5dce85367aef479402e",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT08015956"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "7c1a4148-a9fa-32e1-9955-f61681922b13",
+      "sourceId": "pubmed-recent",
+      "sourceName": "PubMed",
+      "sourceTier": "A",
+      "sourceType": "journal",
+      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254393/",
+      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254393",
+      "titleOriginal": "Home-based interventions to reduce neonatal hospital length of stay and readmissions: a systematic review.",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "research_academic",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. National Library of Medicine"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "collectedAt": "2026-12-31T09:21:08.547119778Z",
+      "contentHash": "e137d153bf9fe9707d73dc78d57789a3abc20910b1261b924c351b251e5a3aa2",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "pubmed-recent",
+          "sourceName": "PubMed",
+          "sourceTier": "A",
+          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254393/"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "962bf02c-68b6-3f66-8209-73b7c874cc32",
       "sourceId": "hengrui-focus-news",
@@ -484,106 +582,6 @@
       ],
       "importanceScore": 28,
       "importanceReasons": [
-        "近期更新"
-      ]
-    },
-    {
-      "id": "beefa777-fec0-398e-accd-d71b4849412d",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT08015956",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08015956",
-      "titleOriginal": "Dactinomycin Plus Toripalimab as First-Line Treatment for Patients With Gestational Trophoblastic Neoplasia With a FIGO Score of 5-6",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Gestational Trophoblastic Neoplasias (GTN)",
-        "Immunotherapy",
-        "Toripalimab"
-      ],
-      "publishedAt": "2026-12-28T00:00:00Z",
-      "collectedAt": "2026-12-30T20:45:39.935919750Z",
-      "contentHash": "f932ab5573247d8d17c9f0e24ab81c360df392c6d3b8c5dce85367aef479402e",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT08015956"
-        }
-      ],
-      "importanceScore": 43,
-      "importanceReasons": [
-        "官方一手来源",
-        "近期更新"
-      ]
-    },
-    {
-      "id": "7c1a4148-a9fa-32e1-9955-f61681922b13",
-      "sourceId": "pubmed-recent",
-      "sourceName": "PubMed",
-      "sourceTier": "A",
-      "sourceType": "journal",
-      "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254393/",
-      "canonicalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254393",
-      "titleOriginal": "Home-based interventions to reduce neonatal hospital length of stay and readmissions: a systematic review.",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "research_academic",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. National Library of Medicine"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-28T00:00:00Z",
-      "collectedAt": "2026-12-30T20:45:40.377014086Z",
-      "contentHash": "e137d153bf9fe9707d73dc78d57789a3abc20910b1261b924c351b251e5a3aa2",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "pubmed-recent",
-          "sourceName": "PubMed",
-          "sourceTier": "A",
-          "originalUrl": "https://pubmed.ncbi.nlm.nih.gov/43254393/"
-        }
-      ],
-      "importanceScore": 43,
-      "importanceReasons": [
-        "官方一手来源",
         "近期更新"
       ]
     },
