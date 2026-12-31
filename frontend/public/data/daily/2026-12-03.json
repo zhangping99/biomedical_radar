@@ -1,7 +1,56 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-31T20:40:34.383213796Z",
+  "generatedAt": "2026-12-31T20:55:02.917541272Z",
   "articles": [
+    {
+      "id": "b2846545-a203-3f57-8d26-05936562011c",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07973121",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07973121",
+      "titleOriginal": "A Study of RO7942003 in Participants With Geographic Atrophy Secondary to Age-Related Macular Degeneration",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Geographic Atrophy"
+      ],
+      "publishedAt": "2026-12-03T00:00:00Z",
+      "collectedAt": "2026-12-31T20:55:00.509941976Z",
+      "contentHash": "6060e5f6c415ef684ed22d0b59f1ddab889720389ad15194c0282d3cc0b7c6cf",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07973121"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "4c40eb00-e374-328b-b06b-8159efbcdde9",
       "sourceId": "gsk-press-releases",
@@ -140,55 +189,6 @@
       "importanceReasons": [
         "官方一手来源",
         "政策或安全相关"
-      ]
-    },
-    {
-      "id": "b2846545-a203-3f57-8d26-05936562011c",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT07973121",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07973121",
-      "titleOriginal": "A Study of RO7942003 in Participants With Geographic Atrophy Secondary to Age-Related Macular Degeneration",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Geographic Atrophy"
-      ],
-      "publishedAt": "2026-12-03T00:00:00Z",
-      "collectedAt": "2026-12-31T09:21:08.029547051Z",
-      "contentHash": "6060e5f6c415ef684ed22d0b59f1ddab889720389ad15194c0282d3cc0b7c6cf",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT07973121"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
       ]
     },
     {

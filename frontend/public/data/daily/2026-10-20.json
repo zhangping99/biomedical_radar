@@ -1,7 +1,56 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-31T20:40:34.383213796Z",
+  "generatedAt": "2026-12-31T20:55:02.917541272Z",
   "articles": [
+    {
+      "id": "f0e5aaa3-692a-3ca5-9ce7-3dd3e08d8c69",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT07882173",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07882173",
+      "titleOriginal": "Epcoritamab as Consolidative Therapy for Waldenstr(SqrRoot)(Delta)m Macroglobulinemia (WM) Treated With a Bruton Tyrosine Kinase Inhibitor (BTKi)",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Waldenstrom Macroglobulinemia"
+      ],
+      "publishedAt": "2026-10-20T00:00:00Z",
+      "collectedAt": "2026-12-31T20:55:00.507190175Z",
+      "contentHash": "29752d1d17c452bbf9329189781370ef4215bf3bcc6d1d5c2cf6b4833570e755",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT07882173"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "2a0c5c26-e2de-39f9-939b-177f2e12b5fd",
       "sourceId": "gsk-press-releases",
@@ -184,55 +233,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "f0e5aaa3-692a-3ca5-9ce7-3dd3e08d8c69",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT07882173",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT07882173",
-      "titleOriginal": "Epcoritamab as Consolidative Therapy for Waldenstr(SqrRoot)(Delta)m Macroglobulinemia (WM) Treated With a Bruton Tyrosine Kinase Inhibitor (BTKi)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Waldenstrom Macroglobulinemia"
-      ],
-      "publishedAt": "2026-10-20T00:00:00Z",
-      "collectedAt": "2026-12-31T09:21:08.028499667Z",
-      "contentHash": "29752d1d17c452bbf9329189781370ef4215bf3bcc6d1d5c2cf6b4833570e755",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT07882173"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
     },
     {
       "id": "fa88b582-d618-374a-898c-2b5d96d473a9",
