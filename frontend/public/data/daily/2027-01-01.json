@@ -1,7 +1,54 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-01T09:42:58.765939989Z",
+  "generatedAt": "2027-01-01T11:45:45.398075914Z",
   "articles": [
+    {
+      "id": "b4d36a55-f083-3f0a-a17f-dbc409130186",
+      "sourceId": "cleveland-clinic-news",
+      "sourceName": "Cleveland Clinic Newsroom",
+      "sourceTier": "B",
+      "sourceType": "media",
+      "originalUrl": "https://newsroom.clevelandclinic.org/2027/01/01/nervous-new-year-understanding-anxiety-after-drinking",
+      "canonicalUrl": "https://newsroom.clevelandclinic.org/2027/01/01/nervous-new-year-understanding-anxiety-after-drinking",
+      "titleOriginal": "Nervous New Year? Understanding Anxiety After Drinking",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "hospital_service",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "hospital",
+          "name": "Cleveland Clinic"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2027-01-01T00:00:00Z",
+      "collectedAt": "2027-01-01T11:45:41.376867399Z",
+      "contentHash": "d7f3ff7915696a8fa6c8bac97f90b7c4a41d9515745d018d1cf50664e874fefa",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "cleveland-clinic-news",
+          "sourceName": "Cleveland Clinic Newsroom",
+          "sourceTier": "B",
+          "originalUrl": "https://newsroom.clevelandclinic.org/2027/01/01/nervous-new-year-understanding-anxiety-after-drinking"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "24小时内更新"
+      ]
+    },
     {
       "id": "65808afe-7862-32d3-961e-813c2af03e78",
       "sourceId": "pubmed-recent",
