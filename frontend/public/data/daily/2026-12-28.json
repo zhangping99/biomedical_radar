@@ -1,7 +1,58 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-01T08:53:04.112361582Z",
+  "generatedAt": "2027-01-01T09:42:58.765939989Z",
   "articles": [
+    {
+      "id": "beefa777-fec0-398e-accd-d71b4849412d",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT08015956",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08015956",
+      "titleOriginal": "Dactinomycin Plus Toripalimab as First-Line Treatment for Patients With Gestational Trophoblastic Neoplasia With a FIGO Score of 5-6",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Gestational Trophoblastic Neoplasias (GTN)",
+        "Immunotherapy",
+        "Toripalimab"
+      ],
+      "publishedAt": "2026-12-28T00:00:00Z",
+      "collectedAt": "2027-01-01T09:42:56.874056133Z",
+      "contentHash": "f932ab5573247d8d17c9f0e24ab81c360df392c6d3b8c5dce85367aef479402e",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT08015956"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "962bf02c-68b6-3f66-8209-73b7c874cc32",
       "sourceId": "hengrui-focus-news",
@@ -428,57 +479,6 @@
           "sourceName": "FDA Vaccines, Blood and Biologics",
           "sourceTier": "A",
           "originalUrl": "http://www.fda.gov/emergency-preparedness-and-response/mcm-legal-regulatory-and-policy-framework/faqs-what-happens-euas-when-public-health-emergency-ends"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "beefa777-fec0-398e-accd-d71b4849412d",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT08015956",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08015956",
-      "titleOriginal": "Dactinomycin Plus Toripalimab as First-Line Treatment for Patients With Gestational Trophoblastic Neoplasia With a FIGO Score of 5-6",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Gestational Trophoblastic Neoplasias (GTN)",
-        "Immunotherapy",
-        "Toripalimab"
-      ],
-      "publishedAt": "2026-12-28T00:00:00Z",
-      "collectedAt": "2026-12-31T20:55:00.508952635Z",
-      "contentHash": "f932ab5573247d8d17c9f0e24ab81c360df392c6d3b8c5dce85367aef479402e",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT08015956"
         }
       ],
       "importanceScore": 35,
