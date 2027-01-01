@@ -1,7 +1,55 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-01T11:45:45.398075914Z",
+  "generatedAt": "2027-01-01T12:46:25.197431762Z",
   "articles": [
+    {
+      "id": "77c37495-e0b6-31a2-a106-b91828e74b29",
+      "sourceId": "ema-news",
+      "sourceName": "European Medicines Agency",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema",
+      "canonicalUrl": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema",
+      "titleOriginal": "María Lamas nominated as new Executive Director of EMA",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "EU",
+      "category": "policy_regulation",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "European Medicines Agency"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-16T12:05:00Z",
+      "collectedAt": "2027-01-01T12:46:22.013909412Z",
+      "contentHash": "15eb37a763af5b7c5d4222d87e9b6eadebacc4bbabdefa1b886127bd165ce29f",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "ema-news",
+          "sourceName": "European Medicines Agency",
+          "sourceTier": "A",
+          "originalUrl": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "政策或安全相关"
+      ]
+    },
     {
       "id": "e74a7963-7e6d-3cbc-97f0-672234a6ff49",
       "sourceId": "merck-news-releases",
@@ -138,54 +186,6 @@
       ],
       "importanceScore": 20,
       "importanceReasons": []
-    },
-    {
-      "id": "77c37495-e0b6-31a2-a106-b91828e74b29",
-      "sourceId": "ema-news",
-      "sourceName": "European Medicines Agency",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema",
-      "canonicalUrl": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema",
-      "titleOriginal": "María Lamas nominated as new Executive Director of EMA",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "EU",
-      "category": "policy_regulation",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "European Medicines Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-16T12:05:00Z",
-      "collectedAt": "2027-01-01T01:23:22.749418723Z",
-      "contentHash": "15eb37a763af5b7c5d4222d87e9b6eadebacc4bbabdefa1b886127bd165ce29f",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "ema-news",
-          "sourceName": "European Medicines Agency",
-          "sourceTier": "A",
-          "originalUrl": "https://www.ema.europa.eu/en/news/maria-lamas-nominated-new-executive-director-ema"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关"
-      ]
     },
     {
       "id": "449b1d3c-b4e5-363d-aa0f-6361fef04bbd",
