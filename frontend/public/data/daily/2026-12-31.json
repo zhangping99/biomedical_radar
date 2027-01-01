@@ -1,7 +1,606 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-31T21:30:40.888433073Z",
+  "generatedAt": "2027-01-01T01:23:25.154793712Z",
   "articles": [
+    {
+      "id": "56616bb4-d642-3505-bbe1-5a296707d228",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/spine-guidance-5-software",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/spine-guidance-5-software",
+      "titleOriginal": "Spine Guidance 5 Software",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall",
+        "policy_release"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "collectedAt": "2027-01-01T01:23:24.991332Z",
+      "contentHash": "c8f6af19b7e9e5490ecb34fa23d0c18648ac0a707dc16a9582d71d9cba3b6c30",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/spine-guidance-5-software"
+        }
+      ],
+      "importanceScore": 88,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
+    {
+      "id": "d2b60cee-1610-3555-9257-2ed8d2aff5ed",
+      "sourceId": "fda-drug-news",
+      "sourceName": "U.S. Food and Drug Administration - Drugs",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+      "canonicalUrl": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
+      "titleOriginal": "What\u0027s New Related to Drugs",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "quality_safety",
+      "eventTypes": [
+        "safety_alert"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T14:03:03Z",
+      "collectedAt": "2027-01-01T01:23:22.760215902Z",
+      "contentHash": "bcb49a4d9a5942784cd6c8fbfa553c31f3f3660404e32d8c7bdb5bf34309db8a",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-drug-news",
+          "sourceName": "U.S. Food and Drug Administration - Drugs",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs"
+        }
+      ],
+      "importanceScore": 80,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "24小时内更新"
+      ]
+    },
+    {
+      "id": "fc851dac-ac15-354b-bffa-2d46bc019254",
+      "sourceId": "fda-drug-news",
+      "sourceName": "U.S. Food and Drug Administration - Drugs",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
+      "canonicalUrl": "https://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
+      "titleOriginal": "New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "quality_safety",
+      "eventTypes": [
+        "safety_alert"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T14:01:44Z",
+      "collectedAt": "2027-01-01T01:23:22.760506582Z",
+      "contentHash": "faa7f296138e37fea104f1ddf4791ada695dd1eaeab4ab2f3a54ac57a74fb69d",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-drug-news",
+          "sourceName": "U.S. Food and Drug Administration - Drugs",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring"
+        }
+      ],
+      "importanceScore": 80,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "24小时内更新"
+      ]
+    },
+    {
+      "id": "57431834-3c4c-3a6e-8115-afe9880f872f",
+      "sourceId": "fda-drug-news",
+      "sourceName": "U.S. Food and Drug Administration - Drugs",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2026-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+      "canonicalUrl": "https://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2026-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
+      "titleOriginal": "July - September 2026 | New Safety Information or Potential Signals of Serious Risks Identified by the FDA Adverse Event Monitoring System (AEMS)",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "quality_safety",
+      "eventTypes": [
+        "safety_alert"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T14:00:44Z",
+      "collectedAt": "2027-01-01T01:23:22.760874668Z",
+      "contentHash": "409c45ba9d0a917993f5fba23ca9cf3bf815301b61a2b1612b0ae08091d11121",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-drug-news",
+          "sourceName": "U.S. Food and Drug Administration - Drugs",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2026-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse"
+        }
+      ],
+      "importanceScore": 80,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "24小时内更新"
+      ]
+    },
+    {
+      "id": "04f37705-873a-39d2-8d35-34f10908b4c7",
+      "sourceId": "fda-drug-news",
+      "sourceName": "U.S. Food and Drug Administration - Drugs",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+      "canonicalUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
+      "titleOriginal": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T01:26:22Z",
+      "collectedAt": "2027-01-01T01:23:22.761280308Z",
+      "contentHash": "a7434fbb24e4dd66239a70bce52f13a323c79b0ab358172cc389b8a0b2d54e6f",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-drug-news",
+          "sourceName": "U.S. Food and Drug Administration - Drugs",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible"
+        }
+      ],
+      "importanceScore": 80,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "24小时内更新"
+      ]
+    },
+    {
+      "id": "2dd7639a-3b44-3b3b-a462-c5c21fce807b",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/1841-sample-line-extension-filter-and-1849k-gas-sample-line-kit-contains-1841",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/1841-sample-line-extension-filter-and-1849k-gas-sample-line-kit-contains-1841",
+      "titleOriginal": "1841 Sample Line Extension with Filter and 1849K Gas Sample Line Kit (contains 1841)",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "collectedAt": "2027-01-01T01:23:24.990802765Z",
+      "contentHash": "13a855bc90824b597403e6dc0bfe5e9115dddf9b18c4b817bc14578f0fcd4009",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/1841-sample-line-extension-filter-and-1849k-gas-sample-line-kit-contains-1841"
+        }
+      ],
+      "importanceScore": 73,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
+    {
+      "id": "7a029966-61c4-3b6e-b945-a5c94cc3fdea",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/chemolock-admin-set-clave-needleless-connector-extension-set",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/chemolock-admin-set-clave-needleless-connector-extension-set",
+      "titleOriginal": "Chemolock Admin Set, Clave Needleless Connector Extension Set",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "collectedAt": "2027-01-01T01:23:24.991064204Z",
+      "contentHash": "7d7953c911910c795e9eb9a6f3a62618bc57729c4cbd466134498309f53d8ae4",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/chemolock-admin-set-clave-needleless-connector-extension-set"
+        }
+      ],
+      "importanceScore": 73,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
+    {
+      "id": "649be490-c889-3d82-b2bd-1d5873ad8eeb",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/philips-azurion-and-allura-systems-0",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/philips-azurion-and-allura-systems-0",
+      "titleOriginal": "Philips Azurion and Allura Systems",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "collectedAt": "2027-01-01T01:23:24.991196419Z",
+      "contentHash": "4fbe1eb7e7eb9ea22c0bc696e1e7f01d0f1e5e6a3916a04fc465fd6c2354c346",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/philips-azurion-and-allura-systems-0"
+        }
+      ],
+      "importanceScore": 73,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
+    {
+      "id": "aa50a61c-119d-3858-a48d-2a85e4da7546",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/clef-champs-basilic-sacre-tincture-daily-recommended-intake-may-cause-active",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/clef-champs-basilic-sacre-tincture-daily-recommended-intake-may-cause-active",
+      "titleOriginal": "Clef des Champs - Basilic Sacré tincture: Daily recommended intake may cause the active ingredient to exceed the allowable limits",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "collectedAt": "2027-01-01T01:23:24.991448977Z",
+      "contentHash": "96f164f26c55e00f3150597ae0cd58db09b67cd4bb889ba7e8fa28d010148437",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/clef-champs-basilic-sacre-tincture-daily-recommended-intake-may-cause-active"
+        }
+      ],
+      "importanceScore": 73,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
+    {
+      "id": "72a3067e-4a59-3967-8176-1be6bb08a4d5",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/nra-metformin-500-mg-out-specification-thin-tablets",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/nra-metformin-500-mg-out-specification-thin-tablets",
+      "titleOriginal": "NRA-Metformin 500 mg : Out of Specification (thin tablets)",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "collectedAt": "2027-01-01T01:23:24.991579722Z",
+      "contentHash": "fcefe3076fb30535eb0475ffe77790725be7426a938a17dc561b2489cf330267",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/nra-metformin-500-mg-out-specification-thin-tablets"
+        }
+      ],
+      "importanceScore": 73,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
+    {
+      "id": "b152d48e-5adc-3c97-bfc1-ebe88ea96314",
+      "sourceId": "health-canada-health-products",
+      "sourceName": "Health Canada Health Product Recalls",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/cobasr-5800",
+      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/cobasr-5800",
+      "titleOriginal": "cobas® 5800",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "OTHER",
+      "category": "quality_safety",
+      "eventTypes": [
+        "recall"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "Health Canada"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T00:00:00Z",
+      "collectedAt": "2027-01-01T01:23:24.991688300Z",
+      "contentHash": "4ce6377f248d5781376173e26c671ba871f9734754935737a0dbba758cecdf64",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "health-canada-health-products",
+          "sourceName": "Health Canada Health Product Recalls",
+          "sourceTier": "A",
+          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/cobasr-5800"
+        }
+      ],
+      "importanceScore": 73,
+      "importanceReasons": [
+        "官方一手来源",
+        "高影响事件",
+        "政策或安全相关",
+        "近期更新"
+      ]
+    },
+    {
+      "id": "8a88579a-6427-3104-8c45-9cebc9e32235",
+      "sourceId": "fda-drug-news",
+      "sourceName": "U.S. Food and Drug Administration - Drugs",
+      "sourceTier": "A",
+      "sourceType": "regulator",
+      "originalUrl": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
+      "canonicalUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
+      "titleOriginal": "Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "drug_rd",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "U.S. Food and Drug Administration"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-31T01:26:08Z",
+      "collectedAt": "2027-01-01T01:23:22.761678603Z",
+      "contentHash": "8a1ac7579d93a0b7e8885ab028ecd3b72a4be1f98b54e07a1ede3133663b4779",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "rss_allowed",
+      "sourceLinks": [
+        {
+          "sourceId": "fda-drug-news",
+          "sourceName": "U.S. Food and Drug Administration - Drugs",
+          "sourceTier": "A",
+          "originalUrl": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la"
+        }
+      ],
+      "importanceScore": 50,
+      "importanceReasons": [
+        "官方一手来源",
+        "24小时内更新"
+      ]
+    },
     {
       "id": "ea07eea2-2e94-36c8-bf58-d5e71b79a872",
       "sourceId": "pumch-research",
@@ -4141,1640 +4740,6 @@
       "importanceReasons": [
         "官方一手来源",
         "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "57f6ec5b-0d2b-3379-8530-c8fede18e281",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
-      "titleOriginal": "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/2026/008/MHRA",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert",
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.533541907Z",
-      "contentHash": "4fc5c74275178b2634138511b6211f7dfbcef3533c408bf82a5cb6e2988872d7",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m"
-        }
-      ],
-      "importanceScore": 95,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "56616bb4-d642-3505-bbe1-5a296707d228",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/spine-guidance-5-software",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/spine-guidance-5-software",
-      "titleOriginal": "Spine Guidance 5 Software",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall",
-        "policy_release"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-31T00:00:00Z",
-      "collectedAt": "2026-12-31T16:23:23.610225710Z",
-      "contentHash": "c8f6af19b7e9e5490ecb34fa23d0c18648ac0a707dc16a9582d71d9cba3b6c30",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/spine-guidance-5-software"
-        }
-      ],
-      "importanceScore": 95,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "a9e78112-1495-34f1-8403-6e97a5d17c83",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-quadrant-pharmaceuticals-limited-parallel-import-brintellix-5-mg-film-coated-tablets-el-26-a-slash-49",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-quadrant-pharmaceuticals-limited-parallel-import-brintellix-5-mg-film-coated-tablets-el-26-a-slash-49",
-      "titleOriginal": "Class 2 Medicines Recall: Quadrant Pharmaceuticals Limited (Parallel Import), Brintellix 5 mg film-coated tablets, EL(26)A/49",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.547575916Z",
-      "contentHash": "df3714faedb978a05e6cea582da9e51acd7a4ca8cbfcb679da242a943487a881",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-quadrant-pharmaceuticals-limited-parallel-import-brintellix-5-mg-film-coated-tablets-el-26-a-slash-49"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "3679e715-c13c-3ab8-aa45-36dd980ded3c",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-16-to-20-november-2026",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-16-to-20-november-2026",
-      "titleOriginal": "Field Safety Notices: 16 to 20 November 2026",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.547404176Z",
-      "contentHash": "abf8aaa4fbcc8d395422e96d2b0e6ca92ec21aa46beffc6c4ce291f0d75579d9",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-16-to-20-november-2026"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "a4aa1bd2-82a5-3ec2-986b-8d6c138517d7",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-atnahs-pharma-uk-limited-toradol-30-mg-slash-ml-solution-for-injection-el-26-a-slash-50",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-atnahs-pharma-uk-limited-toradol-30-mg-slash-ml-solution-for-injection-el-26-a-slash-50",
-      "titleOriginal": "Class 4 Medicines Defect Notification: Atnahs Pharma UK Limited, Toradol 30 mg/mL Solution for Injection, EL(26)A/50",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.546702217Z",
-      "contentHash": "9414dcbc29ff5458b11a77da233d7793af9cc1a35835be58996ddba0ae256d6c",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-atnahs-pharma-uk-limited-toradol-30-mg-slash-ml-solution-for-injection-el-26-a-slash-50"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "b9101011-94be-3983-b377-bc7678fa295b",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-mercury-pharmaceuticals-limited-bexarotene-75-mg-soft-capsules-el-26-a-slash-51",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-mercury-pharmaceuticals-limited-bexarotene-75-mg-soft-capsules-el-26-a-slash-51",
-      "titleOriginal": "Class 3 Medicines Recall: Mercury Pharmaceuticals Limited, Bexarotene 75 mg soft capsules, EL(26)A/51",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.542955944Z",
-      "contentHash": "0c8b1a4f10df896e7bacb92fbe38182f00cb2031775e378414ed265c9ea9976d",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-mercury-pharmaceuticals-limited-bexarotene-75-mg-soft-capsules-el-26-a-slash-51"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "6d527063-7d73-3851-8b7e-cff8d49ab45f",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-november-2026",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-november-2026",
-      "titleOriginal": "MHRA Safety Roundup: November 2026",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.542535511Z",
-      "contentHash": "605e7ce71e6e27aab9a5324e1ab38ea43176a5130b1e7f69b6e442861d87ff72",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-november-2026"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "05ed4139-57c2-38f9-802b-53aecc96e00c",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026",
-      "titleOriginal": "Field Safety Notices: 23 to 27 November 2026",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.542303799Z",
-      "contentHash": "32656674efcdaf45fe85bdef84050a33a6e7f534e899f2f531ab72e0fbe25517",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-23-to-27-november-2026"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "709f3426-eb8e-302e-805d-d0f9afc2d0b0",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock",
-      "titleOriginal": "Steriflush prefilled syringes supplied in Procedure Packs: stop using affected products and quarantine all remaining stock DSI/2026/015",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.541505020Z",
-      "contentHash": "9f477691eb3c548781f2d8f92c1d24ce3c731a81da0f1d0cbf66bf13a1ed1934",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/steriflush-prefilled-syringes-supplied-in-procedure-packs-stop-using-affected-products-and-quarantine-all-remaining-stock"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "e0f54f4c-88a7-3c9d-b2ce-d0b4973f7acb",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026",
-      "titleOriginal": "Field Safety Notices: 30 November to 4 December 2026",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.540909770Z",
-      "contentHash": "402fd9853c8cb6b98b77a273511ca5852537ef299ca214a14510559d367a18a8",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-30-november-to-4-december-2026"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "dd2a5224-5fa0-33e0-ae7b-2ad33f3eab98",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54",
-      "titleOriginal": "Class 2 Medicines Recall: Ennogen IP Ltd., UNIPHYLLIN 200mg prolonged release tablets, EL(26)A/54",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.540468899Z",
-      "contentHash": "fa360ccfc23a925f35059399a68c7f0f139240ed6ca3b85ed2a2ffe2f4579580",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/class-2-medicines-recall-ennogen-ip-ltd-dot-uniphyllin-200mg-prolonged-release-tablets-el-26-a-slash-54"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "b655bef4-85db-3895-9b82-02687add2545",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-07-to-11-december-2026",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-07-to-11-december-2026",
-      "titleOriginal": "Field Safety Notices: 07 to 11 December 2026",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.537244288Z",
-      "contentHash": "9c327b93793aa12adc8786e23f6805c6f3305e416d87ec7057c842ca17308caf",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-07-to-11-december-2026"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "6d09136f-247d-3280-8e46-dcecd679b1c9",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55",
-      "titleOriginal": "Class 3 Medicines Recall: Ascend Laboratories (UK) Limited, Varenicline film-coated tablets, Various Products, EL(26)A/55",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.537009871Z",
-      "contentHash": "76933c618bb0dd5c9249c912008d0689d1d1aa98ea6455fa1b17cebee21c0f13",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/class-3-medicines-recall-ascend-laboratories-uk-limited-varenicline-film-coated-tablets-various-products-el-26-a-slash-55"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "9d8488bb-5c42-30aa-b5fd-d6188f3ea8c2",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-december-2026",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-december-2026",
-      "titleOriginal": "MHRA Safety Roundup: December 2026",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.533311507Z",
-      "contentHash": "8ed1b6dc56aeaca4492e91693bc7c033fd6b26fa1a5076a905cb148275241244",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/mhra-safety-roundup-december-2026"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "c21f4da6-c416-38c7-9b4d-91f8e211f8fd",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-14-to-18-december-2026",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-14-to-18-december-2026",
-      "titleOriginal": "Field Safety Notices: 14 to 18 December 2026",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.532957017Z",
-      "contentHash": "b1f1ee63cc66557a7d7b0c0ff7242436fc7d70a4fe0cadafb36f266cf08d017c",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/field-safety-notices-14-to-18-december-2026"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "d2b60cee-1610-3555-9257-2ed8d2aff5ed",
-      "sourceId": "fda-drug-news",
-      "sourceName": "U.S. Food and Drug Administration - Drugs",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
-      "canonicalUrl": "https://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs",
-      "titleOriginal": "What\u0027s New Related to Drugs",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-31T14:03:03Z",
-      "collectedAt": "2026-12-31T16:23:23.188069256Z",
-      "contentHash": "bcb49a4d9a5942784cd6c8fbfa553c31f3f3660404e32d8c7bdb5bf34309db8a",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-drug-news",
-          "sourceName": "U.S. Food and Drug Administration - Drugs",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/drugs/news-events-human-drugs/whats-new-related-drugs"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "fc851dac-ac15-354b-bffa-2d46bc019254",
-      "sourceId": "fda-drug-news",
-      "sourceName": "U.S. Food and Drug Administration - Drugs",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
-      "canonicalUrl": "https://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring",
-      "titleOriginal": "New Safety Information or Potential Signals of Serious Risks Identified from the FDA Adverse Event Monitoring System (AEMS)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-31T14:01:44Z",
-      "collectedAt": "2026-12-31T16:23:23.191387802Z",
-      "contentHash": "faa7f296138e37fea104f1ddf4791ada695dd1eaeab4ab2f3a54ac57a74fb69d",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-drug-news",
-          "sourceName": "U.S. Food and Drug Administration - Drugs",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse-event-monitoring"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "57431834-3c4c-3a6e-8115-afe9880f872f",
-      "sourceId": "fda-drug-news",
-      "sourceName": "U.S. Food and Drug Administration - Drugs",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2026-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-      "canonicalUrl": "https://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2026-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse",
-      "titleOriginal": "July - September 2026 | New Safety Information or Potential Signals of Serious Risks Identified by the FDA Adverse Event Monitoring System (AEMS)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "safety_alert"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-31T14:00:44Z",
-      "collectedAt": "2026-12-31T16:23:23.191815349Z",
-      "contentHash": "409c45ba9d0a917993f5fba23ca9cf3bf815301b61a2b1612b0ae08091d11121",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-drug-news",
-          "sourceName": "U.S. Food and Drug Administration - Drugs",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/drugs/fda-adverse-event-monitoring-system-aems/july-september-2026-new-safety-information-or-potential-signals-serious-risks-identified-fda-adverse"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "04f37705-873a-39d2-8d35-34f10908b4c7",
-      "sourceId": "fda-drug-news",
-      "sourceName": "U.S. Food and Drug Administration - Drugs",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
-      "canonicalUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible",
-      "titleOriginal": "Gascó Industrial Corp. Issues Voluntary Recall of Five Lots of Ethyl Alcohol 70% Products Due to the Possible Presence of Methanol",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-31T01:26:22Z",
-      "collectedAt": "2026-12-31T16:23:23.192511546Z",
-      "contentHash": "a7434fbb24e4dd66239a70bce52f13a323c79b0ab358172cc389b8a0b2d54e6f",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-drug-news",
-          "sourceName": "U.S. Food and Drug Administration - Drugs",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-issues-voluntary-recall-five-lots-ethyl-alcohol-70-products-due-possible"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "649be490-c889-3d82-b2bd-1d5873ad8eeb",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/philips-azurion-and-allura-systems-0",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/philips-azurion-and-allura-systems-0",
-      "titleOriginal": "Philips Azurion and Allura Systems",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-31T00:00:00Z",
-      "collectedAt": "2026-12-31T16:23:23.610532372Z",
-      "contentHash": "4fbe1eb7e7eb9ea22c0bc696e1e7f01d0f1e5e6a3916a04fc465fd6c2354c346",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/philips-azurion-and-allura-systems-0"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "2dd7639a-3b44-3b3b-a462-c5c21fce807b",
-      "sourceId": "health-canada-health-products",
-      "sourceName": "Health Canada Health Product Recalls",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/1841-sample-line-extension-filter-and-1849k-gas-sample-line-kit-contains-1841",
-      "canonicalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/1841-sample-line-extension-filter-and-1849k-gas-sample-line-kit-contains-1841",
-      "titleOriginal": "1841 Sample Line Extension with Filter and 1849K Gas Sample Line Kit (contains 1841)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "recall"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Health Canada"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-31T00:00:00Z",
-      "collectedAt": "2026-12-31T16:23:23.610692060Z",
-      "contentHash": "13a855bc90824b597403e6dc0bfe5e9115dddf9b18c4b817bc14578f0fcd4009",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "health-canada-health-products",
-          "sourceName": "Health Canada Health Product Recalls",
-          "sourceTier": "A",
-          "originalUrl": "https://recalls-rappels.canada.ca/en/alert-recall/1841-sample-line-extension-filter-and-1849k-gas-sample-line-kit-contains-1841"
-        }
-      ],
-      "importanceScore": 80,
-      "importanceReasons": [
-        "官方一手来源",
-        "高影响事件",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "29da3e29-5e81-332f-a968-c1e33d33dcd4",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-takeda-uk-limited-prostap-pd-dcs-1-dot-88-mg-powder-and-solvent-for-prolonged-release-suspension-for-injection-in-pre-filled-syringe-el-26-a-slash-52",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-takeda-uk-limited-prostap-pd-dcs-1-dot-88-mg-powder-and-solvent-for-prolonged-release-suspension-for-injection-in-pre-filled-syringe-el-26-a-slash-52",
-      "titleOriginal": "Class 4 Medicines Defect Notification: Takeda UK Limited, PROSTAP PD DCS 1.88 mg powder and solvent for prolonged-release suspension for injection in pre-filled syringe, EL(26)A/52",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.542693706Z",
-      "contentHash": "33931221cf8244d670940f28484a6a68d6ffaa7d70fcafe2965eb807ea878e46",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-takeda-uk-limited-prostap-pd-dcs-1-dot-88-mg-powder-and-solvent-for-prolonged-release-suspension-for-injection-in-pre-filled-syringe-el-26-a-slash-52"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "7908023e-df63-32b4-bcf0-a4da1f48a295",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53",
-      "titleOriginal": "Class 4 Medicines Defect Notification: Dawa Limited, Metronidazole 200mg Tablets, EL(26)A/53",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.541283677Z",
-      "contentHash": "80537c614183ed4e12362945fb184e21a43710fa883d1ef1dfdddb441917a7a2",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-dawa-limited-metronidazole-200mg-tablets-el-26-a-slash-53"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "076f4469-4df3-34b3-82a4-a8bb478e6084",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016",
-      "titleOriginal": "Safe use of insulin pumps: important steps to prevent over- and under-infusion of insulin (DSI/2026/016)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.541077162Z",
-      "contentHash": "1677c1671dcc97da49194af887f6cf4702c411f0f0e990fea676a043775fdb79",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/safe-use-of-insulin-pumps-important-steps-to-prevent-over-and-under-infusion-of-insulin-dsi-slash-2026-slash-016"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "5c699519-4c96-3452-9dd5-9fbc13791711",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017",
-      "titleOriginal": "Do not use heated or frozen tummy belts for baby colic: risk of serious burns (DSI/2026/017)",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.540693658Z",
-      "contentHash": "a0819947e808994db8303af64364c300fff148157d712c4a2ec90a377575800c",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/do-not-use-heated-or-frozen-tummy-belts-for-baby-colic-risk-of-serious-burns-dsi-slash-2026-slash-017"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "bad77dbe-9709-3084-96f4-0a52433b9f20",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56",
-      "titleOriginal": "Class 4 Medicines Defect Notification: Xeal Pharma, Ketamine Oral Solution, Various Products, EL(26)A/56",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.536791654Z",
-      "contentHash": "7a30ecdb57a6bea8d85c441c1816e5f26b91e61fc96b702e131499a04708134e",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-xeal-pharma-ketamine-oral-solution-various-products-el-26-a-slash-56"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "86b8ea68-d906-3465-a8ff-6aa5dfaa0d06",
-      "sourceId": "mhra-drug-device-alerts",
-      "sourceName": "UK MHRA Drug and Device Alerts",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57",
-      "canonicalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57",
-      "titleOriginal": "Class 4 Medicines Defect Notification: Thornton \u0026 Ross Ltd (trading as STADA), Bortezomib STADA 2.5 mg/ml Solution for Injection, EL(26)A/57",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "OTHER",
-      "category": "quality_safety",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "Medicines and Healthcare products Regulatory Agency"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:23.533904733Z",
-      "contentHash": "89945bfd2802f70591bdcd41ba5d4e3fda738946eb8511a2a569b0944a9960a8",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "mhra-drug-device-alerts",
-          "sourceName": "UK MHRA Drug and Device Alerts",
-          "sourceTier": "A",
-          "originalUrl": "https://www.gov.uk/drug-device-alerts/class-4-medicines-defect-notification-thornton-and-ross-ltd-trading-as-stada-bortezomib-stada-2-dot-5-mg-slash-ml-solution-for-injection-el-26-a-slash-57"
-        }
-      ],
-      "importanceScore": 65,
-      "importanceReasons": [
-        "官方一手来源",
-        "政策或安全相关",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "883bbd96-c568-3e28-80db-75841f7824b6",
-      "sourceId": "china-cdc-news",
-      "sourceName": "Chinese Center for Disease Control and Prevention",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261222_1843795.html",
-      "canonicalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261222_1843795.html",
-      "titleOriginal": "传染病溯源预警与智能决策全国重点实验室顺利召开2026年青年学术交流会",
-      "titleZh": "传染病溯源预警与智能决策全国重点实验室顺利召开2026年青年学术交流会",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "public_health",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "中国疾病预防控制中心"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:26.157826966Z",
-      "contentHash": "00c99bcdd6575e9228bb5b09dd062e152447ead2a1965e9c8e72c716bd839901",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "china-cdc-news",
-          "sourceName": "Chinese Center for Disease Control and Prevention",
-          "sourceTier": "A",
-          "originalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261222_1843795.html"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "388698f4-ea42-3579-9baf-709f5430f129",
-      "sourceId": "china-cdc-news",
-      "sourceName": "Chinese Center for Disease Control and Prevention",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261225_1843937.html",
-      "canonicalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261225_1843937.html",
-      "titleOriginal": "中国疾控中心(中国预科院)召开队列建设专题研讨会暨青年科学家联盟第六期团山科研沙龙",
-      "titleZh": "中国疾控中心(中国预科院)召开队列建设专题研讨会暨青年科学家联盟第六期团山科研沙龙",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "public_health",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "中国疾病预防控制中心"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:26.157617876Z",
-      "contentHash": "2266c75827730eb90fcae4f5b175a0c76c459a86d23d72fa965059193ecfa88d",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "china-cdc-news",
-          "sourceName": "Chinese Center for Disease Control and Prevention",
-          "sourceTier": "A",
-          "originalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261225_1843937.html"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "f4add2c6-7717-3a62-ae2c-ff48a165b868",
-      "sourceId": "china-cdc-news",
-      "sourceName": "Chinese Center for Disease Control and Prevention",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261228_1843957.html",
-      "canonicalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261228_1843957.html",
-      "titleOriginal": "中国疾病预防控制中心(中国预防医学科学院)召开人才工作交流会",
-      "titleZh": "中国疾病预防控制中心(中国预防医学科学院)召开人才工作交流会",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "public_health",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "中国疾病预防控制中心"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:26.157445374Z",
-      "contentHash": "50740cbde88c80cb9b678d457ab9665c6d93075640ac574fa1348bd0a06c88fa",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "china-cdc-news",
-          "sourceName": "Chinese Center for Disease Control and Prevention",
-          "sourceTier": "A",
-          "originalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261228_1843957.html"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "b56c282a-2b2f-39a3-b40f-363367f32881",
-      "sourceId": "china-cdc-news",
-      "sourceName": "Chinese Center for Disease Control and Prevention",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261228_1843958.html",
-      "canonicalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261228_1843958.html",
-      "titleOriginal": "中国疾控中心(中国预科院)新发突发病毒病防控技术创新团队荣获全国杰出专业技术团队称号",
-      "titleZh": "中国疾控中心(中国预科院)新发突发病毒病防控技术创新团队荣获全国杰出专业技术团队称号",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "public_health",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "中国疾病预防控制中心"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:26.157144985Z",
-      "contentHash": "ba20da376f1832d457d1d6957dbb8304ed407bca498120db47567475ca7a044b",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "china-cdc-news",
-          "sourceName": "Chinese Center for Disease Control and Prevention",
-          "sourceTier": "A",
-          "originalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261228_1843958.html"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "1b52dd41-5ec3-380f-80df-3c5d3ad44f76",
-      "sourceId": "china-cdc-news",
-      "sourceName": "Chinese Center for Disease Control and Prevention",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261231_1844158.html",
-      "canonicalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261231_1844158.html",
-      "titleOriginal": "中国疾病预防控制中心(中国预防医学科学院)2027年新年贺词",
-      "titleZh": "中国疾病预防控制中心(中国预防医学科学院)2027年新年贺词",
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "zh-CN",
-      "region": "CN",
-      "category": "public_health",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "中国疾病预防控制中心"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": null,
-      "collectedAt": "2026-12-31T16:23:26.156803297Z",
-      "contentHash": "5fcc73d9bc269ded9d26ed7dbeb0e69664886cf31236c849b9ab91baa008387f",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "china-cdc-news",
-          "sourceName": "Chinese Center for Disease Control and Prevention",
-          "sourceTier": "A",
-          "originalUrl": "https://www.chinacdc.cn/zxyw/202612/t20261231_1844158.html"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
-        "24小时内更新"
-      ]
-    },
-    {
-      "id": "8a88579a-6427-3104-8c45-9cebc9e32235",
-      "sourceId": "fda-drug-news",
-      "sourceName": "U.S. Food and Drug Administration - Drugs",
-      "sourceTier": "A",
-      "sourceType": "regulator",
-      "originalUrl": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
-      "canonicalUrl": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la",
-      "titleOriginal": "Gascó Industrial Corp. Retira Voluntariamente Cinco Lotes de Productos de Alcohol Etílico 70% por la Posible Presencia de Metanol",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "drug_rd",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "U.S. Food and Drug Administration"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-31T01:26:08Z",
-      "collectedAt": "2026-12-31T16:23:23.192948861Z",
-      "contentHash": "8a1ac7579d93a0b7e8885ab028ecd3b72a4be1f98b54e07a1ede3133663b4779",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "rss_allowed",
-      "sourceLinks": [
-        {
-          "sourceId": "fda-drug-news",
-          "sourceName": "U.S. Food and Drug Administration - Drugs",
-          "sourceTier": "A",
-          "originalUrl": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gasco-industrial-corp-retira-voluntariamente-cinco-lotes-de-productos-de-alcohol-etilico-70-por-la"
-        }
-      ],
-      "importanceScore": 50,
-      "importanceReasons": [
-        "官方一手来源",
         "24小时内更新"
       ]
     },
