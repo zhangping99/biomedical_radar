@@ -1,7 +1,158 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-02T08:26:07.945073011Z",
+  "generatedAt": "2027-01-02T09:04:29.893359829Z",
   "articles": [
+    {
+      "id": "70c24a4e-6fa6-3dcc-b785-444d7f0e38a6",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT08017334",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08017334",
+      "titleOriginal": "Shared Picture Book Reading for Older Adults With Mild Dementia",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Dementia"
+      ],
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "collectedAt": "2027-01-02T09:04:28.756181735Z",
+      "contentHash": "2725f9d12dd0fa917fd8538a66c5c6d685a36fc068c7f45e58c358e664712f46",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT08017334"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "109f7dd9-7cc7-3256-8571-b4e8de661a80",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT08017958",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08017958",
+      "titleOriginal": "The Effect of Non-Pharmacological Methods on Pain, Anxiety, and Satisfaction During Vaccination",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Pain",
+        "Vaccination",
+        "Anxiety"
+      ],
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "collectedAt": "2027-01-02T09:04:28.756498828Z",
+      "contentHash": "30be7e84f1aaf5cba9c0424c3645556b0d0ac654755103df7a305ab131d30f5e",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT08017958"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
+    {
+      "id": "c7d95a32-b570-3e4e-8cde-7688fcf678bb",
+      "sourceId": "clinicaltrials-recent",
+      "sourceName": "ClinicalTrials.gov",
+      "sourceTier": "A",
+      "sourceType": "registry",
+      "originalUrl": "https://clinicaltrials.gov/study/NCT08017737",
+      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08017737",
+      "titleOriginal": "Elastography-Guided Versus Conventional Endosonographic Sampling of Thoracic Lesions",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "GLOBAL",
+      "category": "drug_rd",
+      "eventTypes": [
+        "clinical_registration"
+      ],
+      "entities": [
+        {
+          "type": "institution",
+          "name": "ClinicalTrials.gov"
+        }
+      ],
+      "diseaseAreas": [
+        "Mediastinal Lymphadenopathy",
+        "Mediastinal Masses",
+        "Pulmonary Lesions"
+      ],
+      "publishedAt": "2026-12-29T00:00:00Z",
+      "collectedAt": "2027-01-02T09:04:28.760377023Z",
+      "contentHash": "122769c4ddf7dc01c73080bc0343832f5c68a09e4733021b4b0410b06508162e",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "official_api",
+      "sourceLinks": [
+        {
+          "sourceId": "clinicaltrials-recent",
+          "sourceName": "ClinicalTrials.gov",
+          "sourceTier": "A",
+          "originalUrl": "https://clinicaltrials.gov/study/NCT08017737"
+        }
+      ],
+      "importanceScore": 35,
+      "importanceReasons": [
+        "官方一手来源"
+      ]
+    },
     {
       "id": "36dc4e24-2aa6-3cfa-b4f2-5d2c3b854615",
       "sourceId": "fda-drug-news",
@@ -1014,157 +1165,6 @@
       "importanceReasons": [
         "官方一手来源",
         "政策或安全相关"
-      ]
-    },
-    {
-      "id": "70c24a4e-6fa6-3dcc-b785-444d7f0e38a6",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT08017334",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08017334",
-      "titleOriginal": "Shared Picture Book Reading for Older Adults With Mild Dementia",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Dementia"
-      ],
-      "publishedAt": "2026-12-29T00:00:00Z",
-      "collectedAt": "2027-01-01T21:19:35.711266901Z",
-      "contentHash": "2725f9d12dd0fa917fd8538a66c5c6d685a36fc068c7f45e58c358e664712f46",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT08017334"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "109f7dd9-7cc7-3256-8571-b4e8de661a80",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT08017958",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08017958",
-      "titleOriginal": "The Effect of Non-Pharmacological Methods on Pain, Anxiety, and Satisfaction During Vaccination",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Pain",
-        "Vaccination",
-        "Anxiety"
-      ],
-      "publishedAt": "2026-12-29T00:00:00Z",
-      "collectedAt": "2027-01-01T21:19:35.711658170Z",
-      "contentHash": "30be7e84f1aaf5cba9c0424c3645556b0d0ac654755103df7a305ab131d30f5e",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT08017958"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
-      ]
-    },
-    {
-      "id": "c7d95a32-b570-3e4e-8cde-7688fcf678bb",
-      "sourceId": "clinicaltrials-recent",
-      "sourceName": "ClinicalTrials.gov",
-      "sourceTier": "A",
-      "sourceType": "registry",
-      "originalUrl": "https://clinicaltrials.gov/study/NCT08017737",
-      "canonicalUrl": "https://clinicaltrials.gov/study/NCT08017737",
-      "titleOriginal": "Elastography-Guided Versus Conventional Endosonographic Sampling of Thoracic Lesions",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "GLOBAL",
-      "category": "drug_rd",
-      "eventTypes": [
-        "clinical_registration"
-      ],
-      "entities": [
-        {
-          "type": "institution",
-          "name": "ClinicalTrials.gov"
-        }
-      ],
-      "diseaseAreas": [
-        "Mediastinal Lymphadenopathy",
-        "Mediastinal Masses",
-        "Pulmonary Lesions"
-      ],
-      "publishedAt": "2026-12-29T00:00:00Z",
-      "collectedAt": "2027-01-01T21:19:35.712805088Z",
-      "contentHash": "122769c4ddf7dc01c73080bc0343832f5c68a09e4733021b4b0410b06508162e",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "official_api",
-      "sourceLinks": [
-        {
-          "sourceId": "clinicaltrials-recent",
-          "sourceName": "ClinicalTrials.gov",
-          "sourceTier": "A",
-          "originalUrl": "https://clinicaltrials.gov/study/NCT08017737"
-        }
-      ],
-      "importanceScore": 35,
-      "importanceReasons": [
-        "官方一手来源"
       ]
     },
     {
