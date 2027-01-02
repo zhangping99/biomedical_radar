@@ -1,7 +1,52 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2027-01-02T09:04:29.893359829Z",
+  "generatedAt": "2027-01-02T10:45:36.813127171Z",
   "articles": [
+    {
+      "id": "bb415497-bc44-37d9-8212-ba1ab072b0dc",
+      "sourceId": "cleveland-clinic-news",
+      "sourceName": "Cleveland Clinic Newsroom",
+      "sourceTier": "B",
+      "sourceType": "media",
+      "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/30/can-you-catch-up-on-lost-sleep",
+      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/12/30/can-you-catch-up-on-lost-sleep",
+      "titleOriginal": "Can You Catch Up On Lost Sleep?",
+      "titleZh": null,
+      "summaryZh": null,
+      "whyItMattersZh": null,
+      "language": "en",
+      "region": "US",
+      "category": "hospital_service",
+      "eventTypes": [
+        "update"
+      ],
+      "entities": [
+        {
+          "type": "hospital",
+          "name": "Cleveland Clinic"
+        }
+      ],
+      "diseaseAreas": [],
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "collectedAt": "2027-01-02T10:45:33.418343773Z",
+      "contentHash": "1a5d3971ee04ef8d24c5d1c3aadbe331ce9ec48558bad13fed73b39cdd90cf61",
+      "generated": false,
+      "generatorVersion": null,
+      "generatedAt": null,
+      "verificationStatus": "auto_checked",
+      "originalAccessStatus": "reachable",
+      "legalBasis": "public_notice",
+      "sourceLinks": [
+        {
+          "sourceId": "cleveland-clinic-news",
+          "sourceName": "Cleveland Clinic Newsroom",
+          "sourceTier": "B",
+          "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/30/can-you-catch-up-on-lost-sleep"
+        }
+      ],
+      "importanceScore": 20,
+      "importanceReasons": []
+    },
     {
       "id": "e0a559c5-3172-3c01-92ed-cb7dfa749f1b",
       "sourceId": "nejm-current-issue",
@@ -821,53 +866,6 @@
       "importanceReasons": [
         "官方一手来源",
         "政策或安全相关",
-        "近期更新"
-      ]
-    },
-    {
-      "id": "bb415497-bc44-37d9-8212-ba1ab072b0dc",
-      "sourceId": "cleveland-clinic-news",
-      "sourceName": "Cleveland Clinic Newsroom",
-      "sourceTier": "B",
-      "sourceType": "media",
-      "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/30/can-you-catch-up-on-lost-sleep",
-      "canonicalUrl": "https://newsroom.clevelandclinic.org/2026/12/30/can-you-catch-up-on-lost-sleep",
-      "titleOriginal": "Can You Catch Up On Lost Sleep?",
-      "titleZh": null,
-      "summaryZh": null,
-      "whyItMattersZh": null,
-      "language": "en",
-      "region": "US",
-      "category": "hospital_service",
-      "eventTypes": [
-        "update"
-      ],
-      "entities": [
-        {
-          "type": "hospital",
-          "name": "Cleveland Clinic"
-        }
-      ],
-      "diseaseAreas": [],
-      "publishedAt": "2026-12-30T00:00:00Z",
-      "collectedAt": "2027-01-01T21:48:17.975931018Z",
-      "contentHash": "1a5d3971ee04ef8d24c5d1c3aadbe331ce9ec48558bad13fed73b39cdd90cf61",
-      "generated": false,
-      "generatorVersion": null,
-      "generatedAt": null,
-      "verificationStatus": "auto_checked",
-      "originalAccessStatus": "reachable",
-      "legalBasis": "public_notice",
-      "sourceLinks": [
-        {
-          "sourceId": "cleveland-clinic-news",
-          "sourceName": "Cleveland Clinic Newsroom",
-          "sourceTier": "B",
-          "originalUrl": "https://newsroom.clevelandclinic.org/2026/12/30/can-you-catch-up-on-lost-sleep"
-        }
-      ],
-      "importanceScore": 28,
-      "importanceReasons": [
         "近期更新"
       ]
     },
